@@ -14,7 +14,7 @@ GND -- GND
  S  -- CLK
 Zmin-- SDA
 ```  
-## Step3. Configure & flash firmware
+## Step3. Configure & flash Marlin firmware
 
 The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can download the latest here: https://github.com/MarlinFirmware/Marlin
  What do you need is change the configure file and pins file. if you do not know how to integrate to your older stock firmware, you can pm me and I will help you to do that.
@@ -37,6 +37,20 @@ Configure the pins for the SDA and SCL of the BDsensor in your pins file(E.g. pi
 #define  I2C_BD_SCL_PIN    PB2   // Change to the right number for your mainboard
 #define  I2C_BD_DELAY  20
 ``` 
+if you want to do the auto bed leveling probe (G29) before print like normal BLtouch,
+Uncomment
+
+`#define AUTO_BED_LEVELING_LINEAR`
+
+and edit the value like the following
+``` 
+#define Z_CLEARANCE_DEPLOY_PROBE   0 // Z Clearance for Deploy/Stow
+#define Z_CLEARANCE_BETWEEN_PROBES  1 // Z Clearance between probe points
+#define Z_CLEARANCE_MULTI_PROBE     1 // Z Clearance between multiple probes
+``` 
+in the Configuration.h
+
+
 
 ## Step4:Calibration 
 1)Move the Nozzle down until it just touch the bed plate(as the 0 distance).
