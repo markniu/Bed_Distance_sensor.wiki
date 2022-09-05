@@ -61,9 +61,10 @@ you can check whether the BDsensor has been calibrated successful by sending gco
 
 ## Step5. Test and printing
 
-menu bed level
+Menu bed level
 
-auto bed level
+
+Auto bed level
 
 ## There are 3 ways to do auto bed leveling:
 **1.Real time leveling at first few layers with M102**
@@ -86,5 +87,5 @@ Send `M102 S0`or`G28`or `M18` will disable bedlevel with BDsensor,BTW,this is di
 
 Another way to do auto bed leveling is like BLtouch with G29,just add a line G29 before G28.
 
-**3. Combine the above Real time leveling(M102) and Auto Bed Leveling(G29)**
+
 
