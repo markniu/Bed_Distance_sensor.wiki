@@ -1,0 +1,53 @@
+
+## Step1. Mount the BDsensor near to the hot end
+
+
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/Connection.jpg) 
+
+After mounted we need to make sure that the bed plate is in the detection range of the BDsensor. Moving Z axis a little up about 0.6mm from the bed plate and check if there is a little light on from the BDsensor.
+
+## Step2. Attach the sensor cable to the mainboard
+the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. but if you printer mainboard have BLtouch port, that's should be better, you can connect the BDsensor cable into that port directly,for example:
+```
+ 5V -- 5V
+GND -- GND
+ S  -- CLK
+Zmin-- SDA
+```  
+## Step3. Configure & flash firmware
+
+The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can download the latest here: https://github.com/MarlinFirmware/Marlin
+ What do you need is change the configure file and pins file. if you do not know how to integrate to your older stock firmware, you can pm me and I will help you to do that.
+
+Uncomment
+
+ ``` #define BD_SENSOR```     
+
+in the Configuration.h
+
+And
+
+``` #define BABYSTEPPING```  
+
+in the Configuration_adv.h 
+
+Configure the pins for the SDA and SCL of the BDsensor in your pins file(E.g. pins_PANDA_PI_V29.h) by adding the following 3 lines:
+``` 
+#define  I2C_BD_SDA_PIN    PC6  // Change to the right number for your mainboard
+#define  I2C_BD_SCL_PIN    PB2   // Change to the right number for your mainboard
+#define  I2C_BD_DELAY  20
+``` 
+
+## Step4:Calibration 
+1)Move the Nozzle down until it just touch the bed plate(as the 0 distance).
+
+2)Power on the printer, Send gcode M102 S-6,then it will move the z axis slowly up 0.1mm everytime until it reach to 4mm.done
+
+## Step5:Test and printing
+
+menu bed level
+
+auto bed level
+
+
+
