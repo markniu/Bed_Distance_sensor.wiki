@@ -17,7 +17,7 @@ Zmin-- SDA
 ## Step3. Configure & flash Marlin firmware
 
 The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can download the latest here: https://github.com/MarlinFirmware/Marlin
- What do you need is change the configure file and pins file. if you do not know how to integrate to your older stock firmware, you can pm me and I will help you to do that.
+ What do you need is change the configure file and pins file. 
 
 Uncomment
 
