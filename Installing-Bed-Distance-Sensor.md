@@ -7,7 +7,7 @@
 After mounted we need to make sure that the bed plate is in the detection range of the BDsensor. Moving Z axis a little up about 0.6mm from the bed plate and check if there is a little light on from the BDsensor.
 
 ## Step2. Attach the sensor cable to the mainboard
-the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. but if you printer mainboard have BLtouch port, that's should be better, you can connect the BDsensor cable into that port directly,for example:
+the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly if your mainboard has,for example:
 ```
  5V -- 5V
 GND -- GND
