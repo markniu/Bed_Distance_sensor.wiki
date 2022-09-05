@@ -65,5 +65,26 @@ menu bed level
 
 auto bed level
 
+## There are 3 ways to do auto bed leveling:
+**1.Real time leveling at first few layers with M102**
 
+we can easily enable or disable this auto level by sending gcode command or and adding gcode in the gcode file.
+
+To enable bed leveling in Cura, add the M102 G-Code right below the G28 (Home All Axes) G-code in the Start G-code section of your printer’s Machine Settings.
+For example `M102 S2` below the G28 , that means it will only do bed leveling below 0.2mm of Z axis height.
+
+Send `M102 S0`or`G28`or `M18` will disable bedlevel with BDsensor,BTW,this is disabled by default.
+
+```
+//M102   S-5     Read raw Calibrate data
+//M102   S-6     Start Calibrate 
+//M102   S4      Set the adjustable Z height value,e.g. M102 S4  means it will do adjusting while the Z height <=0.4mm , disable it by M102 S0.
+//M102   S-1     Read sensor information
+```
+
+**2. Auto Bed Leveling with G29**
+
+Another way to do auto bed leveling is like BLtouch with G29,just add a line G29 before G28.
+
+**3. Combine the above Real time leveling(M102) and Auto Bed Leveling(G29)**
 
