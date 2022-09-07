@@ -28,9 +28,12 @@ in the Configuration.h
 
 And
 
-``` #define BABYSTEPPING```  
+`#define BABYSTEPPING`
 
-in the Configuration_adv.h 
+`#define HOMING_BUMP_DIVISOR { 2, 2, 8 }       // Re-Bump Speed Divisor (Divides the Homing Feedrate)`
+ 
+in the Configuration_adv.h, Here we have to slow down bump homing speed by increase the Z bump divisor from `4 `to` 8`, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
+
 
 Configure the pins for the SDA and SCL of the BDsensor in your pins file(E.g. pins_PANDA_PI_V29.h) by adding the following 3 lines:
 ``` 
