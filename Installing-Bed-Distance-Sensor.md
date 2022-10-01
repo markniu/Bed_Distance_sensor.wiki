@@ -63,6 +63,9 @@ in the Configuration.h
 
 you can check whether the BDsensor has been calibrated successful by sending gcode `M102   S-5 ` to read the raw calibration data from BDsensor.
 
+There is also a Calibrate Tools to do that:https://github.com/markniu/Bed_Distance_sensor/blob/main/BD_Config_Tool.zip
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Read.jpg) 
+
 ## Step5. Test and printing
 
 Menu bed level
