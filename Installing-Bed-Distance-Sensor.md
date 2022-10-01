@@ -66,6 +66,8 @@ you can check whether the BDsensor has been calibrated successful by sending gco
 There is also a Calibrate Tools to do that:https://github.com/markniu/Bed_Distance_sensor/blob/main/BD_Config_Tool.zip
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Read.jpg) 
 
+Note: data value 1015 or > 1010 that means out of sensor range.
+
 ## Step5. Test and printing
 
 Menu bed level
