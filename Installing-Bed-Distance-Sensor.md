@@ -6,6 +6,10 @@
 
 After mounted we need to make sure that the bed plate is in the detection range of the BDsensor. Moving Z axis a little up about 0.6mm from the bed plate and check if there is a little light on from the BDsensor.
 
+there is a light from the sensor if the metal plate is in the sensor range
+note: the LED from the sensor(version before 2022.10.1) is too weak to see in brigh room.
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/light.jpg) 
+
 ## Step2. Attach the sensor cable to the mainboard
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly if your mainboard has,for example:
 ```
