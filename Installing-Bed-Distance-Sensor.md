@@ -70,7 +70,7 @@ you can check whether the BDsensor has been calibrated successful by sending gco
 There is also a Calibrate Tools to do that:https://github.com/markniu/Bed_Distance_sensor/blob/main/BD_Config_Tool.zip
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Read.jpg) 
 
-Note: data value 1015 or > 1010 that means out of sensor range.
+Note: data value 1015 or > 1010 that means out of sensor range. if the value of the first 5 points(0~0.5mm) or more are in the range 0 to 1000, and the increased value delta is >=10 that means calibrate successful.like the graph shown above.
 
 ## Step5. Test and printing
 
