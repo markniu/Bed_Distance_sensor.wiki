@@ -9,10 +9,10 @@ After mounted we need to make sure that the bed plate is in the detection range 
 ## Step2. Attach the sensor cable to the mainboard
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly if your mainboard has,for example:
 ```
- 5V -- 5V
-GND -- GND
- S  -- CLK
-Zmin-- SDA
+ 5V -- 5V(red)
+GND -- GND(black)
+ S  -- CLK(green)
+Zmin-- SDA(white)
 ```  
 ## Step3. Configure & flash Marlin firmware
 
