@@ -23,20 +23,30 @@ Zmin-- SDA(white)
 The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can download the latest here: https://github.com/MarlinFirmware/Marlin
  What do you need is change the configure file and pins file. 
 
-Uncomment
+### Edit Configuration.h
+
+ Uncomment
 
  ``` #define BD_SENSOR```    
  ``` #define Z_SAFE_HOMING  ``` 
 
-in the Configuration.h
 
-And
+modify the Z homing speed:
+
+`#define HOMING_FEEDRATE_MM_M { (50*60), (50*60), (4*60) }`
+
+to
+
+`#define HOMING_FEEDRATE_MM_M { (50*60), (50*60), (1*60) }`
+
+### Edit Configuration_adv.h
 
 `#define BABYSTEPPING`
 
 `#define HOMING_BUMP_DIVISOR { 2, 2, 8 }       // Re-Bump Speed Divisor (Divides the Homing Feedrate)`
  
-in the Configuration_adv.h, Here we have to slow down bump homing speed by increase the Z bump divisor from `4 `to` 8`, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
+
+Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
 
 
 Configure the pins for the SDA and SCL of the BDsensor in your pins file(E.g. pins_PANDA_PI_V29.h) by adding the following 3 lines:
