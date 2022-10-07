@@ -2,6 +2,7 @@
 
 For display the BD sensor value on LCD12864 here we use the gcode M117.
 
+### Edit Marlin\src\feature\bedlevel\bdl\bdl.cpp
 add several source code lines about M117 under the line `endstops.bdp_state_update(z_sensor <= 0.01f);` in the file `Marlin\src\feature\bedlevel\bdl\bdl.cpp`
 
 before adding
@@ -36,4 +37,13 @@ after adding
       stepper.set_directions();
 ```
 
-those code was not committed to marlin official successful at first time. so just add it here.
+### Edit Marlin/src/gcode/gcode.cpp
+Before:
+
+`case 117: TERN_(HAS_STATUS_MESSAGE, M117()); break;         // M117: Set LCD message text, if possible`
+
+After:
+
+`case 117: TERN_(HAS_STATUS_MESSAGE, M117()); return;         // M117: Set LCD message text, if possible`
+
+Above code was not committed to marlin official successful at first time. so just add it here.
