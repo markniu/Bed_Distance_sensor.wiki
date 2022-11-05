@@ -16,6 +16,16 @@ data input >=1016 will be recognized as command, for example:
 #define CMD_DISTANCD_RAWDATA_TYPE 1020       // switch output distance data type to raw data, default is mm (1 represent 0.01mm)
 
 ```
+## Version read process:
+1. Send command CMD_READ_VERSION `BD_i2c_write(CMD_READ_VERSION);`
+2. Read first byte of version text string `BD_i2c_read()&0x3ff;` 
+3. Read second byte of version text string `BD_i2c_read()&0x3ff;`  
+4. Read 3rd byte of version text string `BD_i2c_read()&0x3ff;`  
+                      ........
+
+21. Read 20th byte of version text string `BD_i2c_read()&0x3ff;` 
+22. Send command CMD_END_READ_CALIBRATE_DATA `BD_i2c_write(CMD_END_READ_CALIBRATE_DATA);`
+
 ## Calibration process:
 1. Send command CMD_START_CALIBRATE `BD_i2c_write(CMD_START_CALIBRATE);`
 2. Move the bed distance sensor to the 0 mm postion,then send data 0 to sensor `BD_i2c_write(0);` 
@@ -38,7 +48,7 @@ data input >=1016 will be recognized as command, for example:
 42. Send command CMD_END_READ_CALIBRATE_DATA`BD_i2c_write(CMD_END_READ_CALIBRATE_DATA);`
 
 
-
+About above process, you can reference bdl.cpp in the marlin code https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp
 
 
 
