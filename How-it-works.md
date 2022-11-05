@@ -33,14 +33,14 @@ data input >=1016 will be recognized as command, for example:
 
 ## Calibration process:
 1. Send command CMD_START_CALIBRATE `BD_i2c_write(CMD_START_CALIBRATE);`
-2. Move the bed distance sensor to the 0 mm postion(e.g. send gcode G1 Z0 to 3D printer and wait it reach the position),then send data 0 to sensor `BD_i2c_write(0);` 
+2. Move the bed distance sensor to the 0 mm postion(e.g. send gcode G1 Z0 to 3D printer and wait it reach the position),then send data 0 to sensor `BD_i2c_write(0);` the sensor will remember this position as the 0 position.
 3. Move the bed distance sensor to the 0.1 mm postion,then send data 1 to sensor `BD_i2c_write(1);` 
 4. Move the bed distance sensor to the 0.2 mm postion,then send data 2 to sensor `BD_i2c_write(2);` 
 5. Move the bed distance sensor to the 0.3 mm postion,then send data 3 to sensor `BD_i2c_write(3);`  
                       ........
 
 41. Move the bed distance sensor to the 3.9 mm postion,then send data 39 to sensor `BD_i2c_write(39);` 
-42. Send command CMD_END_CALIBRATE `BD_i2c_write(CMD_END_CALIBRATE);`
+42. Send command CMD_END_CALIBRATE `BD_i2c_write(CMD_END_CALIBRATE);` the sensor will store all the calibration data.
 
 ## Read Calibration raw data:
 1. Send command CMD_START_READ_CALIBRATE_DATA `BD_i2c_write(CMD_START_READ_CALIBRATE_DATA);`
