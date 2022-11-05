@@ -23,7 +23,7 @@ data input >=1016 will be recognized as command, for example:
 ```
 ## Version read process:
 1. Send command CMD_READ_VERSION `BD_i2c_write(CMD_READ_VERSION);`
-2. Read first byte of version text string `BD_i2c_read()&0x3ff;` 
+2. Read first byte of version text string(20 byte) `BD_i2c_read()&0x3ff;` 
 3. Read second byte of version text string `BD_i2c_read()&0x3ff;`  
 4. Read 3rd byte of version text string `BD_i2c_read()&0x3ff;`  
                       ........
@@ -40,7 +40,7 @@ data input >=1016 will be recognized as command, for example:
                       ........
 
 41. Move the bed distance sensor to the 3.9 mm postion,then send data 39 to sensor `BD_i2c_write(39);` 
-42. Send command CMD_END_CALIBRATE `BD_i2c_write(CMD_END_CALIBRATE);` the sensor will store all the calibration data.
+42. Send command CMD_END_CALIBRATE `BD_i2c_write(CMD_END_CALIBRATE);` the sensor will store above 40 calibration data.
 
 ## Read Calibration raw data:
 1. Send command CMD_START_READ_CALIBRATE_DATA `BD_i2c_write(CMD_START_READ_CALIBRATE_DATA);`
