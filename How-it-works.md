@@ -23,7 +23,7 @@ data input >=1016 will be recognized as command, for example:
 ```
 ## Version read process:
 1. Send command CMD_READ_VERSION `BD_i2c_write(CMD_READ_VERSION);`
-2. Read first byte of version text string(20 byte) `BD_i2c_read()&0x3ff;` 
+2. Read first byte of version text string(20 bytes) `BD_i2c_read()&0x3ff;` 
 3. Read second byte of version text string `BD_i2c_read()&0x3ff;`  
 4. Read 3rd byte of version text string `BD_i2c_read()&0x3ff;`  
                       ........
