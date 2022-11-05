@@ -40,10 +40,10 @@ data input >=1016 will be recognized as command, for example:
 
 
 
-Just for understanding how the code works.
+
 
 ### Arduino Testing code:
-here is the arduino testing code,it's very simple, you can read the distance data from BDsensor after init the communication port.
+here is a simple arduino testing code for understanding, you can read the distance data from BDsensor after init the communication port.
 
 ```
 void setup() {
