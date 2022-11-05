@@ -4,7 +4,7 @@
 
 **DATA DO**: data output,10bit,range: 0 to 1023,1 represent 0.01mm.
 
-**DATA  DI** :  data input,10bit,range: 0 to 1023, 0 to 100 represent 0.1mm to 10mm for calibration, 
+**DATA  DI** :  data input,10bit,range: 0 to 1023, 1 represent 0.1mm, (0 1 ... 39 represent 0mm 0.1mm ... 3.9mm) 
 
 data input >=1016 will be recognized as command, for example:
 ```
