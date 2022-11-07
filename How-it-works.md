@@ -7,7 +7,7 @@
 
 This is not a standard I2C, that have no address transfer in the timing diagram.the reason for not use standard I2C is that we need quik response of the sensor when homing z axis in 3D printer.there is a softwareI2C library for this sensor https://registry.platformio.org/libraries/markyue/Panda_SoftMasterI2C/installation
 
-**DATA DO**: data output,10bit,range: 0 to 1023,1 represent 0.01mm.
+**DATA DO**: data output from sensor,10bit,range: 0 to 1023,1 represent 0.01mm.
 
 **DATA  DI** :  data input,10bit,range: 0 to 1023, 1 represent 0.1mm, (0 1 ... 39 represent 0mm 0.1mm ... 3.9mm) 
 
