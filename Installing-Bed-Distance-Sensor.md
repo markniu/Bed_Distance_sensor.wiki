@@ -106,7 +106,7 @@ M102   S-1     //Read sensor information
 
 **2. Auto Bed Leveling with G29**
 
-Another way to do auto bed leveling is like BLtouch with G29,just add a line G29 before G28.
+Another way to do auto bed leveling is like BLtouch with G29,just add a line G29 below G28.
 
 ## Example 
  [SKR_V1.4](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/skrv1_4.jpg)
