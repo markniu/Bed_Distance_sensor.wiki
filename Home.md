@@ -4,4 +4,4 @@
 
 * #### [Display Distance on LCD](https://github.com/markniu/Bed_Distance_sensor/wiki/Display-BD-sensor-value-on-LCD)
 
-* #### [Data Protocol](https://github.com/markniu/Bed_Distance_sensor/wiki/Data Protocol)
+* #### [Data Protocol](https://github.com/markniu/Bed_Distance_sensor/wiki/Data-Protocol)
