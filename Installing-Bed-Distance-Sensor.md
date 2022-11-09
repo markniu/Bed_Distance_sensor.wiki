@@ -1,16 +1,4 @@
-
-## Step1. Mount the BDsensor near to the hot end
-
-
-![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Connection.jpg) 
-
-After mounted we need to make sure that the bed plate is in the detection range of the BDsensor. Moving Z axis a little up about 0.6mm from the bed plate and check if there is a little light on from the BDsensor.
-
-there is a light from the sensor if the metal plate is in the sensor range,
-note: the LED from the sensor is too weak to see in bright room.
-![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/light0.jpg) 
-
-## Step2. Attach the sensor cable to the mainboard
+## Step1. Attach the sensor cable to the mainboard
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly if your mainboard has,for example:
 ```
  5V -- 5V(red)
@@ -18,6 +6,16 @@ GND -- GND(black)
  S  -- CLK(green)
 Zmin-- SDA(white)
 ```  
+## Step2. Mount the BDsensor near to the hot end
+
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/light0.jpg) 
+there is a light from the sensor if the metal plate is in the sensor range,
+note: the LED from the sensor is too weak to see in bright room.
+
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Connection.jpg) 
+
+After mounted we need to make sure that the bed plate is in the detection range of the BDsensor. Moving Z axis a little up about 0.6mm from the bed plate and check if there is a little light on from the BDsensor.
+
 ## Step3. Configure & flash Marlin firmware
 
 The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can download the latest here: https://github.com/MarlinFirmware/Marlin
