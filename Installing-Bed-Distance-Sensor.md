@@ -46,8 +46,8 @@ to
 
 Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
 
-
-Configure the pins for the SDA and SCL of the BDsensor in your pins file(E.g. pins_PANDA_PI_V29.h) by adding the following 3 lines:
+### Edit pins_boardname.h
+Configure the pins for the SDA and SCL of the BDsensor in your pins file pins_boardname.h (E.g. `pins_PANDA_PI_V29.h`) by adding the following 3 lines:
 ``` 
 #define  I2C_BD_SDA_PIN    PC6   // Please change to the actual number which the SDA wire is connected to your mainboard
 #define  I2C_BD_SCL_PIN    PB2   // Please change to the actual number which the SCL wire is connected to your mainboard
