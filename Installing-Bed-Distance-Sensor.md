@@ -109,6 +109,7 @@ M102   S-1     //Read sensor information
 Another way to do auto bed leveling is like BLtouch with G29,just add a line G29 below G28.
 
 ## Example 
- [SKR_V1.4](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/skrv1_4.jpg)  [Creality V4.2.7](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/21110408.jpg)
+ 1. [Creality V4.2.7](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/21110408.jpg)
+ 2. [SKR_V1.4](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/skrv1_4.jpg)  
 
 ## Install video: https://www.pandapi3d.com/post/install-bed-distance-sensor-video
