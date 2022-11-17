@@ -66,9 +66,11 @@ and edit the value like the following
 ``` 
 in the Configuration.h
 
+## Step4. Display BD sensor value on LCD
 
+[Display on LCD12864](https://github.com/markniu/Bed_Distance_sensor/wiki/Display-BD-sensor-value-on-LCD)
 
-## Step4. Calibration 
+## Step5. Calibration 
 1)Move the Nozzle down until it just touch the bed plate(The BDsensor will use this position as the 0 point).
 
 2)Reboot the printer, Send gcode M102 S-6,then it will move the z axis slowly up 0.1mm everytime until it reach to 3.9mm.done
@@ -80,7 +82,7 @@ There is also a Calibrate Tools to do that:https://github.com/markniu/Bed_Distan
 
 Note: data value 1015 or > 1010 that means out of sensor range. if the value of the first 5 points(0~0.5mm) or more are in the range 0 to 1000, and the increased value delta is >=10 that means calibrate successful.like the graph shown above.
 
-## Step5. Test and printing
+## Step6. Test and printing
 
 Menu bed level
 
@@ -109,7 +111,7 @@ M102   S-1     //Read sensor information
 Another way to do auto bed leveling is like BLtouch with G29,just add a line G29 below G28.
 
 ## Example 
- 1. [Creality V4.2.7](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/21110408.jpg)
+ 1. [Creality V4.2.x](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/21110408.jpg)
  2. [SKR_V1.4](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/skrv1_4.jpg)  
 
 ## Install video: https://www.pandapi3d.com/post/install-bed-distance-sensor-video
