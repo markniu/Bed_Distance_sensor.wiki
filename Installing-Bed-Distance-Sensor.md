@@ -1,4 +1,4 @@
-## Step1. Attach the sensor cable to the mainboard
+## Step1. Attach the sensor cable to the mainboard [Video](https://www.youtube.com/watch?v=fPwIH4phbgM)
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly if your mainboard has,for example:
 ```
  5V -- 5V(red)
@@ -16,7 +16,7 @@ note: the LED from the sensor is too weak to see in bright room.
 
 After mounted we need to make sure that the bed plate is in the detection range of the BDsensor. Moving Z axis a little up about 0.6mm from the bed plate and check if there is a little light on from the BDsensor.
 
-## Step3. Configure & flash Marlin firmware
+## Step3. Configure & flash Marlin firmware [Video](https://www.youtube.com/watch?v=0T2bbuZYJtM)
 
 The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can download the latest here: https://github.com/MarlinFirmware/Marlin
  What do you need is change the configure file and pins file. 
