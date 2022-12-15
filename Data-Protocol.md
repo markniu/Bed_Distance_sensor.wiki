@@ -5,7 +5,9 @@
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/0220517153950.png) 
 
-This is not a standard I2C, that have no address transfer in the timing diagram.the reason for not use standard I2C is that we need quik response of the sensor when homing z axis in 3D printer.there is a softwareI2C library for this sensor https://registry.platformio.org/libraries/markyue/Panda_SoftMasterI2C/installation
+This is not a standard I2C, the difference from standard I2C: it have no address transfer in the timing diagram. the reason for that is we need to get quick response from the sensor when homing z axis in 3D printer. fortunately, there is a softwareI2C library for this sensor 
+
+https://registry.platformio.org/libraries/markyue/Panda_SoftMasterI2C/installation
 
 **DATA DO**: data output from sensor,10bit,range: 0 to 1023,1 represent 0.01mm(e.g. 46 means the measure distance is 0.46mm).
 
