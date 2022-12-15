@@ -46,7 +46,9 @@ Following is the reading version process
 41. Move the bed distance sensor to the 3.9 mm postion,then send data 39 to sensor `BD_i2c_write(39);` 
 42. Send command CMD_END_CALIBRATE `BD_i2c_write(CMD_END_CALIBRATE);` the sensor will store above 40 calibration data.
 
-Source code in marlin firmware: https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp#L148
+Source code in marlin firmware: 
+
+https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp#L148
 
 
 ## Read Calibration raw data:
@@ -62,7 +64,9 @@ Following is the reading version process
 41. Read 40th calibration raw data `BD_i2c_read()&0x3ff;` 
 42. Send command CMD_END_READ_CALIBRATE_DATA`BD_i2c_write(CMD_END_READ_CALIBRATE_DATA);`
 
-Source code in marlin firmware: https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp#L133
+Source code in marlin firmware: 
+
+https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp#L133
 
 
 ## Auto adjust hotend in real time:
@@ -74,16 +78,30 @@ Send gcode command :
 
 Read the current z value from BDsensor and compare it to software setting z value and adjust it with Baby Step function(BABYSTEPPING) in marlin firmware 
 
+Source code in marlin firmware: 
+
 https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp#L99
 
+## Works as Z Endstop:
 
-About above process, you can reference bdl.cpp in the marlin code https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp
+**How it works:**
+
+If the Z current value read from BDsensor is below 0.01mm then set the endstop pin value to zero else one.
+
+Source code in marlin firmware:
+
+ `endstops.bdp_state_update(z_sensor <= 0.01f);` it's in Marlin/src/feature/bedlevel/bdl/bdl.cpp
+
+`static void bdp_state_update(const bool z_state) { bdp_state = z_state; }`it's in Marlin/src/module/endstops.h
+
+`#define READ_ENDSTOP(P) ((P == Z_MIN_PIN) ? bdp_state : READ(P))` it's in Marlin/src/module/endstops.cpp
 
 
 
 
-### Arduino Testing code:
-here is a simple arduino testing code for understanding, you can read the distance data from BDsensor after init the communication port.
+
+### Arduino Testing code without marlin firmware:
+here is a simple arduino testing code for understanding, you can read the distance data from BDsensor after init the i2c port.
 
 ```
 void setup() {
