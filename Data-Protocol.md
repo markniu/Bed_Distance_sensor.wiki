@@ -88,7 +88,7 @@ https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/be
 
 **How it works:**
 
-If the Z current value read from BDsensor is below 0.01mm then set the endstop pin value to zero else one.
+If the Z current value reading from BDsensor is below 0.01mm then set the endstop pin value to zero else one.
 
 Source code in marlin firmware:
 
