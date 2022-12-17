@@ -37,6 +37,13 @@ to
 
 `#define HOMING_FEEDRATE_MM_M { (50*60), (50*60), (1*60) }`
 
+and make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN is opened and USE_PROBE_FOR_Z_HOMING is disabled like the following
+``` 
+#define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
+// Force the use of the probe for Z-axis homing
+//#define USE_PROBE_FOR_Z_HOMING
+``` 
+
 ### Edit Configuration_adv.h
 
 `#define BABYSTEPPING`
