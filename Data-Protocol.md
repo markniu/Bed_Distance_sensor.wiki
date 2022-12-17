@@ -1,5 +1,5 @@
 
-### This document is for software engineer who wants to implicate Bed Distance sensor to other platform.
+### This document is for developer who wants to implicate Bed Distance sensor to other platform.
 
 ## Timing Diagrams:
 
