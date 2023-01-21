@@ -24,3 +24,14 @@ scl_pin: PB1
 delay: 800000 
 z_offset:0 
 ```
+
+After installing, please test it by sending the following gcode command
+```
+M102   S-1     //Read sensor information
+M102   S-5     //Read raw Calibrate data
+```
+and then calibrate:
+
+```
+M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed,and then the printer restarted. 
+```
