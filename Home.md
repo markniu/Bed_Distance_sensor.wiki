@@ -6,4 +6,4 @@
 
 * #### [Data Protocol](https://github.com/markniu/Bed_Distance_sensor/wiki/Data-Protocol)
 
-* #### [Data Protocol](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
+* #### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
