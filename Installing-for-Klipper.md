@@ -30,8 +30,15 @@ After installing, please test it by sending the following gcode command
 M102   S-1     //Read sensor information
 M102   S-5     //Read raw Calibrate data
 ```
-and then calibrate:
+Calibration:
+
+1)Move the Nozzle down until it just touch the bed plate(The BDsensor will use this position as the 0 point).
+
+2)Reboot the printer, Send gcode M102 S-6,then it will move the z axis slowly up 0.1mm everytime until it reach to 3.9mm.done
+
+you can check whether the BDsensor has been calibrated successful by sending gcode M102   S-5  to read the raw calibration data from BDsensor.
 
 ```
 M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed,and then the printer restarted. 
 ```
+
