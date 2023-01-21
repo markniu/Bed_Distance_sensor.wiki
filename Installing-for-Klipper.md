@@ -1,4 +1,4 @@
-Since the code is still in Beta, it have not been committed to the offical klipper github,so need to change the clone link while install klipper for Bed Distance sensor:
+Since the code is still in Beta, it have not been committed to the official klipper github,so need to change the clone link while install klipper for Bed Distance sensor:
 
 instead the following command line 
 ```
