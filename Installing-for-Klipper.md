@@ -24,6 +24,17 @@ scl_pin: PB1
 delay: 800000 
 z_offset:0 
 ```
+If there is [display] in your printer.cfg, you can just add in `BD_display:` for display distance value on the screen.
+```
+[display]
+lcd_type: st7920
+cs_pin: EXP1_4
+sclk_pin: EXP1_5
+sid_pin: EXP1_3
+encoder_pins: ^EXP2_3, ^EXP2_5
+click_pin: ^!EXP1_2
+BD_display:
+```
 
 After installing, please test it by sending the following gcode command
 ```
