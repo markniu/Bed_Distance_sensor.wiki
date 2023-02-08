@@ -13,7 +13,7 @@ git clone  https://github.com/markniu/klipper.git
 chmod 777 ./klipper/scripts/*
 ./klipper/scripts/install-octopi.sh
 ```
-other stepps are the same as offical klipper documents: https://www.klipper3d.org/Installation.html
+other steps are the same as official klipper documents: https://www.klipper3d.org/Installation.html
 
 Add the following text into your printer.cfg, and also do not forgot to edit the sda_pin and scl_pin to yours
 
