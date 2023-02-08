@@ -1,6 +1,6 @@
-Since the code is still in Beta, it have not been committed to the official klipper github,so need to change the clone link while install klipper for Bed Distance sensor:
-
-instead the following command line 
+The code for BDsensor have been send to official klipper github: https://github.com/Klipper3d/klipper/pull/6031 
+before it is merged to master branch you should instead the following command line
+ 
 ```
 git clone https://github.com/Klipper3d/klipper
 ./klipper/scripts/install-octopi.sh
