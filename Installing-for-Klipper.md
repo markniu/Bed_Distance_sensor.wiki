@@ -9,7 +9,8 @@ git clone https://github.com/Klipper3d/klipper
 to
 
 ```
-git clone  https://github.com/markniu/klipper.git
+git clone https://github.com/markniu/klipper-for-pull.git
+mv klipper-for-pull/ klipper
 chmod 777 ./klipper/scripts/*
 ./klipper/scripts/install-octopi.sh
 ```
