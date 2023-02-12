@@ -116,3 +116,7 @@ Another way to do auto bed leveling is like BLtouch with G29,just add a line G29
  2. [SKR_V1.4](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/skrv1_4.jpg)  
 
 ## Install video: https://www.pandapi3d.com/post/install-bed-distance-sensor-video
+
+**Note:**
+* Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
+* If the first raw calibration data returned by the M102 S-5 is greater than 600, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
