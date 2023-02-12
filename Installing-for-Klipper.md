@@ -54,4 +54,6 @@ you can check whether the BDsensor has been calibrated successful by sending gco
 ```
 M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed,and then the printer restarted. 
 ```
-**Note**: Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
+**Note**: 
+* Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
+* If the firs Raw Calibrate datas that returned back after M102 S-5 bigger than 600, means the sensor installed is too high,you need to reinstall it closer to bed.
