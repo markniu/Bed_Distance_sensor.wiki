@@ -56,4 +56,4 @@ M102   S-6     //Start Calibrate,before that make sure the nozzle is just touche
 ```
 **Note**: 
 * Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
-* If the first raw calibration data returned by the M102 S-5 is greater than 600, the sensor is mounted too high and needs to be remounted closer to the bed. At the same time, make sure that the second data is greater than the first data value by more than 10
+* If the first raw calibration data returned by the M102 S-5 is greater than 600, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
