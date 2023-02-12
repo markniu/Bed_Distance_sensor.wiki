@@ -40,7 +40,7 @@ BD_display:
 After installing, please test it by sending the following gcode command
 ```
 M102   S-1     //Read sensor information
-M102   S-2     //Read one distance value
+M102   S-2     //Read one distance value, only supported in klipper now
 M102   S-5     //Read raw Calibrate data
 ```
 Calibration:
