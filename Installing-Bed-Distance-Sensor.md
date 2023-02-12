@@ -8,13 +8,7 @@ Zmin-- SDA(white)
 ```  
 ## Step2. Mount the BDsensor near to the hot end
 
-![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/light0.jpg) 
-there is a light from the sensor if the metal plate is in the sensor range,
-note: the LED from the sensor is too weak to see in bright room.
-
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Connection.jpg) 
-
-After mounted we need to make sure that the bed plate is in the detection range of the BDsensor. Moving Z axis a little up about 0.6mm from the bed plate and check if there is a little light on from the BDsensor.
 
 ## Step3. Configure & flash Marlin firmware [Video](https://www.youtube.com/watch?v=0T2bbuZYJtM)
 
