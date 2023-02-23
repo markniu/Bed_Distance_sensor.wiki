@@ -1,4 +1,4 @@
-The code for BDsensor have been send to official klipper github: https://github.com/Klipper3d/klipper/pull/6031 
+1. The source code of this BDsensor have been pull request to official klipper github: https://github.com/Klipper3d/klipper/pull/6031 
 before it is merged to master branch you should instead the following command line
  
 ```
@@ -16,7 +16,7 @@ chmod 777 ./klipper/scripts/*
 ```
 other steps are the same as official klipper documents: https://www.klipper3d.org/Installation.html
 
-Add the following text into your printer.cfg, and also do not forgot to edit the sda_pin and scl_pin to yours
+2. Add the following text into your printer.cfg, and also do not forgot to edit the sda_pin and scl_pin to yours
 
 ```
 [BDsensor] 
@@ -25,7 +25,9 @@ scl_pin: PB1
 delay: 800000 
 z_offset:0 
 ```
-If there is [display] in your printer.cfg, you can just add in `BD_display:` for display distance value on the screen.
+here the `z_offset` must be set as 0.  if the communication of software i2c is not stable you can adjust this `delay` value.
+
+3. If there is [display] in your printer.cfg, you can add in `BD_display:` that will let the distance value shown on the screen.
 ```
 [display]
 lcd_type: st7920
@@ -37,13 +39,13 @@ click_pin: ^!EXP1_2
 BD_display:
 ```
 
-After installing, please test it by sending the following gcode command
+4. After installing, please test it by sending the following gcode command
 ```
 M102   S-1     //Read sensor information
 M102   S-2     //Read one distance value, only supported in klipper now
 M102   S-5     //Read raw Calibrate data
 ```
-Calibration:
+5. Calibration:
 
 1)Move the Nozzle down until it just touch the bed plate(The BDsensor will use this position as the 0 point).
 
