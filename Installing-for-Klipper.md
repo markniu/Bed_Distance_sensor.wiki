@@ -49,7 +49,7 @@ M102   S-5     //Read raw Calibrate data
 
 1)Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
 
-2)Reboot the printer, Send gcode M102 S-6,then it will move the z axis slowly up 0.1mm everytime until it reach to 3.9mm.done
+2)You must reboot the printer, and then Send gcode M102 S-6,then it will move the z axis slowly up 0.1mm everytime until it reach to 3.9mm.done
 
 you can check whether the BDsensor has been calibrated successful by sending gcode M102   S-5  to read the raw calibration data from BDsensor.
 
