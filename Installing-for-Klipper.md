@@ -20,8 +20,8 @@ other steps are the same as official klipper documents: https://www.klipper3d.or
 
 ```
 [BDsensor] 
-sda_pin: PB0
-scl_pin: PB1 
+sda_pin: PB0  #white wire SDA
+scl_pin: PB1  #Green wire CLK
 delay: 800000 
 z_offset:0 
 ```
