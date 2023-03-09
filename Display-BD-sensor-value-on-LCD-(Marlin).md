@@ -1,6 +1,6 @@
 
 
-Display the BD sensor value on LCD if your LCD support this gcode command [M117](https://marlinfw.org/docs/gcode/M117.html)(Set the status line message on the LCD.) for example LCD12864
+Display the BD sensor value on LCD if your LCD support this gcode command [M117](https://marlinfw.org/docs/gcode/M117.html)(Set the status line message on the LCD) for example LCD12864
 
 ### Edit Marlin\src\feature\bedlevel\bdl\bdl.cpp
 add several source code lines about M117 under the line `endstops.bdp_state_update(z_sensor <= 0.01f);` in the file `Marlin\src\feature\bedlevel\bdl\bdl.cpp`
