@@ -27,6 +27,15 @@ z_offset:0
 ```
 here the `z_offset` must be set as 0.  if the communication of software i2c is not stable you can adjust this `delay` value.
 
+Here is an example of configuration for MKS_Robin_NanoV3
+```
+[BDsensor]
+sda_pin: PB2  #white wire SDA
+scl_pin: PA8  #Green wire CLK
+delay: 18000  # this value should be not less than 18000 for STM32F407
+z_offset:0
+```
+
 3. If there is [display] in your printer.cfg, you can add in `BD_display:` that will let the distance value shown on the screen.
 ```
 [display]
@@ -41,10 +50,17 @@ BD_display:
 
 4. After installing, please test it by sending the following gcode command
 ```
-M102   S-1     //Read sensor information
+M102   S-1     //Read sensor information,
 M102   S-2     //Read one distance value, only supported in klipper now
 M102   S-5     //Read raw Calibrate data
 ```
+ Checking the wire connection by `M102 S-1`. Here is an example of return messsage after we send` M102 S-1 `
+```
+Send: M102 S-1
+Recv: V1.0 pandapi3d.com
+```
+ 
+
 5. Calibration:
 
 1)Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
@@ -61,4 +77,7 @@ For understanding,please see the following example of the raw calibrate data tha
 
 **Note**: 
 * Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
+
 * If the first raw calibration data returned by the M102 S-5 is greater than 600, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
+
+* 
