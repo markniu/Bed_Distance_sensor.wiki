@@ -81,4 +81,4 @@ For understanding,please see the following example of the raw calibrate data tha
 
 * If the first raw calibration data returned by the M102 S-5 is greater than 600, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
 
-* If you reset the klipper or MCU by software/reset command, the BDsensor should be reset by hardware sometimes.
+* If you reset the klipper or MCU by software/reset command, the BDsensor should be reset too by hardware sometimes.
