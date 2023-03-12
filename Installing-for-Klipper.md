@@ -37,7 +37,14 @@ z_offset:0 # this `z_offset` must be set as 0.
 ```
  If the communication of software i2c is not stable you can increase this `delay` value.
 
-**3. If there is [display] in your printer.cfg**, you can add in `BD_display:` that will let the distance value shown on the screen.
+**3. Let BDsensor works as an endstop while homing Z axis**, Edit the endstop_pin in `[stepper_z]`,and disable the `position_endstop` as following 
+
+```
+endstop_pin: probe:z_virtual_endstop
+#position_endstop: 0.5
+```
+
+**4. If there is [display] in your printer.cfg**, you can add in `BD_display:` that will let the distance value shown on the screen.
 ```
 [display]
 lcd_type: st7920
@@ -49,7 +56,7 @@ click_pin: ^!EXP1_2
 BD_display:
 ```
 
-**4. After installing, please test it by sending the following gcode command**
+**5. After installing, please test it by sending the following gcode command**
 ```
 M102   S-1     //Read sensor information,
 M102   S-2     //Read one distance value, only supported in klipper now
@@ -62,7 +69,7 @@ Recv: V1.0 pandapi3d.com
 ```
  
 
-**5. Calibration:**
+**6. Calibration:**
 
 1)Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
 
