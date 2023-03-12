@@ -37,7 +37,7 @@ z_offset:0 # this `z_offset` must be set as 0.
 ```
  If the communication of software i2c is not stable you can increase this `delay` value.
 
-**3. Let BDsensor works as an endstop while homing Z axis**, Edit the endstop_pin in `[stepper_z]`,and disable the `position_endstop` as following 
+**3. Let BDsensor works as an endstop while homing Z axis**, Edit the endstop_pin in `[stepper_z]`,and disable the `position_endstop` as follows 
 
 ```
 endstop_pin: probe:z_virtual_endstop
