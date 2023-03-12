@@ -1,4 +1,4 @@
-1. The source code of this BDsensor have been pull request to official klipper github: https://github.com/Klipper3d/klipper/pull/6031 
+**1. The source code of this BDsensor** have been pull request to official klipper github: https://github.com/Klipper3d/klipper/pull/6031 
 before it is merged to master branch you should instead the following command line
  
 ```
@@ -16,16 +16,16 @@ chmod 777 ./klipper/scripts/*
 ```
 other steps are the same as official klipper documents: https://www.klipper3d.org/Installation.html
 
-2. Add the following text into your printer.cfg, and also do not forgot to edit the sda_pin and scl_pin to yours
+**2. Add the following text into your printer.cfg**, and also do not forgot to edit the sda_pin and scl_pin to yours
 
+Here is an example of configuration for Creality V4.2.7
 ```
 [BDsensor] 
 sda_pin: PB0  #white wire SDA
 scl_pin: PB1  #Green wire CLK
-delay: 800000 
-z_offset:0 
+delay: 15000 # this value should be not less than 15000 for STM32F103
+z_offset:0 # this `z_offset` must be set as 0. 
 ```
-here the `z_offset` must be set as 0.  if the communication of software i2c is not stable you can adjust this `delay` value.
 
 Here is an example of configuration for MKS_Robin_NanoV3
 ```
@@ -33,10 +33,11 @@ Here is an example of configuration for MKS_Robin_NanoV3
 sda_pin: PB2  #white wire SDA
 scl_pin: PA8  #Green wire CLK
 delay: 18000  # this value should be not less than 18000 for STM32F407
-z_offset:0
+z_offset:0 # this `z_offset` must be set as 0. 
 ```
+ If the communication of software i2c is not stable you can increase this `delay` value.
 
-3. If there is [display] in your printer.cfg, you can add in `BD_display:` that will let the distance value shown on the screen.
+**3. If there is [display] in your printer.cfg**, you can add in `BD_display:` that will let the distance value shown on the screen.
 ```
 [display]
 lcd_type: st7920
@@ -48,7 +49,7 @@ click_pin: ^!EXP1_2
 BD_display:
 ```
 
-4. After installing, please test it by sending the following gcode command
+**4. After installing, please test it by sending the following gcode command**
 ```
 M102   S-1     //Read sensor information,
 M102   S-2     //Read one distance value, only supported in klipper now
@@ -61,7 +62,7 @@ Recv: V1.0 pandapi3d.com
 ```
  
 
-5. Calibration:
+**5. Calibration:**
 
 1)Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
 
