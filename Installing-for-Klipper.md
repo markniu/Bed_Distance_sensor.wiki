@@ -27,11 +27,11 @@ delay: 15000 # this value should be not less than 15000 for STM32F103
 z_offset:0 # this `z_offset` must be set as 0. 
 ```
 
-Here is an example of configuration for MKS_Robin_NanoV3
+Here is an example of configuration for MKS_Robin_NanoV3 and BIGTREETECH Octopus
 ```
 [BDsensor]
-sda_pin: PB2  #white wire SDA
-scl_pin: PA8  #Green wire CLK
+sda_pin: PB2  #white wire SDA,Octopus--->PB7
+scl_pin: PA8  #Green wire CLK,Octopus--->PB6
 delay: 18000  # this value should be not less than 18000 for STM32F407 and STM32F446
 z_offset:0 # this `z_offset` must be set as 0. 
 ```
