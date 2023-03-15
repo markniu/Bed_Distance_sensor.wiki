@@ -70,7 +70,7 @@ M102   S-1     //Read sensor information,
 M102   S-2     //Read one distance value, only supported in klipper now
 M102   S-5     //Read raw Calibrate data
 ```
- **Check the connection** by `M102 S-1`. Here is an example of return messsage after we send` M102 S-1 `
+ **Check the connection** by `M102 S-1`. Here is an example of return messsage.
 ```
 Send: M102 S-1
 Recv: V1.0 pandapi3d.com
