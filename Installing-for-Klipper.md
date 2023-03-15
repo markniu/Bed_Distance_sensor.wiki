@@ -115,7 +115,7 @@ Recv: x:open y:open z:TRIGGERED
 * Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
 
 * If the first raw calibration data returned by the M102 S-5 is greater than 600, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
-    + FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?
-    - that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10
+    + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
+    - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10`
 
 * If you reset the klipper or MCU by software/reset command, the BDsensor should be reset too by hardware sometimes.
