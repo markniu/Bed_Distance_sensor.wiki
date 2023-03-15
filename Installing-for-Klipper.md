@@ -78,16 +78,16 @@ Recv: V1.0 pandapi3d.com
 
 **6. Calibration:**
 
-1)Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
+ * Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
 
-2)You must reboot the printer, then you can send calibrate gcode `M102 S-6` , it will move the Z axis slowly up 0.1mm every time until it reach to 3.9 mm. done
+ * You should repower the printer, then sending `M102 S-6`, the printer will move the Z axis slowly up 0.1mm every time until it reach to 3.9 mm. 
 
-you can check whether the BDsensor has been calibrated successful by sending gcode M102   S-5  to read the raw calibration data from BDsensor.
+ * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that return the raw calibration data store in BDsensor.
 
 ```
-M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed,and then the printer restarted. 
+M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed, and then restart the printer. 
 ```
-For understanding,please see the following example of the raw calibrate data that returned by M102 S-5,
+For understanding, please see the following example of the raw calibrate data that returned by M102 S-5,
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/data.jpg) 
 
 ###  Check the Z endstop by `M119`
