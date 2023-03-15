@@ -16,7 +16,8 @@ chmod 777 ./klipper/scripts/*
 ```
 other steps are the same as official klipper documents: https://www.klipper3d.org/Installation.html
 
-**2. Add the following text into your printer.cfg**, and also do not forgot to edit the sda_pin and scl_pin to yours
+**2. Add the section [BDsensor] into the printer.cfg** 
+ Edit the sda_pin and scl_pin to yours, also do not forgot to delete or comment other probe section like BLtouch.
 
 Here is an example of configuration for Creality V4.2.7
 ```
