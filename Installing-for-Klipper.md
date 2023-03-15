@@ -32,14 +32,14 @@ Here is an example of configuration for MKS_Robin_NanoV3
 [BDsensor]
 sda_pin: PB2  #white wire SDA
 scl_pin: PA8  #Green wire CLK
-delay: 18000  # this value should be not less than 18000 for STM32F407
+delay: 18000  # this value should be not less than 18000 for STM32F407 and STM32F446
 z_offset:0 # this `z_offset` must be set as 0. 
 ```
  If the communication of software i2c is not stable you can increase this `delay` value.
 
 **3. Let the BDsensor works as an endstop while homing Z axis**.
 
-replace the endstop pin number to `probe:z_virtual_endstop` in `[stepper_z]`,and disable the `position_endstop` as follows 
+Replace the endstop pin number to `probe:z_virtual_endstop` in `[stepper_z]`,and disable the `position_endstop` as follows 
 
 ```
 [stepper_z]
@@ -70,12 +70,11 @@ M102   S-1     //Read sensor information,
 M102   S-2     //Read one distance value, only supported in klipper now
 M102   S-5     //Read raw Calibrate data
 ```
- Checking the wire connection by `M102 S-1`. Here is an example of return messsage after we send` M102 S-1 `
+ **Check the connection** by `M102 S-1`. Here is an example of return messsage after we send` M102 S-1 `
 ```
 Send: M102 S-1
 Recv: V1.0 pandapi3d.com
 ```
- 
 
 **6. Calibration:**
 
@@ -90,6 +89,27 @@ M102   S-6     //Start Calibrate,before that make sure the nozzle is just touche
 ```
 For understanding,please see the following example of the raw calibrate data that returned by M102 S-5,
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/data.jpg) 
+
+###  Check the Z endstop by `M119`
+
+Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
+
+This is the return message after sending M119 command(Reporting endstop status).
+```
+Send: M119
+Recv: x:open y:open z:open
+```
+1) make sure the z motors off/unlock 
+
+2) move the z axis down with hand until the nozzle close the bed
+
+3) send `M102 S-2`, the return value should be 0.00mm and then send M119 again, you can see the z endstop is triggered now.
+ 
+```
+Send: M119
+Recv: x:open y:open z:TRIGGERED
+```
+4) If all above steps are right, then you can homing z axis now.
 
 **Note**: 
 * Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
