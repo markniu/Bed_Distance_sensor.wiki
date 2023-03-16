@@ -51,10 +51,10 @@ Source code in marlin firmware:
 https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp#L148
 
 
-## Read Calibration raw data steps:
+## Read Calibration raw data:
 Send gcode command `M102   S-5 ` to read sensor version.
 
-Following is the reading version process
+Following is the reading version steps
 1. Send command CMD_START_READ_CALIBRATE_DATA `BD_i2c_write(CMD_START_READ_CALIBRATE_DATA);`
 2. Read first calibration raw data `BD_i2c_read()&0x3ff;` 
 3. Read second calibration raw data `BD_i2c_read()&0x3ff;`  
