@@ -5,9 +5,7 @@
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/0220517153950.png) 
 
-This is not a standard I2C, the difference from standard I2C is it have no address transfer in the timing diagram. the reason for that is we need to get quick response from the sensor when homing z axis in 3D printer. fortunately, there is a softwareI2C library for this sensor 
-
-https://registry.platformio.org/libraries/markyue/Panda_SoftMasterI2C/installation
+This is not a standard I2C, the protocol of standard I2C has address transfer in the timing diagram but this sensor has not. the reason for that is we need to get quick response from the sensor when homing z axis in 3D printer. Here is a [SoftwareI2C](https://registry.platformio.org/libraries/markyue/Panda_SoftMasterI2C/installation) library for this sensor, with this library we can connect this sensor to any 2 gpio pins on any MCU.
 
 **DATA DO**: data output from sensor,10bit,range: 0 to 1023,1 represent 0.01mm(e.g. 46 means the measure distance is 0.46mm).
 
@@ -23,7 +21,7 @@ data input >=1016 will be recognized as command, for example:
 #define CMD_DISTANCD_RAWDATA_TYPE 1020       // switch output distance data type to raw data, default is mm (1 represent 0.01mm)
 
 ```
-## Version read process:
+## Read Version steps:
 Following is the reading version process
 1. Send command CMD_READ_VERSION `BD_i2c_write(CMD_READ_VERSION);`
 2. Read first byte of version text string(20 bytes) `BD_i2c_read()&0x3ff;` 
@@ -34,7 +32,7 @@ Following is the reading version process
 21. Read 20th byte of version text string `BD_i2c_read()&0x3ff;` 
 22. Send command CMD_END_READ_CALIBRATE_DATA `BD_i2c_write(CMD_END_READ_CALIBRATE_DATA);`
 
-## Calibration process:
+## Calibration steps:
 Send gcode command `M102   S-6 ` to read sensor version.
 
 Following is the reading version process
@@ -53,7 +51,7 @@ Source code in marlin firmware:
 https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/bedlevel/bdl/bdl.cpp#L148
 
 
-## Read Calibration raw data:
+## Read Calibration raw data steps:
 Send gcode command `M102   S-5 ` to read sensor version.
 
 Following is the reading version process
