@@ -117,6 +117,31 @@ Another way to do auto bed leveling is like BLtouch with G29,just add a line G29
 
 ## Install video: https://www.pandapi3d.com/post/install-bed-distance-sensor-video
 
+
+###  Check the Z endstop by `M119`
+
+Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
+
+This is the return message after sending M119 command(Reporting endstop status).
+```
+Send: M119
+Recv: x:open y:open z:open
+```
+ * make sure the z motors off/unlock 
+
+ * move the z axis down with hand until the nozzle close the bed
+
+ * send `M102 S-2`, the return value should be 0.00mm and then send M119 again, you can see the z endstop is triggered now.
+ 
+```
+Send: M119
+Recv: x:open y:open z:TRIGGERED
+```
+ * If all above steps are right, then you can homing z axis now.
+
 **Note:**
 * Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
+
 * If the first raw calibration data returned by the M102 S-5 is greater than 600, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
+    + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
+    - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10`
