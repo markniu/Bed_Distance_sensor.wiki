@@ -45,7 +45,7 @@ sample_retract_dist:0 # this `sample_retract_dist` must be set as 0.
 ```
  If the communication of software i2c is not stable you can increase this `delay` value.
 
-**Note**  the value of z_hop and horizontal_move_z should be smaller than klipper default 5mm, because the BDsensor no need to do pin down/up and also the sensing range is under 4mm. 
+**Note**  the value of z_hop and horizontal_move_z should be smaller than klipper default 5mm, because the BDsensor no need to do z axis up/down and also the sensing range is under 4mm. 
 here we set `z_hop:1.0` and `horizontal_move_z:0.8` as shown bellow.
 
 ```
