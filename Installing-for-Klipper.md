@@ -108,12 +108,13 @@ Recv: V1.0 pandapi3d.com
  * Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
 
  * You should repower the printer, then sending `M102 S-6`, the printer will move the Z axis slowly up 0.1mm every time until it reach to 3.9 mm. 
-
+Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that return the raw calibration data store in BDsensor.
 
 ```
 M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed, and then restart the printer. 
 ```
+
 For understanding, please see the following example of the raw calibrate data that returned by M102 S-5,
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/data.jpg) 
 
@@ -139,7 +140,6 @@ Recv: x:open y:open z:TRIGGERED
  * If all above steps are right, then you can homing z axis now.
 
 **Note**: 
-* Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
 
 * If the first raw calibration data returned by the M102 S-5 is greater than 600, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
     + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
