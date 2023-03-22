@@ -18,7 +18,7 @@ other steps are the same as official klipper documents: https://www.klipper3d.or
 
 * Install Fluidd
 
-Please run the following command that will replace the klipper code from my forked link after you install the Fulidd, Mainsail or other clients,and do not forget to compile the firmware klipper.bin and flash again to MCU.
+Please run the following command that will replace the klipper code from my forked link after you install the Fulidd, Mainsail or other clients,and do not forget to compile the firmware klipper.bin and flash again to MCU. also need to reboot the raspberry Pi after that.
 ```
 cd ~ 
 mv klipper klipper_bak
