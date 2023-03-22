@@ -1,5 +1,9 @@
 **1. The source code of this BDsensor** have been pull request to official klipper github: https://github.com/Klipper3d/klipper/pull/6031 
-before it is merged to master branch you should instead the following command line
+before it is merged to master branch we need to replace the klipper source code.
+
+* For Octopi
+
+we should instead the following command line
  
 ```
 git clone https://github.com/Klipper3d/klipper
@@ -16,9 +20,9 @@ chmod 777 ./klipper/scripts/*
 ```
 other steps are the same as official klipper documents: https://www.klipper3d.org/Installation.html
 
-* Install Fluidd
+* For Fluidd
 
-Please run the following command that will replace the klipper code from my forked link after you install the Fulidd, Mainsail or other clients,and do not forget to compile the firmware klipper.bin and flash again to MCU. also need to reboot the raspberry Pi after that.
+Please run the following command after we installed the Fulidd, Mainsail or other clients,and do not forget to compile the firmware klipper.bin and flash again to MCU. also need to reboot the raspberry Pi after that.
 ```
 cd ~ 
 mv klipper klipper_bak
