@@ -16,6 +16,17 @@ chmod 777 ./klipper/scripts/*
 ```
 other steps are the same as official klipper documents: https://www.klipper3d.org/Installation.html
 
+* Install Fluidd
+
+Please run the following command after you install the Fulidd,Mainsail or other clients
+```
+cd ~ 
+mv klipper klipper_bak
+git clone https://github.com/markniu/klipper-for-pull.git
+mv klipper-for-pull/ klipper
+```
+
+
 **2. Add the section [BDsensor] into the printer.cfg** 
  
 Edit the sda_pin and scl_pin to yours, also do not forgot to delete or comment other probe section like BLtouch because there can be only one probe section.
