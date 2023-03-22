@@ -18,12 +18,15 @@ other steps are the same as official klipper documents: https://www.klipper3d.or
 
 * Install Fluidd
 
-Please run the following command after you install the Fulidd,Mainsail or other clients
+Please run the following command that will replace the klipper code from my forked link after you install the Fulidd, Mainsail or other clients,and do not forget to compile the firmware klipper.bin and flash again to MCU.
 ```
 cd ~ 
 mv klipper klipper_bak
 git clone https://github.com/markniu/klipper-for-pull.git
 mv klipper-for-pull/ klipper
+cd ~/klipper/
+make menuconfig
+
 ```
 
 
