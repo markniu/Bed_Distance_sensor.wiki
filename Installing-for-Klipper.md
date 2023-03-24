@@ -60,6 +60,7 @@ z_offset:0 # this `z_offset` must be set as 0.
 x_offset: -34
 y_offset: 0
 sample_retract_dist:0 # this `sample_retract_dist` must be set as 0. 
+#BD_display:  # Display distance value on your screen if your screen support M117
 ```
  If the communication of software i2c is not stable you can increase this `delay` value.
 
@@ -97,19 +98,8 @@ endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 ```
 
-**4. If there is [display] in your printer.cfg**, you can add in `BD_display:` that will let the distance value shown on the screen.
-```
-[display]
-lcd_type: st7920
-cs_pin: EXP1_4
-sclk_pin: EXP1_5
-sid_pin: EXP1_3
-encoder_pins: ^EXP2_3, ^EXP2_5
-click_pin: ^!EXP1_2
-BD_display:
-```
 
-**5. After installing, please test it by sending the following gcode command**
+**4. After installing, please test it by sending the following gcode command**
 ```
 M102   S-1     //Read sensor information,
 M102   S-2     //Read one distance value, only supported in klipper now
@@ -121,7 +111,7 @@ Send: M102 S-1
 Recv: V1.0 pandapi3d.com
 ```
 
-**6. Calibration:**
+**5. Calibration:**
 
  * Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
 
