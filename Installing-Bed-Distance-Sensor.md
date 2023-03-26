@@ -42,7 +42,7 @@ and make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN is opened and USE_PROBE_FOR
 
 `#define BABYSTEPPING`
 
-`#define HOMING_BUMP_DIVISOR { 2, 2, 8 }       // Re-Bump Speed Divisor (Divides the Homing Feedrate)`
+`#define HOMING_BUMP_DIVISOR { 2, 2, 32 }       // Re-Bump Speed Divisor (Divides the Homing Feedrate)`
  
 
 Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
