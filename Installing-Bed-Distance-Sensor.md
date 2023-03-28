@@ -69,7 +69,7 @@ in the Configuration.h
 
 ## Step4. Display BD sensor value on LCD
 
-[For the printer with LCD12864](https://github.com/markniu/Bed_Distance_sensor/wiki/Display-BD-sensor-value-on-LCD)
+[For the printer with LCD12864](https://github.com/markniu/Bed_Distance_sensor/wiki/Display-BD-sensor-value-on-LCD-(Marlin))
 
 ## Step5. Calibration 
 1)Move the Nozzle down until it just touch the bed plate(The BDsensor will use this position as the 0 point).
