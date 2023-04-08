@@ -52,7 +52,7 @@ Configure the pins for the SDA and SCL of the BDsensor in your pins file pins_bo
 ``` 
 #define  I2C_BD_SDA_PIN    PC6   // Please change to the actual number which the SDA wire is connected to your mainboard
 #define  I2C_BD_SCL_PIN    PB2   // Please change to the actual number which the SCL wire is connected to your mainboard
-#define  I2C_BD_DELAY  20
+#define  I2C_BD_DELAY  20      // this value depends on the process speed of the MCU. here 20 is for the stm32f103(72MHz), higher value for higher MCU speed.
 ``` 
 if you want to do the auto bed leveling probe (G29) before print like normal BLtouch,
 Uncomment
@@ -69,7 +69,7 @@ in the Configuration.h
 
 ## Step4. Display BD sensor value on LCD
 
-[For the printer with LCD12864](https://github.com/markniu/Bed_Distance_sensor/wiki/Display-BD-sensor-value-on-LCD-(Marlin))
+[For the printer has status display](https://github.com/markniu/Bed_Distance_sensor/wiki/Display-BD-sensor-value-on-LCD-(Marlin)) like LCD12864 or some uart screen like ender3V2 ...
 
 ## Step5. Calibration 
 1)Move the Nozzle down until it just touch the bed plate(The BDsensor will use this position as the 0 point).
@@ -101,7 +101,7 @@ For example `M102 S2` below the G28 , that means it will only do bed leveling be
 Send `M102 S0`or`G28`or `M18` will disable bedlevel with BDsensor,BTW,this is disabled by default.
 
 ```
-M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed,and then the printer restarted. 
+M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed,and then the printer restarted. don't home z axis before this. 
 M102   S-5     //Read raw Calibrate data
 M102   S4      //Set the adjustable Z height value,e.g. M102 S4  means it will do adjusting while the Z height <=0.4mm , disable it by M102 S0.
 M102   S-1     //Read sensor information
