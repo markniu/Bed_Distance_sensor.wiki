@@ -22,15 +22,6 @@ The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can downlo
  ```#define BD_SENSOR```    
  ```#define Z_SAFE_HOMING``` 
 
-
-modify the Z homing speed:
-
-`#define HOMING_FEEDRATE_MM_M { (50*60), (50*60), (4*60) }`
-
-to
-
-`#define HOMING_FEEDRATE_MM_M { (50*60), (50*60), (1*60) }`
-
 and make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN and USE_PROBE_FOR_Z_HOMING is disabled like the following
 ``` 
 //#define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
