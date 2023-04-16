@@ -48,7 +48,7 @@ Configure the pins for the SDA and SCL of the BDsensor in your pins file pins_bo
 if you want to do the auto bed leveling probe (G29) before print like normal BLtouch,
 Uncomment
 
-`#define AUTO_BED_LEVELING_LINEAR`
+`#define AUTO_BED_LEVELING_BILINEAR`
 
 and edit the value like the following
 ``` 
