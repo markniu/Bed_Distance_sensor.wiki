@@ -46,7 +46,7 @@ z_offset:0 # this `z_offset` must be set as 0.
 x_offset: -34
 y_offset: 0
 sample_retract_dist:0 # this `sample_retract_dist` must be set as 0. 
-#BD_display:  # Display distance value on your screen if your screen support M117
+#no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
 ```
 
 Here is an example of configuration for MKS_Robin_NanoV3 and BIGTREETECH Octopus
