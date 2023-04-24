@@ -25,11 +25,10 @@ Please run the following command after we installed the Fulidd, Mainsail or othe
 ```
 cd ~ 
 mv klipper klipper_bak
-git clone https://github.com/markniu/klipper-for-pull.git
-mv klipper-for-pull/ klipper
+git clone https://github.com/markniu/klipper.git
 cd ~/klipper/
 make menuconfig
-
+make clean;make
 ```
 
 
