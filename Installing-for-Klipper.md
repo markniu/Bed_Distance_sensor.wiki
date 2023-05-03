@@ -59,7 +59,6 @@ z_offset:0 # this `z_offset` must be set as 0.
 x_offset: -34
 y_offset: 0
 sample_retract_dist:0 # this `sample_retract_dist` must be set as 0. 
-#BD_display:  # Display distance value on your screen if your screen support M117
 ```
  If the communication of software i2c is not stable you can increase this `delay` value.
 
