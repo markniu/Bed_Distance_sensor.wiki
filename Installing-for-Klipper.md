@@ -27,6 +27,7 @@ cd ~
 mv klipper klipper_bak
 git clone https://github.com/markniu/klipper.git
 cd ~/klipper/
+chmod 777 ./scripts/*
 make menuconfig
 make clean;make
 ```
