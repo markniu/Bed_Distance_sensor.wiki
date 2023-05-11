@@ -78,8 +78,8 @@ endstop_pin: probe:z_virtual_endstop
 
 **4. After installing, please test it by sending the following gcode command**
 ```
-M102   S-1     //Read sensor information,
-M102   S-2     //Read one distance value, only supported in klipper now
+M102   S-1     //Read sensor information
+M102   S-2     //Read one distance value
 M102   S-5     //Read raw Calibrate data
 ```
  **Check the connection** by `M102 S-1`. Here is an example of return messsage.
