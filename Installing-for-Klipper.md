@@ -1,35 +1,13 @@
-**1. The source code of this BDsensor** have been pull request to official klipper github: https://github.com/Klipper3d/klipper/pull/6031 
-before it is merged to master branch we need to replace the klipper source code.
+**1.Install patch into klipper firmware.** 
 
-* For Octopi
-
-we should instead the following command line
- 
+After installing klipper you can run the following command to install patch for the BDsensor.
 ```
-git clone https://github.com/Klipper3d/klipper
-./klipper/scripts/install-octopi.sh
-```
-
-to
-
-```
-git clone https://github.com/markniu/klipper.git
-chmod 777 ./klipper/scripts/*
-./klipper/scripts/install-octopi.sh
-```
-other steps are the same as official klipper documents: https://www.klipper3d.org/Installation.html
-
-* For Fluidd
-
-Please run the following command after we installed the Fulidd, Mainsail or other clients,and do not forget to compile the firmware klipper.bin and flash again to MCU. also need to reboot the raspberry Pi after that.
-```
-cd ~ 
-mv klipper klipper_bak
-git clone https://github.com/markniu/klipper.git
+cd ~
+git clone https://github.com/markniu/Bed_Distance_sensor.git
+python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
 cd ~/klipper/
-chmod 777 ./scripts/*
-make menuconfig
-make clean;make
+make clean
+make
 ```
 
 
