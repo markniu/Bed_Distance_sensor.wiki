@@ -90,7 +90,7 @@ Recv: V1.0 pandapi3d.com
 
 **5. Calibration:**
 
- * Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the 0 point)，about one A4 paper height(0.1mm)
+ * Move the Nozzle down until it just close to the bed plate (The BDsensor will use this position as the zero position)，about one A4 paper height(0.1mm)
 
  * You should repower the printer, then sending `M102 S-6`, the printer will move the Z axis slowly up 0.1mm every time until it reach to 3.9 mm. 
 Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
