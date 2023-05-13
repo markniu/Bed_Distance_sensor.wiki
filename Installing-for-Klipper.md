@@ -9,7 +9,7 @@ cd ~/klipper/
 make clean
 make
 ```
-
+then falsh again the klipper.bin into the control board.
 
 **2. Add the section [BDsensor] into the printer.cfg** 
  
