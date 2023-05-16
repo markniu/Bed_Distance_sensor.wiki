@@ -131,3 +131,5 @@ Recv: x:open y:open z:TRIGGERED
     - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10`
 
 * If you reset the klipper or MCU by software/reset command, the BDsensor should be reset too by hardware sometimes.
+
+* Please connect the BDsensor to the main board directly, don't connect it to the CAN board like EBB which the firmware in CAN board does not support now.
