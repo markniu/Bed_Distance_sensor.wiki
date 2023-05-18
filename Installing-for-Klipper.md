@@ -3,6 +3,8 @@
 After installing klipper you can run the following command to install patch for the BDsensor.
 ```
 cd ~
+mv klipper klipper_bak
+git clone https://github.com/Klipper3d/klipper
 git clone https://github.com/markniu/Bed_Distance_sensor.git
 python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
 cd ~/klipper/
