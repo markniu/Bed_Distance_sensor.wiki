@@ -122,6 +122,8 @@ This is the return message after sending M119 command(Reporting endstop status).
 Send: M119
 Recv: x:open y:open z:open
 ```
+if the z min is not in open,please check `#define Z_MAX_ENDSTOP_HIT_STATE HIGH` in your configuration.h
+
  * make sure the z motors off/unlock 
 
  * move the z axis down with hand until the nozzle close the bed
