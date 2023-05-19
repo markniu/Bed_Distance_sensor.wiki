@@ -100,8 +100,8 @@ Source code in marlin firmware:
 
 
 
-### Arduino Testing code without marlin firmware:
-here is a simple arduino testing code for understanding, you can read the distance data from BDsensor after init the i2c port.
+### Arduino Testing code:
+here is a simple arduino testing code. It read the distance data from BDsensor after initial the communication port.
 
 ```
 void setup() {
