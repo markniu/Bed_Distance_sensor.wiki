@@ -1,6 +1,6 @@
 **1.Install patch into klipper firmware.** 
 
-After installing klipper you can run the following command to install patch for the BDsensor.
+After installing klipper you can run the following command to install the patch of BDsensor.
 ```
 cd ~
 mv klipper klipper_bak
@@ -11,7 +11,7 @@ cd ~/klipper/
 make clean
 make
 ```
-then falsh again the klipper.bin into the control board.
+then flash again the klipper.bin into the control board.
 
 **2. Add the section [BDsensor] into the printer.cfg** 
  
