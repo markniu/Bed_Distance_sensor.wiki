@@ -96,10 +96,12 @@ For example `M102 S2` below the G28 , that means it will only do bed leveling be
 Send `M102 S0`or`G28`or `M18` will disable bedlevel with BDsensor,BTW,this is disabled by default.
 
 ```
-M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed,and then the printer restarted. don't home z axis before this. 
+M102   S-1     //Read sensor information, and we can use this for connection checking.
+M102   S-2     //Read current distance value
 M102   S-5     //Read raw Calibrate data
+M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed,and then the printer restarted. don't home z axis before this.
 M102   S4      //Set the adjustable Z height value,e.g. M102 S4  means it will do adjusting while the Z height <=0.4mm , disable it by M102 S0.
-M102   S-1     //Read sensor information
+
 ```
 
 **2. Auto Bed Leveling with G29**
