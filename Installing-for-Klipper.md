@@ -35,7 +35,7 @@ Here is an example of configuration for MKS_Robin_NanoV3 and BIGTREETECH Octopus
 [BDsensor]
 sda_pin: PB2  #white wire SDA,Octopus--->PB7
 scl_pin: PA8  #Green wire CLK,Octopus--->PB6
-delay: 20000  # this value should be not less than 20000 for STM32F407 and STM32F446
+delay: 20000  # this value should be not less than 20000 for STM32F407 and STM32F446, it should be 50000 or 70000 sometimes.
 z_offset:0 # this `z_offset` must be set as 0. 
 x_offset: -34
 y_offset: 0
