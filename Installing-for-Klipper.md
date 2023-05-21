@@ -1,10 +1,14 @@
 **1.Install patch into klipper firmware.** 
 
-After installing klipper you can run the following command to install the patch of BDsensor.
+updadte klipper.
 ```
 cd ~
 mv klipper klipper_bak
 git clone https://github.com/Klipper3d/klipper
+```
+After installing klipper you can run the following command to install the patch of BDsensor.
+
+```
 git clone https://github.com/markniu/Bed_Distance_sensor.git
 python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
 cd ~/klipper/
