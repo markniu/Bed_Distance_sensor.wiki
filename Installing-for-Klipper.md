@@ -22,7 +22,7 @@ Here is an example of configuration for Creality V4.2.7
 [BDsensor] 
 sda_pin: PB0  #white wire SDA
 scl_pin: PB1  #Green wire CLK
-delay: 18000 # this value should be not less than 18000 for STM32F103
+delay: 20 # 20us per pulse
 z_offset:0 # this `z_offset` must be set as 0. 
 x_offset: -34
 y_offset: 0
@@ -35,13 +35,12 @@ Here is an example of configuration for MKS_Robin_NanoV3 and BIGTREETECH Octopus
 [BDsensor]
 sda_pin: PB2  #white wire SDA,Octopus--->PB7
 scl_pin: PA8  #Green wire CLK,Octopus--->PB6
-delay: 20000  # this value should be not less than 20000 for STM32F407 and STM32F446, it should be 50000 or 70000 sometimes.
+delay: 20  # 20us per pulse
 z_offset:0 # this `z_offset` must be set as 0. 
 x_offset: -34
 y_offset: 0
 sample_retract_dist:0 # this `sample_retract_dist` must be set as 0. 
 ```
- If the communication of software i2c is not stable you can increase this `delay` value.
 
 **Note**  the value of z_hop and horizontal_move_z should be smaller than klipper default 5mm, because the BDsensor no need to do z axis up/down and also the sensing range is under 4mm. 
 here we set `z_hop:1.0` and `horizontal_move_z:0.8` as shown bellow.
