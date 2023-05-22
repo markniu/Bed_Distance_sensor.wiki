@@ -12,6 +12,7 @@ After installing klipper you can run the following command to install the patch 
 git clone https://github.com/markniu/Bed_Distance_sensor.git
 python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
 cd ~/klipper/
+make menuconfig
 make clean
 make
 ```
