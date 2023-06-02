@@ -49,8 +49,9 @@ no_stop_probe: # enable this for fast probe, the toolhead will not stop at the p
 ```
 
 **Note**  the value of z_hop and horizontal_move_z should be smaller than klipper default 5mm, because the BDsensor no need to do z axis up/down and also the sensing range is under 4mm. 
-here we set `z_hop:1.0` and `horizontal_move_z:0.8` as shown bellow.
+here we set `z_hop:1.0` and `horizontal_move_z:0.8` as shown bellow. 
 
+also don't forget to set the `horizontal_move_z` in the `[quad_gantry_level]` `[z_tilt]` if there they are.
 ```
 [safe_z_home]
 home_xy_position: 100, 100
