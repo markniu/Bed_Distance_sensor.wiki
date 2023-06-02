@@ -138,4 +138,3 @@ Recv: x:open y:open z:TRIGGERED
 
 * If you reset the klipper or MCU by software/reset command, the BDsensor should be reset too by hardware sometimes.
 
-* Please connect the BDsensor to the main board directly, don't connect it to the CAN board like EBB which the firmware in CAN board does not support now.
