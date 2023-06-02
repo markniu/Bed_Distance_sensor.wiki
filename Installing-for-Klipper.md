@@ -20,9 +20,9 @@ then flash again the klipper.bin into the control board.
 
 **2. Add the section [BDsensor] into the printer.cfg** 
  
-Edit the sda_pin and scl_pin to yours, also do not forgot to delete or comment other probe section like BLtouch because there can be only one probe section.
+Edit the sda_pin and scl_pin to yours, also do not forgot to delete or comment other probe section like BLtouch because there can be only one probe section. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB or MKS THR
 
-Here is an example of configuration for Creality V4.2.7
+Here is an example of configuration for connecting to mainboard Creality V4.2.7
 ```
 [BDsensor] 
 sda_pin: PB0  #white wire SDA
@@ -35,7 +35,7 @@ sample_retract_dist:0 # this `sample_retract_dist` must be set as 0.
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
 ```
 
-Here is an example of configuration for MKS THR36 tool header CAN modules
+Here is an example of configuration for connecting to the MKS THR36 tool header CAN modules
 ```
 [BDsensor] 
 scl_pin:MKS_THR:gpio20
