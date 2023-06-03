@@ -49,7 +49,7 @@ no_stop_probe: # enable this for fast probe, the toolhead will not stop at the p
 ```
 
 **Note**  The default value of `horizontal_move_z` is 5mm that is out of sensor range,
-under 2mm is recommended, here I set `horizontal_move_z:1` as shown bellow. 
+0.7~1.5mm is recommended, here I set `horizontal_move_z:1` as shown below. 
 
 also don't forget to set the `horizontal_move_z` in the `[quad_gantry_level]` `[z_tilt]` if there they are.
 ```
