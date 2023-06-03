@@ -48,8 +48,8 @@ y_offset: 0
 no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
 ```
 
-**Note**  the value of `horizontal_move_z` should be smaller than klipper default 5mm, because the sensing range of BDsensor is under 4mm. 
-here we set `horizontal_move_z:1` as shown bellow. 
+**Note**  The default value of `horizontal_move_z` is 5mm that is out of sensor range,
+under 2mm is recommended, here I set `horizontal_move_z:1` as shown bellow. 
 
 also don't forget to set the `horizontal_move_z` in the `[quad_gantry_level]` `[z_tilt]` if there they are.
 ```
