@@ -74,6 +74,8 @@ horizontal_move_z:1
 
 Replace the endstop pin number to `probe:z_virtual_endstop` in `[stepper_z]`,and disable the `position_endstop` as follows 
 
+Set the `second_homing_speed` to 1 , the default task rate is 10ms that is too high while in homing Z axis, so we need to set this value smaller.
+
 ```
 [stepper_z]
 step_pin: PB5
@@ -83,6 +85,8 @@ microsteps: 16
 rotation_distance: 8
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
+homing_speed: 8
+second_homing_speed: 1
 ```
 
 
