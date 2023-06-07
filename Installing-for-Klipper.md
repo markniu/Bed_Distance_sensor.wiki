@@ -86,7 +86,7 @@ rotation_distance: 8
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 homing_speed: 8
-second_homing_speed: 1
+second_homing_speed: 0.5
 ```
 
 
