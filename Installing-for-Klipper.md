@@ -1,4 +1,18 @@
-**1.Install patch into klipper firmware.** 
+**1. Mount BDsensor** 
+
+* Attach the sensor cable to the mainboard
+the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly if your mainboard has,for example:
+```
+ 5V -- 5V(red)
+GND -- GND(black)
+ S  -- CLK(green)
+Zmin-- SDA(white)
+```  
+* Mount the BDsensor near to the hot end
+
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Connection.jpg) 
+
+**2. Install patch into klipper firmware.** 
 
 updadte klipper.
 ```
@@ -18,7 +32,7 @@ make
 ```
 then flash again the klipper.bin into the control board.
 
-**2. Edit printer.cfg** 
+**3. Edit printer.cfg** 
  
 *  Adding the section `[BDsensor]` into the printer.cfg and edit the sda_pin and scl_pin to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB or MKS THR
 *  The default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range,
