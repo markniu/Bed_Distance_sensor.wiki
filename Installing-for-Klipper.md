@@ -12,7 +12,7 @@ Zmin     -->     SDA    (Input/Output)
 Since some of the pins on the mainboard are not connected to gpio of MCU directly, they cannot work with BDsensor. and the firmware will report connection error. For example 
 * FANs and Heaters are isolated by mosfet,  
 * Temperature thermistors and Endstops are normally connected to GND by filtered capacitors, 
-* If the probe pin is isolated by optocoupler.
+* If the probe pin is isolated by optocoupler or diode.
 
 Please feel free to send me or share your connection picture if you are not sure.
 
