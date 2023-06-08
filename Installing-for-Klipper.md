@@ -25,15 +25,15 @@ Edit the sda_pin and scl_pin to yours, also do not forgot to delete or comment o
 Here is an example of configuration for connecting to mainboard Creality V4.2.7
 ```
 [BDsensor] 
-sda_pin: PB0  #white wire SDA
-scl_pin: PB1  #Green wire CLK
+sda_pin: PB0
+scl_pin: PB1
 delay: 20 # 20us per pulse
-z_offset:0 # this `z_offset` must be set as 0. 
+z_offset:0 # this `z_offset` must be set to 0. 
 x_offset: -34
 y_offset: 0
-sample_retract_dist:0 # this `sample_retract_dist` must be set as 0. 
+sample_retract_dist:0 # disable this or set it to 0. 
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
-#position_endstop: 1.0 # the Z axis will stop at this position while homing z, the default value is 0
+#position_endstop: 1.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.5
 ```
 
 Here is an example of configuration for connecting to the MKS THR36 tool header CAN modules
@@ -42,12 +42,12 @@ Here is an example of configuration for connecting to the MKS THR36 tool header 
 scl_pin:MKS_THR:gpio20
 sda_pin:MKS_THR:gpio11
 delay: 20 # 20us per pulse
-z_offset:0 # this `z_offset` must be set as 0. 
+z_offset:0 # this `z_offset` must be set to 0. 
 x_offset: 34
 y_offset: 0
-#sample_retract_dist:0 # this `sample_retract_dist` must be set as 0. 
+#sample_retract_dist:0 # disable this or set it to 0.  
 no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
-#position_endstop: 1.0 # the Z axis will stop at this position while homing z, the default value is 0
+#position_endstop: 1.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.5
 ```
 
 **Note**  The default value of `horizontal_move_z` is 5mm that is out of sensor range,
