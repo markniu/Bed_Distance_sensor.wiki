@@ -1,14 +1,22 @@
 **1. Mount BDsensor** 
 
-* Attach the sensor cable to the mainboard
+1) Attach the sensor cable to the mainboard
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly if your mainboard has,for example:
 ```
- 5V -- 5V(red)
-GND -- GND(black)
- S  -- CLK(green)
-Zmin-- SDA(white)
+BLtouch  -->     BDsensor
+5V       -->     5V
+GND      -->     GND
+S        -->     CLK    (Input)
+Zmin     -->     SDA    (Input/Output) 
 ```  
-* Mount the BDsensor near to the hot end
+Since some of the pins on the mainboard are not connected to gpio of MCU directly, they cannot work with BDsensor. and the firmware will report connection error. For example 
+* FANs and Heaters are isolated by mosfet,  
+* Temperature thermistors and Endstops are normally connected to GND by filtered capacitors, 
+* If the probe pin is isolated by optocoupler.
+
+Please feel free to send me or share your connection picture if you are not sure.
+
+2) Mount the BDsensor near to the hot end
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Connection.jpg) 
 
