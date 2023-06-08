@@ -18,15 +18,18 @@ make
 ```
 then flash again the klipper.bin into the control board.
 
-**2. Add the section [BDsensor] into the printer.cfg** 
+**2. Edit printer.cfg** 
  
-Edit the sda_pin and scl_pin to yours, also do not forgot to delete or comment other probe section like BLtouch because there can be only one probe section. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB or MKS THR
+Adding the section `[BDsensor]` into the printer.cfg and edit the sda_pin and scl_pin to yours, also do not forgot to delete or comment other probe section like BLtouch because there can be only one probe section. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB or MKS THR
 
-Here is an example of configuration for connecting to mainboard Creality V4.2.7
+Here is an example of configuration.
+
 ```
 [BDsensor] 
-sda_pin: PB0
-scl_pin: PB1
+#sda_pin: PB0 # example of connecting to main board Creality V4.2.7
+#scl_pin: PB1 # example of connecting to main board Creality V4.2.7
+scl_pin:MKS_THR:gpio20 # example of connecting to CAN module like MKS THR42 
+sda_pin:MKS_THR:gpio11 # example of connecting to CAN module like MKS THR42 
 delay: 20 # 20us per pulse
 z_offset:0 # this `z_offset` must be set to 0. 
 x_offset: -34
@@ -34,27 +37,7 @@ y_offset: 0
 sample_retract_dist:0 # disable this or set it to 0. 
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
 #position_endstop: 1.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.5
-```
 
-Here is an example of configuration for connecting to the MKS THR36 tool header CAN modules
-```
-[BDsensor] 
-scl_pin:MKS_THR:gpio20
-sda_pin:MKS_THR:gpio11
-delay: 20 # 20us per pulse
-z_offset:0 # this `z_offset` must be set to 0. 
-x_offset: 34
-y_offset: 0
-#sample_retract_dist:0 # disable this or set it to 0.  
-no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
-#position_endstop: 1.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.5
-```
-
-**Note**  The default value of `horizontal_move_z` is 5mm that is out of sensor range,
-0.7~1.5mm is recommended, here I set `horizontal_move_z:1` as shown below. 
-
-also don't forget to set the `horizontal_move_z` in the `[quad_gantry_level]` `[z_tilt]` if there they are.
-```
 [bed_mesh]
 speed: 80
 mesh_min: 40, 20
@@ -69,16 +52,8 @@ horizontal_move_z:1
 [z_tilt]
 ....
 horizontal_move_z:1
-```
 
 
-**3. Let the BDsensor works as an endstop while homing Z axis**.
-
-Replace the endstop pin number to `probe:z_virtual_endstop` in `[stepper_z]`,and disable the `position_endstop` as follows 
-
-Set the `second_homing_speed` to 1 , the default software task rate is 10ms that is too high while in homing Z axis, so we need to set this value smaller.
-
-```
 [stepper_z]
 step_pin: PB5
 dir_pin: PB4
@@ -91,6 +66,14 @@ homing_speed: 8
 second_homing_speed: 0.5
 ```
 
+* The default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range,
+0.7~1.5mm is recommended. 
+
+also don't forget to set the `horizontal_move_z` in the `[quad_gantry_level]` `[z_tilt]` if there they are.
+
+*  Let the BDsensor works as an endstop while homing Z axis by replacing the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`,and disable the `position_endstop` in `[stepper_z]`.
+
+*  Set the `second_homing_speed` to 0.5. the smaller the value, the higher accuracy while homing Z.
 
 **4. After installing, please test it by sending the following gcode command**
 ```
