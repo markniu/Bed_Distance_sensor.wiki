@@ -33,6 +33,7 @@ x_offset: -34
 y_offset: 0
 sample_retract_dist:0 # this `sample_retract_dist` must be set as 0. 
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
+#position_endstop: 1.0 # the Z axis will stop at this position while homing z, the default value is 0
 ```
 
 Here is an example of configuration for connecting to the MKS THR36 tool header CAN modules
@@ -46,6 +47,7 @@ x_offset: 34
 y_offset: 0
 #sample_retract_dist:0 # this `sample_retract_dist` must be set as 0. 
 no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
+#position_endstop: 1.0 # the Z axis will stop at this position while homing z, the default value is 0
 ```
 
 **Note**  The default value of `horizontal_move_z` is 5mm that is out of sensor range,
