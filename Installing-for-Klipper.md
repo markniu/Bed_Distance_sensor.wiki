@@ -9,7 +9,7 @@ GND      -->     GND
 S        -->     CLK    (Input)
 Zmin     -->     SDA    (Input/Output) 
 ```  
-Since some of the pins on the mainboard maybe not connected to gpio of MCU directly (if they are connected to capacitor or isolated by mosfet, diode or optocoupler), they cannot work with BDsensor. and the firmware will report connection error. For example 
+Since some of the pins on the mainboard maybe not connected to gpio of MCU directly (if they are connected to capacitor or isolated by mosfet, diode or optocoupler, but it's OK if they are isolated by resistors or pullup/pulldown by resistors), they cannot work with BDsensor. and the firmware will report connection error. For example 
 * FANs and Heaters are isolated by mosfet,  
 * Temperature thermistors and Endstops/Probe are normally connected to GND by filtered capacitors, 
 
