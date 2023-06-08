@@ -111,7 +111,7 @@ Recv: x:open y:open z:open
 ```
  * make sure the z motors off/unlock 
 
- * move the z axis down with hand until the nozzle close the bed
+ * move the z axis down with hand until the nozzle close the bed or put a metal close enough to the sensor.
 
  * send `M102 S-2`, the return value should be 0.00mm and then send M119 again, you can see the z endstop is triggered now.
  
