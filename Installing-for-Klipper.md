@@ -6,7 +6,7 @@ cd ~
 mv klipper klipper_bak
 git clone https://github.com/Klipper3d/klipper
 ```
-After installing klipper you can run the following command to install the patch of BDsensor.
+After installing klipper you can run the following command to install the patch of BDsensor, running the command line by line
 
 ```
 git clone https://github.com/markniu/Bed_Distance_sensor.git
@@ -20,7 +20,14 @@ then flash again the klipper.bin into the control board.
 
 **2. Edit printer.cfg** 
  
-Adding the section `[BDsensor]` into the printer.cfg and edit the sda_pin and scl_pin to yours, also do not forgot to delete or comment other probe section like BLtouch because there can be only one probe section. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB or MKS THR
+*  Adding the section `[BDsensor]` into the printer.cfg and edit the sda_pin and scl_pin to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB or MKS THR
+*  The default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range,
+0.7~1.5mm is recommended. 
+also don't forget to set the `horizontal_move_z` in others like the `[quad_gantry_level]` `[z_tilt]` if there they are.
+
+*  Let the BDsensor works as an endstop while homing Z axis by replacing the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`,and disable the `position_endstop` in `[stepper_z]`.
+
+*  Set the `second_homing_speed` to 0.5. the smaller the value, the higher accuracy while homing Z.
 
 Here is an example of configuration.
 
@@ -65,15 +72,6 @@ endstop_pin: probe:z_virtual_endstop
 homing_speed: 8
 second_homing_speed: 0.5
 ```
-
-* The default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range,
-0.7~1.5mm is recommended. 
-
-also don't forget to set the `horizontal_move_z` in the `[quad_gantry_level]` `[z_tilt]` if there they are.
-
-*  Let the BDsensor works as an endstop while homing Z axis by replacing the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`,and disable the `position_endstop` in `[stepper_z]`.
-
-*  Set the `second_homing_speed` to 0.5. the smaller the value, the higher accuracy while homing Z.
 
 **4. After installing, please test it by sending the following gcode command**
 ```
