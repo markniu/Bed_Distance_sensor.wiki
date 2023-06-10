@@ -3,11 +3,11 @@
 1) Attach the sensor cable to the mainboard
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly(except the MKS board) if your mainboard has,for example:
 ```
-BLtouch  -->     BDsensor
-5V       -->     5V
-GND      -->     GND
-S        -->     CLK    (Input)
-Zmin     -->     SDA    (Input/Output) 
+BLtouch    |    BDsensor
+ 5V       -->     5V
+ GND      -->     GND
+ S        -->     CLK    (Input)
+ Zmin     -->     SDA    (Input/Output) 
 ```  
 Since some of the pins on the mainboard maybe not connected to gpio of MCU directly (if they are connected to capacitor or isolated by mosfet, diode or optocoupler, but it's OK if they are isolated by resistors or pullup/pulldown by resistors), they cannot work with BDsensor. and the firmware will report connection error. For example 
 * FANs and Heaters are isolated by mosfet,  
