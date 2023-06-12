@@ -46,9 +46,9 @@ then flash again the klipper.bin into the MCU board.
 0.7~1.5mm is recommended. 
 also don't forget to set the `horizontal_move_z` in others like the `[quad_gantry_level]` `[z_tilt]` if there they are.
 
-*  Let the BDsensor works as an endstop while homing Z axis by replacing the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`,and disable the `position_endstop` in `[stepper_z]`.
+*  Let the BDsensor works as an endstop while homing Z axis. replace the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`, and disable the `position_endstop` in `[stepper_z]` too.
 
-*  Set the `second_homing_speed` to 0.5. the smaller the value, the higher accuracy while homing Z.
+*  Set the `second_homing_speed` to 0.5. the smaller the value, the higher accuracy while homing Z. you can check that accuracy by sending `M114` and `M102 S-2`
 
 Here is an example of configuration.
 
