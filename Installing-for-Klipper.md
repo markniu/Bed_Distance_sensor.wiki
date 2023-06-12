@@ -21,13 +21,13 @@ Please feel free to send me or share your connection picture if you are not sure
 
 **2. Install patch into klipper firmware.** 
 
-updadte klipper.
+update klipper.
 ```
 cd ~
 mv klipper klipper_bak
 git clone https://github.com/Klipper3d/klipper
 ```
-After installing klipper you can run the following command to install the patch of BDsensor, running the command line by line
+After installing klipper you can run the following command to install the patch for BDsensor, running the command line by line
 
 ```
 git clone https://github.com/markniu/Bed_Distance_sensor.git
@@ -37,7 +37,7 @@ make menuconfig
 make clean
 make
 ```
-then flash again the klipper.bin into the control board.
+then flash again the klipper.bin into the MCU board.
 
 **3. Edit printer.cfg** 
  
