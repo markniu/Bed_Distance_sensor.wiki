@@ -33,12 +33,23 @@ and make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN and USE_PROBE_FOR_Z_HOMING 
 //#define USE_PROBE_FOR_Z_HOMING
 ``` 
 
+but for the latest pull request fork,  USE_PROBE_FOR_Z_HOMING should be enable like the following
+``` 
+//#define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
+// Force the use of the probe for Z-axis homing
+#define USE_PROBE_FOR_Z_HOMING
+``` 
+
+`#define Z_PROBE_FEEDRATE_SLOW (Z_PROBE_FEEDRATE_FAST / 16)`
+
+Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
 ### Edit Configuration_adv.h
 
 `#define BABYSTEPPING`
 
 `#define HOMING_BUMP_DIVISOR { 2, 2, 8 }       // Re-Bump Speed Divisor (Divides the Homing Feedrate)`
  
+
 
 Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
 
