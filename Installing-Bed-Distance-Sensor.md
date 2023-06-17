@@ -24,7 +24,11 @@ The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can downlo
 
  ```#define BD_SENSOR_PROBE_NO_STOP //for fast bed leveling ```
 
-the `BD_SENSOR_PROBE_NO_STOP` is a new feature only in the latest fork https://github.com/MarlinFirmware/Marlin/pull/25847
+the `BD_SENSOR_PROBE_NO_STOP` is a new feature only in the 
+
+latest fork:https://github.com/markniu/Marlin_pull 
+
+Description: https://github.com/MarlinFirmware/Marlin/pull/25847
 
 and make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN and USE_PROBE_FOR_Z_HOMING is disabled like the following
 ``` 
@@ -42,7 +46,7 @@ but for the latest pull request fork,  USE_PROBE_FOR_Z_HOMING should be enable l
 
 `#define Z_PROBE_FEEDRATE_SLOW (Z_PROBE_FEEDRATE_FAST / 16)`
 
-Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
+Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the real time like normal endstop. 
 ### Edit Configuration_adv.h
 
 `#define BABYSTEPPING`
