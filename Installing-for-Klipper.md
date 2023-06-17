@@ -64,7 +64,7 @@ x_offset: -34
 y_offset: 0
 sample_retract_dist:0 # disable this or set it to 0. 
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
-#position_endstop: 1.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.5
+position_endstop: 1.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.5
 
 [bed_mesh]
 speed: 80
