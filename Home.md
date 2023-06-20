@@ -1,8 +1,5 @@
 
-* ### [Installation](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor)
-
-
-* #### [Display Distance on LCD](https://github.com/markniu/Bed_Distance_sensor/wiki/Display-BD-sensor-value-on-LCD-(Marlin))
+* ### [Installation Marlin](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor)
 
 * #### [Data Protocol](https://github.com/markniu/Bed_Distance_sensor/wiki/Data-Protocol)
 
