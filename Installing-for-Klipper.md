@@ -42,6 +42,9 @@ then flash again the klipper.bin into the MCU board.
 **3. Edit printer.cfg** 
  
 *  Adding the section `[BDsensor]` into the printer.cfg and edit the sda_pin and scl_pin to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB or MKS THR
+
+* Make sure there is `[safe_z_home]` in your printer.cfg
+
 *  The default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range,
 0.7~1.5mm is recommended. 
 also don't forget to set the `horizontal_move_z` in others like the `[quad_gantry_level]` `[z_tilt]` if there they are.
@@ -92,6 +95,13 @@ endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 homing_speed: 8
 second_homing_speed: 0.5
+
+[safe_z_home]
+home_xy_position: 154, 126 # Change coordinates to the center of your print bed
+speed: 100
+z_hop: 5                 # Move up 5mm
+z_hop_speed: 5
+
 ```
 
 **4. After installing, please test it by sending the following gcode command**
