@@ -8,7 +8,7 @@ Zmin-- SDA(white)
 ```  
 ## Step2. Mount the BDsensor near to the hot end
 
-![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Connection.jpg) 
+<img src="https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg" width="600" /> 
 
 ## Step3. Configure & flash Marlin firmware [Video](https://www.youtube.com/watch?v=0T2bbuZYJtM)
 
