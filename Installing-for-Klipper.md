@@ -51,7 +51,7 @@ also don't forget to set the `horizontal_move_z` in others like the `[quad_gantr
 
 *  Let the BDsensor works as an endstop while homing Z axis. replace the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`, and disable the `position_endstop` in `[stepper_z]` too.
 
-*  Set the `second_homing_speed` to 0.5. the smaller the value, the higher accuracy while homing Z. you can check that accuracy by sending `M114` and `M102 S-2`
+*  Set the `second_homing_speed` to 0.5. the smaller the value, the higher accuracy while homing Z, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop. you can check that accuracy by sending `M114` and `M102 S-2`
 
 Here is an example of configuration.
 
