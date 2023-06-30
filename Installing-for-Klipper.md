@@ -57,8 +57,8 @@ Here is an example of configuration.
 
 ```
 [BDsensor] 
-#sda_pin: PB0 # example of connecting to main board Creality V4.2.7
-#scl_pin: PB1 # example of connecting to main board Creality V4.2.7
+#sda_pin: PB1 # example of connecting to main board Creality V4.2.7
+#scl_pin: PB0 # example of connecting to main board Creality V4.2.7
 scl_pin:MKS_THR:gpio20 # example of connecting to CAN module like MKS THR42 
 sda_pin:MKS_THR:gpio11 # example of connecting to CAN module like MKS THR42 
 delay: 20 # 20us per pulse, this value should be >=20
