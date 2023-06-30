@@ -101,8 +101,9 @@ For the printer has status display(support gcode M117) like LCD12864 or some uar
 
 you can check whether the BDsensor has been calibrated successful by sending gcode `M102   S-5 ` to read the raw calibration data from BDsensor.
 
-There is also a Calibrate Tools to do that:https://github.com/markniu/Bed_Distance_sensor/blob/main/BD_Config_Tool.zip
+There is also a Calibrate Tools to do that: https://github.com/markniu/Bed_Distance_sensor/raw/new/marlin/BD_Config_Tool_Marlin.zip
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Read.jpg) 
+
 
 Note: data value 1015 or > 1010 that means out of sensor range. if the value of the first 5 points(0~0.5mm) or more are in the range 0 to 1000, and the increased value delta is >=10 that means calibrate successful.like the graph shown above.
 
