@@ -45,13 +45,11 @@ then flash again the klipper.bin into the MCU board.
 
 * Make sure there is `[safe_z_home]` in your printer.cfg
 
-*  The default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range,
-0.7~1.5mm is recommended. 
-also don't forget to set the `horizontal_move_z` in others like the `[quad_gantry_level]` `[z_tilt]` if there they are.
+*  Modify the `horizontal_move_z` to 1(0.7~1.5mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range.
 
 *  Let the BDsensor works as an endstop while homing Z axis. replace the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`, and disable the `position_endstop` in `[stepper_z]` too.
 
-*  Set the `second_homing_speed` to 0.5. the smaller the value, the higher accuracy while homing Z, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop. you can check that accuracy by sending `M114` and `M102 S-2`
+*  Modify  the `speed` to 0.8 in section `[BDsensor] `. this only works for the z tilt and PROBE_ACCURACY command.the smaller the value, the higher accuracy while probing, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop.
 
 Here is an example of configuration.
 
@@ -65,9 +63,9 @@ delay: 20 # 20us per pulse, this value should be >=20
 z_offset:0 # this `z_offset` must be set to 0. 
 x_offset: -34
 y_offset: 0
-sample_retract_dist:0 # disable this or set it to 0. 
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
 position_endstop: 1.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.5
+speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
 
 [bed_mesh]
 speed: 80
@@ -80,9 +78,6 @@ horizontal_move_z:1
 ....
 horizontal_move_z:1
 
-[z_tilt]
-....
-horizontal_move_z:1
 
 
 [stepper_z]
