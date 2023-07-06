@@ -1,4 +1,4 @@
-This document is for the printers running Marlin firmware.
+This installation is for the printers running Marlin firmware.
 ## Step1. Attach the sensor cable to the mainboard [Video](https://www.youtube.com/watch?v=fPwIH4phbgM)
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly(except the MKS board),for example:
 ```
