@@ -32,12 +32,16 @@ After installing klipper you can run the following command to install the patch 
 ```
 git clone https://github.com/markniu/Bed_Distance_sensor.git
 python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
+```
+Then compile and download the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
+
+```
 cd ~/klipper/
 make menuconfig
 make clean
 make
 ```
-then flash again the klipper.bin into the MCU board.
+
 
 **3. Edit printer.cfg** 
  
