@@ -1,3 +1,4 @@
+This document is for the printers running Marlin firmware.
 ## Step1. Attach the sensor cable to the mainboard [Video](https://www.youtube.com/watch?v=fPwIH4phbgM)
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly(except the MKS board),for example:
 ```
@@ -13,7 +14,7 @@ Since some of the pins on the mainboard maybe not connected to gpio of MCU direc
 
 Please feel free to send me or share your connection picture if you are not sure.
 
-## Step2. Mount the BDsensor near to the hot end
+## Step2. Mount the BDsensor near to the hot end. [STL of mount](https://www.thingiverse.com/thing:6098131)
 
 <img src="https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg" width="600" /> 
 
