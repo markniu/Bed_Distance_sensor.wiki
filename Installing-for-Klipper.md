@@ -33,7 +33,7 @@ After installing klipper you can run the following command to install the patch 
 git clone https://github.com/markniu/Bed_Distance_sensor.git
 python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
 ```
-Then compile and download the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
+Then compile and flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
 ```
 cd ~/klipper/
