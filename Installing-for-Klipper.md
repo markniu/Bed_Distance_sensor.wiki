@@ -49,7 +49,7 @@ make
 
 * Make sure there is `[safe_z_home]` in your printer.cfg
 
-*  Modify the `horizontal_move_z` to 1(0.7~1.2mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range, but no need to modify the `horizontal_move_z` include the `[z_tilt]`.
+*  Modify the `horizontal_move_z` to 1(0.7~1.2mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range, but no need to modify the `horizontal_move_z` in the `[z_tilt]`.
 
 *  Let the BDsensor works as an endstop while homing Z axis. replace the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`, and disable the `position_endstop` in `[stepper_z]` too.
 
