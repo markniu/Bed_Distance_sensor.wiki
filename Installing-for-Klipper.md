@@ -68,7 +68,7 @@ z_offset:0 # this `z_offset` must be set to 0.
 x_offset: -34
 y_offset: 0
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
-position_endstop: 0.6 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.2
+position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.2
 speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
 
 [bed_mesh]
