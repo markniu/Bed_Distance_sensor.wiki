@@ -103,13 +103,13 @@ z_hop_speed: 5
 
 ```
 
-**4. After installing, please test it by sending the following gcode command**
+**4. After installing, please check it by sending the following gcode command**
 ```
 M102   S-1     //Read sensor information
 M102   S-2     //Read one distance value
 M102   S-5     //Read raw Calibrate data
 ```
- **Check the connection** by `M102 S-1`. Here is an example of return messsage.
+ **Check the connection** by `M102 S-1`. Here is an example of the return message, please check the connection and wire order if it return blank or other string.
 ```
 Send: M102 S-1
 Recv: V1.0 pandapi3d.com
