@@ -19,8 +19,8 @@ Please feel free to send me or share your connection picture if you are not sure
 2) Mount the BDsensor near to the hotend, as shown in the figure below. [STL of mount](https://www.thingiverse.com/thing:6098131)
 
 <img src="https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg" width="1024" /> 
-https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg
 
+https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg
 
 **2. Install patch into klipper firmware.** 
 
