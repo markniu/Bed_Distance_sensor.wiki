@@ -10,15 +10,17 @@ BLtouch    |    BDsensor
  S        -->     CLK    (Input)
  Zmin     -->     SDA    (Input/Output) 
 ```  
-Since some of the pins in the connectors on the mainboard maybe not connected to gpio of MCU directly (e.g. there is a filter capacitor on it or isolated by mosfet, diode or optocoupler, but it's OK if they are isolated by resistors or pullup/pulldown by resistors), they cannot work with BDsensor. and the firmware will report connection error. For example 
+Since some of the pins in the connectors on the mainboard maybe not connected to the gpios of MCU directly (e.g. there maybe a filter capacitor on them or isolated by mosfet, diode or optocoupler, but it's OK if they are isolated by resistors or pullup/pulldown by resistors), they cannot work with BDsensor. and the firmware will report connection error. For example 
 * The connectors for FANs and Heaters are isolated by mosfet,  
 * The connectors for temperature thermistors and Endstops/Probe in some boards like MKS are normally connected to GND by filtered capacitors, 
 
 Please feel free to send me or share your connection picture if you are not sure.
 
-2) Mount the BDsensor near to the hot end, as shown in the figure below. [STL of mount](https://www.thingiverse.com/thing:6098131)
+2) Mount the BDsensor near to the hotend, as shown in the figure below. [STL of mount](https://www.thingiverse.com/thing:6098131)
 
 <img src="https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg" width="1024" /> 
+https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg
+
 
 **2. Install patch into klipper firmware.** 
 
