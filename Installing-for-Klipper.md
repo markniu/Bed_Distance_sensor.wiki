@@ -1,7 +1,8 @@
 **1. Mount BDsensor** 
 
-1) Attach the sensor cable to the mainboard.
-the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly(except the MKS board),for example:
+1) Attach the sensor cable to the mainboard or the CAN bus toolhead board.
+
+the wires CKL and SDA of BDsensor can be connected to any GPIO pins of your board. You can also connect the BDsensor cable into the Bltouch port directly (except the MKS board), for example:
 ```
 BLtouch    |    BDsensor
  5V       -->     5V
