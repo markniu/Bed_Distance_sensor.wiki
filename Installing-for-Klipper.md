@@ -157,5 +157,5 @@ Recv: x:open y:open z:TRIGGERED
     + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
     - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10`
 
-* Please don't forget to run G28 after Z_tilt or quad_gantry_level.
+* Please don't forget to run G28 after Z_tilt or quad_gantry_level for those commands will adjust the Z axis height.
 
