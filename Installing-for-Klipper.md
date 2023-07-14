@@ -153,7 +153,7 @@ Recv: x:open y:open z:TRIGGERED
 
 **Note**: 
 
-* If the first raw calibration data returned by the M102 S-5 is greater than 500, that means the sensor is mounted too high and needs to be remounted closer to the bed, the recommend value is 100. also make sure that the value of second data is greater than the first data by more than 10
+* If the first raw calibration data returned by the M102 S-5 is greater than 500, that means the sensor is mounted too high and needs to be remounted closer to the bed, the recommend value of first data is 100. also make sure that the value of second data is greater than the first data by more than 10
     + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
     - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10`
 
