@@ -96,7 +96,7 @@ rotation_distance: 8
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 homing_speed: 8
-second_homing_speed: 0.5
+second_homing_speed: 0.8
 
 [safe_z_home]
 home_xy_position: 154, 126 # Change coordinates to the center of your print bed
