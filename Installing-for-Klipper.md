@@ -56,7 +56,9 @@ make
 
 *  Let the BDsensor works as an endstop while homing Z axis. replace the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`, and disable the `position_endstop` in `[stepper_z]` too.
 
-*  Modify  the `speed` to 0.8 in section `[BDsensor] `. this only works for the z tilt and PROBE_ACCURACY command.the smaller the value, the higher accuracy while probing, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop.
+*  Modify the `second_homing_speed` below 1 in section `[stepper_z]` that can increase the accuracy of the Z axis homing. you can check that accuracy by sending `M102 S-2` after `G1 Z1` to see if the returned distance is 1.00mm too.
+
+*  Modify the `speed` to 0.8 in section `[BDsensor] `. this only works for the z tilt and PROBE_ACCURACY command.the smaller the value, the higher accuracy while probing, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop.
 
 Here is an example of configuration.
 
