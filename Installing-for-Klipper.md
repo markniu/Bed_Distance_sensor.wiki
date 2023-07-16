@@ -48,7 +48,7 @@ make
 
 **3. Edit printer.cfg** 
  
-*  Adding the section `[BDsensor]` into the printer.cfg and edit the sda_pin and scl_pin to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB or MKS THR
+*  Adding the section `[BDsensor]` (Gotta capitalize the section name correctly)into the printer.cfg and edit the sda_pin and scl_pin to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB,MKS THR,FLY SHT
 
 * Make sure there is `[safe_z_home]` in your printer.cfg
 
