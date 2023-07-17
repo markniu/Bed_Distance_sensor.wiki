@@ -111,7 +111,7 @@ There is also a Calibrate Tools to do that: https://github.com/markniu/Bed_Dista
 
 Note: data value 1015 or > 1010 that means out of sensor range. if the value of the first 5 points(0~0.5mm) or more are in the range 0 to 1000, and the increased value delta is >=10 that means calibrate successful. like the graph shown above.
 
-If the first raw calibration data returned by the M102 S-5 is greater than 200, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
+If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
 
 ## Step6. Test and printing
 
@@ -182,6 +182,6 @@ Recv: V1.0 pandapi3d.com
 
 **Note:**
 
-* If the first raw calibration data returned by the M102 S-5 is greater than 200, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
+* If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
     + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
     - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10`
