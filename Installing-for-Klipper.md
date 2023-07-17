@@ -50,15 +50,15 @@ make
  
 *  Adding the section `[BDsensor]` (Gotta capitalize the section name correctly)into the printer.cfg and edit the sda_pin and scl_pin to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB,MKS THR,FLY SHT
 
-* Make sure there is `[safe_z_home]` in your printer.cfg
-
-*  Modify the `horizontal_move_z` to 1(0.7~1.2mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range, but no need to modify `horizontal_move_z` in the `[z_tilt]`.
+*  Modify the `speed` to 0.8 in section `[BDsensor] `. this only works for the z tilt and PROBE_ACCURACY command.the smaller the value, the higher accuracy while probing, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop.
 
 *  Let the BDsensor works as an endstop while homing Z axis. replace the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`, and disable the `position_endstop` in `[stepper_z]` too.
 
 *  Modify the `second_homing_speed` below 1 in section `[stepper_z]` that can increase the accuracy of the Z axis homing. you can check that accuracy by sending `M102 S-2` after `G1 Z1` to see if the returned distance is 1.00mm too.
 
-*  Modify the `speed` to 0.8 in section `[BDsensor] `. this only works for the z tilt and PROBE_ACCURACY command.the smaller the value, the higher accuracy while probing, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop.
+* Make sure there is `[safe_z_home]` in your printer.cfg
+
+*  Modify the `horizontal_move_z` to 1(0.7~1.2mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range, but no need to modify `horizontal_move_z` in the `[z_tilt]`.
 
 Here is an example of configuration.
 
@@ -73,21 +73,8 @@ z_offset:0 # this `z_offset` must be set to 0.
 x_offset: -34
 y_offset: 0
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
-position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing z, recommend value is 0~1.2
+position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing z, recommend value is 0.4~1.0
 speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
-
-[bed_mesh]
-speed: 80
-mesh_min: 40, 20
-mesh_max: 180, 200
-probe_count: 3, 3
-horizontal_move_z:1
-
-[quad_gantry_level]
-....
-horizontal_move_z:1
-
-
 
 [stepper_z]
 step_pin: PB5
@@ -105,6 +92,18 @@ home_xy_position: 154, 126 # Change coordinates to the center of your print bed
 speed: 100
 z_hop: 5                 # Move up 5mm
 z_hop_speed: 5
+
+[bed_mesh]
+speed: 80
+mesh_min: 40, 20
+mesh_max: 180, 200
+probe_count: 3, 3
+horizontal_move_z:1
+
+[quad_gantry_level]
+....
+horizontal_move_z:1
+
 
 ```
 
