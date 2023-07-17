@@ -97,7 +97,7 @@ z_hop_speed: 5
 speed: 80
 mesh_min: 40, 20
 mesh_max: 180, 200
-probe_count: 3, 3
+probe_count: 5, 5
 horizontal_move_z:1
 
 [quad_gantry_level]
