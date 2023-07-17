@@ -17,10 +17,12 @@ Please feel free to send me or share your connection picture if you are not sure
 ## Step2. Mount the BDsensor near to the hot end. [STL of mount](https://www.thingiverse.com/thing:6098131)
 
 <img src="https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg" width="1024" /> 
+https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg
 
 ## Step3. Configure & flash Marlin firmware [Video](https://www.youtube.com/watch?v=0T2bbuZYJtM)
 
 The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can download the latest here: https://github.com/MarlinFirmware/Marlin
+or https://github.com/markniu/Marlin_PR 
  What do you need is change the configure file and pins file. 
 
 ### Edit Configuration.h
@@ -115,7 +117,7 @@ Menu bed level
 
 Auto bed level
 
-## There are 3 ways to do auto bed leveling:
+## There are 2 ways to do auto bed leveling:
 **1.Real time leveling at first few layers with M102**
 
 we can easily enable or disable this auto level by sending gcode command or and adding gcode in the gcode file.
@@ -166,6 +168,13 @@ if the z min is not in open,please check `#define Z_MAX_ENDSTOP_HIT_STATE HIGH` 
 Send: M119
 Recv: x:open y:open z:TRIGGERED
 ```
+###  Check the connection 
+Check the connection by `M102 S-1`. Here is an example of the return message, please check the connection and wire order if it return blank or other string.
+```
+Send: M102 S-1
+Recv: V1.0 pandapi3d.com
+```
+
  * If all above steps are right, then you can homing z axis now.
 
 **Note:**
