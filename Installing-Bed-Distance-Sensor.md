@@ -98,11 +98,12 @@ in the Configuration.h
 For the printer has status display(support gcode M117) like LCD12864 or some uart screen like ender3V2 ...
 
 ## Step5. Calibration 
-1)Move the Nozzle down until it just touch the bed plate(The BDsensor will use this position as the 0 point).
+1)Clean the nozzle, then manually move the Z axis until the nozzle just touches the bed plate(The BDsensor will use this position as the 0 point,so the z_offset is no needed and we set the value as 0).
 
 2)Reboot the printer, Send gcode M102 S-6,then it will move the z axis slowly up 0.1mm everytime until it reach to 3.9mm.done
+Don't run M102 S-6 before you install the sensor and don't power off the printer while calibration, or else the old calibrate data will be erased. if in that case just do calibration again.
 
-you can check whether the BDsensor has been calibrated successful by sending gcode `M102   S-5 ` to read the raw calibration data from BDsensor.
+3)You can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor.
 
 There is also a Calibrate Tools to do that: https://github.com/markniu/Bed_Distance_sensor/raw/new/marlin/BD_Config_Tool_Marlin.zip
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Read.jpg) 
@@ -178,8 +179,7 @@ Recv: V1.0 pandapi3d.com
  * If all above steps are right, then you can homing z axis now.
 
 **Note:**
-* Don't run M102 S-6 before you install the sensor and ready to calibrate, for after sending this gcode command the sensor will erase all the calibrate data in memory.
 
-* If the first raw calibration data returned by the M102 S-5 is greater than 600, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
+* If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
     + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
     - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10`
