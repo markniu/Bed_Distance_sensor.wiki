@@ -7,7 +7,7 @@ the wires CKL and SDA of BDsensor can be connected to any GPIO pins of your boar
 BLtouch    |    BDsensor
  5V       -->     5V
  GND      -->     GND
- S        -->     CLK    (Input)
+ S        -->     CLK/SCL    (Input)
  Zmin     -->     SDA    (Input/Output) 
 ```  
 Since some of the pins in the connectors on the mainboard maybe not connected to the gpios of MCU directly (e.g. there maybe a filter capacitor on them or isolated by mosfet, diode or optocoupler, but it's OK if they are isolated by resistors or pullup/pulldown by resistors), they cannot work with BDsensor. and the firmware will report connection error. For example 
