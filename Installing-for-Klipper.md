@@ -126,7 +126,7 @@ M102   S-1     //Read sensor information
 M102   S-2     //Read one distance value
 M102   S-5     //Read raw Calibrate data
 ```
-###  Check the connection 
+*  ###  Check the connection 
 Check the connection by `M102 S-1`. Here is an example of the return message, please check the connection and wire order if it return blank or other string.
 ```
 Send: M102 S-1
@@ -148,7 +148,7 @@ M102   S-6     //Start Calibrate,before that make sure the nozzle is just touche
 For understanding, please see the following example of the raw calibrate data that returned by M102 S-5,
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/data.jpg) 
 
-###  Check the Z endstop by `M119`
+* ###  Check the Z endstop by `M119`
 
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
 
