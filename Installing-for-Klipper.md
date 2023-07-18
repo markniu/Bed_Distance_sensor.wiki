@@ -177,3 +177,5 @@ Recv: x:open y:open z:TRIGGERED
 
 * Please don't forget to run G28 after `Z_tilt` or `quad_gantry_level` for those commands will adjust the Z axis height.
 
+* Gotta capitalize the section name [BDsensor] correctly else the klipper will report `Unknown pin chip name 'probe'`
+
