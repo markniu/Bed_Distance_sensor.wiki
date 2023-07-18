@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Con
 
 **2. Install patch into klipper firmware.** 
 
-* Clone klipper code.
+* Clone the latest klipper code.
 ```
 cd ~
 mv klipper klipper_bak
