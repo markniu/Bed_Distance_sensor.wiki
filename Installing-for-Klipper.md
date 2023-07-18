@@ -36,7 +36,7 @@ git clone https://github.com/Klipper3d/klipper
 git clone https://github.com/markniu/Bed_Distance_sensor.git
 
 ```
-if the folder `Bed_Distance_sensor` is already in the path that you cloned before, the `Bed_Distance_sensor` is no needed to git clone again, you can update the files with `git reset` and `git pull `:
+if the folder `Bed_Distance_sensor` is already in the path that you cloned before, the `Bed_Distance_sensor` is no needed to git clone again, you can just update the files with `git reset` and `git pull `:
 ```
 cd ~/Bed_Distance_sensor
 git reset --hard
