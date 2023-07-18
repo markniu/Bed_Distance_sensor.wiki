@@ -61,7 +61,7 @@ make
 
 **3. Edit printer.cfg** 
  
-*  Adding the section `[BDsensor]` (Gotta capitalize the section name correctly)into the printer.cfg and edit the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB,MKS THR,FLY SHT
+*  Copy the section `[BDsensor]` into the printer.cfg and edit the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB,MKS THR,FLY SHT
 
 *  Modify the `speed` to 0.8 in section `[BDsensor] `. this only works for the z tilt and PROBE_ACCURACY command.the smaller the value, the higher accuracy while probing, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop.
 
