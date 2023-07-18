@@ -71,7 +71,7 @@ make
 
 * Make sure there is `[safe_z_home]` in your printer.cfg
 
-*  Modify the `horizontal_move_z` to 1(0.7~1.2mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range, but no need to modify `horizontal_move_z` in the `[z_tilt]`.
+*  Modify the `horizontal_move_z` to 1(0.7~1.0mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range, but no need to modify `horizontal_move_z` in the `[z_tilt]`.
 
 Here is an example of configuration.
 
