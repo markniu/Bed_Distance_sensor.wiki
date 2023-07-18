@@ -24,17 +24,17 @@ https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Con
 
 **2. Install patch into klipper firmware.** 
 
-update klipper.
+* Clone klipper code.
 ```
 cd ~
 mv klipper klipper_bak
 git clone https://github.com/Klipper3d/klipper
 ```
-After installing klipper you can run the following command to install the patch for BDsensor, running the command line by line
+* Clone patch code of BDsensor
 
 ```
 git clone https://github.com/markniu/Bed_Distance_sensor.git
-python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
+
 ```
 if the folder `Bed_Distance_sensor` is already in the path that you cloned before, the `Bed_Distance_sensor` is no needed to git clone again, you can update the files with `git reset` and `git pull `:
 ```
@@ -42,7 +42,12 @@ cd ~/Bed_Distance_sensor
 git reset --hard
 git pull
 ```
-Then compile and flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
+* Install patch code
+```
+python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
+```
+
+* Compile the firmware.
 
 ```
 cd ~/klipper/
@@ -50,6 +55,8 @@ make menuconfig
 make clean
 make
 ```
+
+* Flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
 
 **3. Edit printer.cfg** 
