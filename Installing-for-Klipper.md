@@ -30,7 +30,7 @@ cd ~
 mv klipper klipper_bak
 git clone https://github.com/Klipper3d/klipper
 ```
-* Clone patch code of BDsensor
+* Clone the latest patch code for BDsensor
 
 ```
 git clone https://github.com/markniu/Bed_Distance_sensor.git
