@@ -42,7 +42,7 @@ cd ~/Bed_Distance_sensor
 git reset --hard
 git pull
 ```
-* Install patch code
+* Install the patch code
 ```
 python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
 ```
