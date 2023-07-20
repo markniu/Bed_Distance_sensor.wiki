@@ -21,8 +21,12 @@ https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Con
 
 ## Step3. Configure & flash Marlin firmware [Video](https://www.youtube.com/watch?v=0T2bbuZYJtM)
 
-The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),you can download the latest here: https://github.com/MarlinFirmware/Marlin
-or https://github.com/markniu/Marlin_PR 
+The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27), 
+
+you can download the earlier one here: https://github.com/MarlinFirmware/Marlin
+
+ and the latest one https://github.com/markniu/Marlin_PR 
+
  What do you need is change the configure file and pins file. 
 
 ### Edit Configuration.h
