@@ -42,7 +42,7 @@ Uncomment
 
 the `BD_SENSOR_PROBE_NO_STOP` is a new feature only in the 
 
-latest marlin bugfix:https://github.com/MarlinFirmware/Marlin
+latest marlin bugfix:https://github.com/MarlinFirmware/Marlin and https://github.com/markniu/Marlin_PR
 
 Description: https://github.com/MarlinFirmware/Marlin/pull/25847
 
