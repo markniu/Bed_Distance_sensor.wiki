@@ -82,7 +82,7 @@ Configure the pins for the SDA and SCL of the BDsensor in your pins file pins_bo
 ``` 
 #define  I2C_BD_SDA_PIN    PC6   // Please change to the actual number which the SDA wire is connected to your mainboard
 #define  I2C_BD_SCL_PIN    PB2   // Please change to the actual number which the SCL wire is connected to your mainboard
-#define  I2C_BD_DELAY  20      // this value depends on the process speed of the MCU. here 20 is for the stm32f103(72MHz), higher value for higher MCU speed.
+#define  I2C_BD_DELAY  20      // 20us per pulse, this value should be >=20 but must be below 50.
 ``` 
 if you want to do the auto bed leveling probe (G29) before print like normal BLtouch,
 Uncomment
