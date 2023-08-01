@@ -30,21 +30,18 @@ cd ~
 mv klipper klipper_bak
 git clone https://github.com/Klipper3d/klipper
 ```
-* Clone the latest patch code for BDsensor
+* Clone the latest code of BDsensor
 
 ```
 git clone https://github.com/markniu/Bed_Distance_sensor.git
 
 ```
-if the folder `Bed_Distance_sensor` is already in the path that you have cloned before, the `Bed_Distance_sensor` is no needed to git clone again, you can just update the files with `git reset` and `git pull `:
+
+* Install
 ```
-cd ~/Bed_Distance_sensor
-git reset --hard
-git pull
-```
-* Install the patch code
-```
-python ~/Bed_Distance_sensor/klipper/install_BDsensor_patch.py 
+cd  ~/Bed_Distance_sensor/klipper/
+chmod 777 *
+./install_BDsensor.sh
 ```
 
 * Compile the firmware.
