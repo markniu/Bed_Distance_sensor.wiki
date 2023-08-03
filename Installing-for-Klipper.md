@@ -85,33 +85,20 @@ position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing 
 speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
 
 [stepper_z]
-step_pin: PB5
-dir_pin: PB4
-enable_pin: !PB8
-microsteps: 16
-rotation_distance: 8
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
-homing_speed: 8
-second_homing_speed: 0.8
+...
 
 [safe_z_home]
-home_xy_position: 154, 126 # Change coordinates to the center of your print bed
-speed: 100
-z_hop: 5                 # Move up 5mm
-z_hop_speed: 5
+...
 
 [bed_mesh]
-speed: 80
-mesh_min: 40, 20
-mesh_max: 180, 200
-probe_count: 5, 5
 horizontal_move_z:1
+...
 
 [quad_gantry_level]
-....
 horizontal_move_z:1
-
+...
 
 ```
 
