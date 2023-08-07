@@ -47,14 +47,7 @@ Description: https://github.com/MarlinFirmware/Marlin/pull/25847
 
 **2.  Homing with probe**
 
-make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN and USE_PROBE_FOR_Z_HOMING is disabled like the following.
-``` 
-//#define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
-// Force the use of the probe for Z-axis homing
-//#define USE_PROBE_FOR_Z_HOMING
-``` 
-
-but for the latest marlin bugfix,  `USE_PROBE_FOR_Z_HOMING` should be enable like the following
+make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN is disabled and `USE_PROBE_FOR_Z_HOMING` should be enable like the following
 ``` 
 //#define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
 // Force the use of the probe for Z-axis homing
