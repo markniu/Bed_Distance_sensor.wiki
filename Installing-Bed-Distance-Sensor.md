@@ -25,7 +25,6 @@ The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),
 
 you can download the earlier one here: https://github.com/MarlinFirmware/Marlin
 
- and the latest one https://github.com/markniu/Marlin_PR 
 
  What do you need is change the configure file and pins file. 
 
@@ -42,7 +41,7 @@ Uncomment
 
 the `BD_SENSOR_PROBE_NO_STOP` is a new feature only in the 
 
-latest marlin bugfix:https://github.com/MarlinFirmware/Marlin and https://github.com/markniu/Marlin_PR
+latest marlin bugfix:https://github.com/MarlinFirmware/Marlin 
 
 Description: https://github.com/MarlinFirmware/Marlin/pull/25847
 
