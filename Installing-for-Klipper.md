@@ -55,6 +55,25 @@ make
 
 * Flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
+<details><summary>Configure Update Manager (optional)</summary>
+<p>
+ Add the following section to moonraker.conf if your printer is running Moonraker.and then you can update the BDsensor with 1 click via the web page or klipperscreen.
+
+```
+[update_manager BDsensor]
+type: git_repo
+channel: dev
+path: ~/Bed_Distance_sensor
+origin: https://github.com/markniu/Bed_Distance_sensor.git
+install_script: ./klipper/install_BDsensor.sh
+is_system_service: False
+managed_services: klipper
+info_tags:
+  desc=Bed Distance Sensor
+```
+
+</p>
+</details>
 
 **3. Edit printer.cfg** 
  
