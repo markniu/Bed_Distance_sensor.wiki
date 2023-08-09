@@ -113,21 +113,21 @@ endstop_pin: probe:z_virtual_endstop
 ...
 
 [bed_mesh]
-horizontal_move_z:1 #0.7~1.0mm is recommended
+horizontal_move_z:1 # 0.7~1.0mm is recommended
 algorithm: bicubic  # this should be bicubic if the bed mesh points count is > 6*6
 ...
 
 [quad_gantry_level]
-horizontal_move_z:1 #0.7~1.0mm is recommended
+horizontal_move_z:1 # 0.7~1.0mm is recommended
 ...
 
 ```
 
 **4. After installing, please check it by sending the following gcode command**
 ```
-M102   S-1     //Read sensor information
-M102   S-2     //Read one distance value
-M102   S-5     //Read raw Calibrate data
+M102   S-1     #Read sensor information
+M102   S-2     #Read one distance value
+M102   S-5     #Read raw Calibrate data
 ```
 *  ###  Check the connection 
 Check the connection by `M102 S-1`. Here is an example of the return message, please check the connection and wire order if it return blank or other string.
