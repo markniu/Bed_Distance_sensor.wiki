@@ -8,6 +8,7 @@ BLtouch    |    BDsensor
  5V       -->     5V
  GND      -->     GND
  S        -->     CLK/SCL    (Input)
+ GND      -->     GND
  Zmin     -->     SDA    (Input/Output) 
 ```  
 Since some of the pins in the connectors on the mainboard maybe not connected to the gpios of MCU directly (e.g. there maybe a filter capacitor on them or isolated by mosfet, diode or optocoupler, but it's OK if they are isolated by resistors or pullup/pulldown by resistors), they cannot work with BDsensor. and the firmware will report connection error. For example 
@@ -125,9 +126,9 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 
 **4. After installing, please check it by sending the following gcode command**
 ```
-M102   S-1     #Read sensor information
-M102   S-2     #Read one distance value
-M102   S-5     #Read raw Calibrate data
+M102   S-1     # Read sensor information
+M102   S-2     # Read one distance value
+M102   S-5     # Read raw Calibrate data
 ```
 *  ###  Check the connection 
 Check the connection by `M102 S-1`. Here is an example of the return message, please check the connection and wire order if it return blank or other string.
