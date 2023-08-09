@@ -114,6 +114,7 @@ endstop_pin: probe:z_virtual_endstop
 
 [bed_mesh]
 horizontal_move_z:1
+algorithm: bicubic  # this should be bicubic if the bed mesh points count is > 6*6
 ...
 
 [quad_gantry_level]
