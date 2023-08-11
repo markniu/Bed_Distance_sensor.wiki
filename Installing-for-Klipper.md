@@ -56,7 +56,7 @@ make
 
 * Flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
-<details><summary>Configure Update Manager (optional)</summary>
+<details><summary>$\color[RGB]{55,27,200} Configure Update Manager (optional)$</summary>
 <p>
  Add the following section to moonraker.conf if your printer is running Moonraker.and then you can update the BDsensor with 1 click via the web page or klipperscreen.
 
@@ -123,6 +123,45 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 ...
 
 ```
+
+<details ><summary >$\color[RGB]{55,27,200} Delta Printer Example$</summary>
+<p >
+ Don't forget to run `DELTA_CALIBRATE ` before running `BED_MESH_CALIBRATE`
+
+```
+[printer]
+kinematics: delta
+max_velocity: 300
+max_accel: 3000
+max_z_velocity: 150
+
+[BDsensor] 
+scl_pin:PB6
+sda_pin:PB7
+delay: 20 
+z_offset:0 # this `z_offset` must be set to 0. 
+x_offset: 0
+y_offset: 0
+samples:1
+no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
+position_endstop: 0.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0.4~1.0
+
+[bed_mesh]
+speed: 200
+horizontal_move_z: 1
+mesh_radius: 80
+mesh_origin: 0, 0
+round_probe_count: 5
+
+[delta_calibrate]
+radius:100
+horizontal_move_z: 20
+speed:50
+```
+
+</p>
+</details>
+
 
 **4. After installing, please check it by sending the following gcode command**
 ```
