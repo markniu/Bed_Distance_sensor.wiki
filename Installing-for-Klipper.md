@@ -126,7 +126,7 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 
 <details ><summary >$\color[RGB]{55,27,200} Delta Printer Example$</summary>
 <p >
- Don't forget to run `DELTA_CALIBRATE ` before running `BED_MESH_CALIBRATE`
+ Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE 
 
 ```
 [printer]
