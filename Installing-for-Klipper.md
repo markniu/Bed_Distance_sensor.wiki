@@ -125,8 +125,8 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 ```
 
 <details ><summary >$\color[RGB]{55,27,200} Delta Printer Example$</summary>
-<p >
- Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE 
+
+ Don't forget to run `DELTA_CALIBRATE` before running `BED_MESH_CALIBRATE` 
 
 ```
 [printer]
@@ -159,7 +159,6 @@ horizontal_move_z: 20
 speed:50
 ```
 
-</p>
 </details>
 
 
@@ -220,5 +219,22 @@ Recv: x:open y:open z:TRIGGERED
 
 * Please don't forget to run G28 after `Z_tilt` or `quad_gantry_level` for those commands will adjust the Z axis height.
 
-* Gotta capitalized and lowercase the section name `[BD sensor]` correctly else the klipper will report `Unknown pin chip name 'probe'`
+* Gotta capitalized and lowercase the section name `[BDsensor]` correctly else the klipper will report `Unknown pin chip name 'probe'`
 
+<details ><summary >$\color[RGB]{55,27,200} FAQ$</summary>
+
+1. `Unknown pin chip name 'probe'`
+
+* Check if there is a file `BDsensor.py` in the `~/klipper/klippy/extras/`, if not please install again by running `cd  ~/Bed_Distance_sensor/klipper/` and `./install_BDsensor.sh` 
+
+* Check the section name `[BDsensor]` is correct, note the capitalized and lowercase.
+ 
+2. Report: ` Bed Distance Sensor, out of range.:3.90` after while doing `quad_gantry_level` after `Z_tilt`
+
+* Please home again the printer because the Z_tilt has adjusted the Z axis height.
+ 
+3. Report : ` Probe triggered prior to movement ` while doing `Z_tilt`
+
+* Please increase the `horizontal_move_z` in the section `[z_tilt]`, that will move the z higher before probing.
+
+</details>
