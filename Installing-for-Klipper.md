@@ -229,7 +229,7 @@ Recv: x:open y:open z:TRIGGERED
 
 * Check the section name `[BDsensor]` is correct, note the capitalized and lowercase.
  
-2. Report: ` Bed Distance Sensor, out of range.:3.90` after while doing `quad_gantry_level` after `Z_tilt`
+2. Report: ` Bed Distance Sensor, out of range.:3.90` while doing `quad_gantry_level` after `Z_tilt`
 
 * Please home again the printer because the Z_tilt has adjusted the Z axis height.
  
