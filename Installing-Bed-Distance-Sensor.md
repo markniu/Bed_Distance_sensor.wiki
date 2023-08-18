@@ -5,8 +5,8 @@ the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainbo
 BLtouch    |    BDsensor
  5V       -->     5V
  GND      -->     GND
- S        -->     CLK    (Input)
- Zmin     -->     SDA    (Input/Output) 
+ S        -->     SCL/CLK
+ Zmin     -->     SDA
 ```  
 Since some of the pins on the mainboard maybe not connected to gpio of MCU directly (e.g. there is a filter capacitor on it or isolated by mosfet, diode or optocoupler, but it's OK if they are isolated by resistors or pullup/pulldown by resistors), they cannot work with BDsensor. and the firmware will report connection error. For example 
 * The connectors for FANs and Heaters are isolated by mosfet,  
@@ -37,7 +37,7 @@ Uncomment
  ```#define BD_SENSOR```    
  ```#define Z_SAFE_HOMING``` 
 
- ```#define BD_SENSOR_PROBE_NO_STOP //for fast bed leveling ```
+ ```#define BD_SENSOR_PROBE_NO_STOP //adding this new line for fast bed leveling without nozzle stop, ```
 
 the `BD_SENSOR_PROBE_NO_STOP` is a new feature only in the 
 
@@ -61,20 +61,17 @@ make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN is disabled and `USE_PROBE_FOR_
 Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the real time like normal endstop. 
 ### Edit Configuration_adv.h
 
-`#define BABYSTEPPING`
+`#define BABYSTEPPING`    // enable this for the feature of real time leveling
 
 `#define HOMING_BUMP_DIVISOR { 2, 2, 8 }       // Re-Bump Speed Divisor (Divides the Homing Feedrate)`
- 
 
-
-Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the ISR like normal endstop. 
 
 ### Edit pins_boardname.h
 Configure the pins for the SDA and SCL of the BDsensor in your pins file pins_boardname.h (E.g. `pins_PANDA_PI_V29.h`) by adding the following 3 lines:
 ``` 
 #define  I2C_BD_SDA_PIN    PC6   // Please change to the actual number which the SDA wire is connected to your mainboard
-#define  I2C_BD_SCL_PIN    PB2   // Please change to the actual number which the SCL wire is connected to your mainboard
-#define  I2C_BD_DELAY  20      // 20us per pulse, this value should be >=20 but must be below 50.
+#define  I2C_BD_SCL_PIN    PB2   // Please change to the actual number which the SLK wire is connected to your mainboard
+#define  I2C_BD_DELAY  20      // default value is 20, should be in the range [20,50].
 ``` 
 if you want to do the auto bed leveling probe (G29) before print like normal BLtouch,
 Uncomment
