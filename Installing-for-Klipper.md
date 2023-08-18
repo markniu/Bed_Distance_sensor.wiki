@@ -102,7 +102,7 @@ x_offset: -34
 y_offset: 0
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
 position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing z, recommend value is 0.4~1.0
-speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
+#speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
 
 [stepper_z]
 endstop_pin: probe:z_virtual_endstop
