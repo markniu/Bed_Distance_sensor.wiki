@@ -41,7 +41,6 @@ git clone https://github.com/markniu/Bed_Distance_sensor.git
 * Install
 ```
 cd  ~/Bed_Distance_sensor/klipper/
-chmod 777 *
 ./install_BDsensor.sh
 ```
 
