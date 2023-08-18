@@ -136,9 +136,6 @@ M102   S4      //Set the adjustable Z height value,e.g. M102 S4  means it will d
 
 Another way to do auto bed leveling is like BLtouch with G29,just add a line G29 below G28.
 
-## Example 
- 1. [Creality V4.2.x](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/21110408.jpg)
- 2. [SKR_V1.4](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/skrv1_4.jpg)  
 
 ## Install video: https://www.pandapi3d.com/post/install-bed-distance-sensor-video
 
