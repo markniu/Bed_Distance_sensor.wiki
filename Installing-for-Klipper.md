@@ -125,8 +125,6 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 
 <details ><summary >$\color[RGB]{55,27,200} Delta Printer Example$</summary>
 
- Don't forget to run `DELTA_CALIBRATE` before running `BED_MESH_CALIBRATE` 
-
 ```
 [printer]
 kinematics: delta
@@ -157,7 +155,7 @@ radius:100
 horizontal_move_z: 20
 speed:50
 ```
-
+Don't forget to run `DELTA_CALIBRATE` before running `BED_MESH_CALIBRATE` 
 </details>
 
 
@@ -176,18 +174,12 @@ Recv: V1.0 pandapi3d.com
 
 **5. Calibration:**
 
- * Clean the nozzle, then manually move the Z axis until the nozzle just touches the bed plate (The BDsensor will use this position as the zero position, so the z_offset is no needed and we set the value as 0 in the section [BDsensor]).
+ * Clean the nozzle, then manually move the Z axis until the nozzle just touches the bed plate (The BDsensor will use this position as the zero position, so the `z_offset` is no needed that's the reason the value is 0 in the section [BDsensor]).
 
  * Sending gcode command `M102 S-6`, the printer will move the Z axis slowly up 0.1mm each time until it reach 4 mm. 
-Don't run M102 S-6 before you install the sensor and don't power off the printer while calibration, or else the old calibrate data will be erased. if in that case just do calibration again.
+Don't run M102 S-6 before you install the sensor and don't power off the printer while calibration, or else the old calibrate data will be erased. if in that case just do calibrate again.
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor.
 
-```
-M102   S-6     //Start Calibrate,before that make sure the nozzle is just touched the bed, and then restart the printer. 
-```
-
-For understanding, please see the following example of the raw calibrate data that returned by M102 S-5,
-![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/data.jpg) 
 
 * ###  Check the Z endstop by `M119`
 
