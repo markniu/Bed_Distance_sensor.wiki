@@ -181,8 +181,7 @@ Don't run M102 S-6 before you install the sensor and don't power off the printer
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor.
 
 
-* ###  Check the Z endstop by `M119`
-
+<details ><summary >$\color[RGB]{55,27,200} Check .with. M119$</summary>
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
 
 This is the return message after sending M119 command(Reporting endstop status).
@@ -201,6 +200,8 @@ Send: M119
 Recv: x:open y:open z:TRIGGERED
 ```
  * If all above steps are right, then you can homing z axis now.
+
+</details>
 
 **Note**: 
 
