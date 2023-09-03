@@ -155,7 +155,7 @@ radius:100
 horizontal_move_z: 20
 speed:50
 ```
-run `G28` -- > `PROBE` --> `SAVE_CONFIG` --> `DELTA_CALIBRATE`
+Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 
 </details>
 
