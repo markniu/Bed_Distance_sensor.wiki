@@ -153,7 +153,7 @@ round_probe_count: 5
 [delta_calibrate]
 radius:100
 horizontal_move_z: 20
-speed:50
+speed:5
 ```
 Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 
