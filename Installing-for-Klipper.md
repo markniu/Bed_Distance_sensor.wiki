@@ -1,3 +1,6 @@
+
+[Video of installing](https://youtu.be/VDOYYskbxV8?si=XT4T69sj-Bc7wI6o)
+
 **1. Mount BDsensor** 
 
 1) Attach the sensor cable to the mainboard or the CAN bus toolhead board.
