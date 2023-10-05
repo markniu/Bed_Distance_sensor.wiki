@@ -1,6 +1,4 @@
 
-[Video of installing](https://youtu.be/VDOYYskbxV8?si=XT4T69sj-Bc7wI6o)
-
 **1. Mount BDsensor** 
 
 1) Attach the sensor cable to the mainboard or the CAN bus toolhead board.
@@ -234,3 +232,5 @@ Recv: x:open y:open z:TRIGGERED
 * Please increase the `horizontal_move_z` in the section `[z_tilt]`, that will move the z higher before probing.
 
 </details>
+
+[thanks to Chris for making a tutorial video](https://youtu.be/VDOYYskbxV8?si=XT4T69sj-Bc7wI6o)
