@@ -108,6 +108,8 @@ position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing 
 [stepper_z]
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
+homing_speed: 8
+second_homing_speed: 0.8
 ...
 
 [safe_z_home]
