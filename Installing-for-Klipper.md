@@ -167,7 +167,6 @@ Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 ```
 M102   S-1     # Read sensor information
 M102   S-2     # Read one distance value
-M102   S-5     # Read raw Calibrate data
 ```
 *  ###  Check the connection 
 Check the connection by `M102 S-1`. Here is an example of the return message, please check the connection and wire order if it return blank or other string.
