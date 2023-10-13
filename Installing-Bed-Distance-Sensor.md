@@ -23,8 +23,7 @@ https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Con
 
 The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27), 
 
-you can download the latest one here: https://github.com/MarlinFirmware/Marlin
-
+you can download the release version. but now recommend downloading the latest bugfix version: https://github.com/MarlinFirmware/Marlin
 
  What do you need is change the configure file and pins file. 
 
