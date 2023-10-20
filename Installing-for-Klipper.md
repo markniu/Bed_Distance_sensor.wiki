@@ -63,6 +63,7 @@ make
 ```
 [update_manager BDsensor]
 type: git_repo
+primary_branch: new
 channel: dev
 path: ~/Bed_Distance_sensor
 origin: https://github.com/markniu/Bed_Distance_sensor.git
