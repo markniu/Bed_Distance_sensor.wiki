@@ -1,5 +1,5 @@
-This installation is for the printers running Marlin firmware.
-## Step1. Attach the sensor cable to the mainboard [Video](https://www.youtube.com/watch?v=fPwIH4phbgM)
+This installation is for the printers running Marlin firmware.[Installation Video from Chris's Basement](https://youtu.be/VLUfvkO2NFc?si=PF_6nhw39KhHBhcj)
+## Step1. Attach the sensor cable to the mainboard 
 the wires CKL and SDA of BDsensor can be connect to any GPIO pins of your mainboard. You can also connect the BDsensor cable into the Bltouch port directly(except the MKS board),for example:
 ```
 BLtouch    |    BDsensor
@@ -12,20 +12,20 @@ Since some of the pins on the mainboard maybe not connected to gpio of MCU direc
 * The connectors for FANs and Heaters are isolated by mosfet,  
 * The connectors for temperature thermistors and Endstops/Probe in some boards like MKS are normally connected to GND by filtered capacitors, 
 
-Please feel free to send me or share your connection picture if you are not sure.
+Please feel free to send me or share your connection picture if you are not sure. [Video](https://www.youtube.com/watch?v=fPwIH4phbgM)
 
 ## Step2. Mount the BDsensor near to the hot end. [STL of mount](https://www.thingiverse.com/thing:6098131)
 
 <img src="https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg" width="1024" /> 
 https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg
 
-## Step3. Configure & flash Marlin firmware [Video](https://www.youtube.com/watch?v=0T2bbuZYJtM)
+## Step3. Configure & flash Marlin firmware 
 
 The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27), 
 
 you can download the release version. but now recommend downloading the latest bugfix version: https://github.com/MarlinFirmware/Marlin
 
- What do you need is change the configure file and pins file. 
+ What do you need is change the configure file and pins file.  [Video](https://www.youtube.com/watch?v=0T2bbuZYJtM)
 
 ### Edit Configuration.h
 
