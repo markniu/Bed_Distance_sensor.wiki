@@ -233,6 +233,13 @@ Recv: x:open y:open z:TRIGGERED
 
 * Please increase the `horizontal_move_z` in the section `[z_tilt]`, that will move the z higher before probing.
 
+4. The nozzle cashes to the bed while homing
+
+* Make sure you have check the endstop by M119.
+* Make sure the BDsensor has been calibrated again after install.
+* The BDsensor is used as the default homing sensor, do not homing with other endstop.
+
 </details>
 
-[thanks to Chris for making a tutorial video](https://youtu.be/VDOYYskbxV8?si=XT4T69sj-Bc7wI6o)
+
+**Tutorial video:** [thanks Chris for making this tutorial video](https://youtu.be/VDOYYskbxV8?si=XT4T69sj-Bc7wI6o)
