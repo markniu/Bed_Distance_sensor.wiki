@@ -183,8 +183,8 @@ Recv: V1.0 pandapi3d.com
  * Clean the nozzle, then manually move the Z axis until the nozzle just touches the bed plate (The BDsensor will use this position as the zero position, so the `z_offset` is no needed that's the reason the value is 0 in the section [BDsensor]).
 
  * Sending gcode command `M102 S-6`, the printer will move the Z axis slowly up 0.1mm each time until it reach 4 mm. 
-Don't run M102 S-6 before you install the sensor and don't power off the printer while calibration, or else the old calibrate data will be erased. if in that case just do calibrate again.
- * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor.
+
+ * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor. 
 
 
 <details ><summary >$\color[RGB]{55,27,200} Check .with. M119$</summary>
