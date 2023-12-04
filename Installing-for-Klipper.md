@@ -180,7 +180,7 @@ Recv: V1.0 pandapi3d.com
 
 **5. Calibration:**
 
- * Clean the nozzle, send command `SET_KINEMATIC_POSITION Z=200` then manually move the Z axis down until the nozzle just touches the bed plate (The BDsensor will use this position as the zero position, so the `z_offset` is no needed that's the reason the value is 0 in the section [BDsensor]).
+ * Clean the nozzle, send command `SET_KINEMATIC_POSITION Z=200` then move the Z axis down in the menu until the nozzle just touches the bed plate (The BDsensor will use this position as the zero position, so the `z_offset` is no needed that's the reason the value is 0 in the section [BDsensor]).
 
  * Sending gcode command `M102 S-6`. 
 
