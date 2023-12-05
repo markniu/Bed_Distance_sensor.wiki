@@ -127,8 +127,8 @@ algorithm: bicubic  # this should be bicubic if the bed mesh points count is > 6
 horizontal_move_z:1 # 0.7~1.0mm is recommended
 ...
 
-[force_move] # the SET_KINEMATIC_POSITION needs this section.
-enable_force_move: true
+[force_move] 
+enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in the calibration step below.
 
 ```
 
