@@ -95,7 +95,7 @@ Here is an example of configuration.
 
 ```
 [BDsensor] 
-#sda_pin: PB1 # example of connecting to main board Creality V4.2.7
+#sda_pin: PB1 # Don't use aliases for the board pins 
 #scl_pin: PB0 # example of connecting to main board Creality V4.2.7
 scl_pin:MKS_THR:gpio20 # example of connecting to CAN module like MKS THR42 
 sda_pin:MKS_THR:gpio11 # example of connecting to CAN module like MKS THR42 
@@ -243,6 +243,10 @@ Recv: x:open y:open z:TRIGGERED
 * Make sure you have check the endstop by M119.
 * Make sure the BDsensor has been calibrated again after install.
 * The BDsensor is used as the default homing sensor, do not homing with other endstop.
+
+5. Report Error while G28: ` Unknown value 'probe' in enumeration 'pin'`
+
+* Don't use aliases for the board pins [#57](https://github.com/markniu/Bed_Distance_sensor/issues/57)
 
 </details>
 
