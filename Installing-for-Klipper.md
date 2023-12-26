@@ -228,6 +228,8 @@ Recv: x:open y:open z:TRIGGERED
 
 * Check if there is a file `BDsensor.py` in the `~/klipper/klippy/extras/`, if not please install again by running `cd  ~/Bed_Distance_sensor/klipper/` and `./install_BDsensor.sh` 
 
+* One common reason is the updating of Fluidd or Mainsail that will remove the BDsensor.py file in Klipper, so need to run `./install_BDsensor.sh` again.
+
 * Check the section name `[BDsensor]` is correct, note the capitalized and lowercase.
  
 2. Report: ` Bed Distance Sensor, out of range.:3.90` while doing `quad_gantry_level` after `Z_tilt`
