@@ -85,7 +85,7 @@ info_tags:
 
 *  Let the BDsensor works as an endstop while homing Z axis. replace the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`, and disable the `position_endstop` in `[stepper_z]` too.
 
-*  Slow down the speed of homing Z in  `[stepper_z]`, for example:  `homing_speed: 8 `, `second_homing_speed: 0.8`
+*  Slow down the speed of homing Z in  `[stepper_z]`, for example:  `homing_speed: 5 `, `second_homing_speed: 0.8`
 
 * Make sure there is `[safe_z_home]` in your printer.cfg and `enable_force_move: true` in the section `[force_move]`
 
@@ -111,7 +111,7 @@ position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing 
 [stepper_z]
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
-homing_speed: 8
+homing_speed: 5
 second_homing_speed: 0.8
 ...
 
