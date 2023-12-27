@@ -210,6 +210,8 @@ Recv: x:open y:open z:TRIGGERED
 ```
  * If all above steps are right, then you can homing z axis now.
 
+ * Check if the zero position is as expected by G28" and then "G1 Z0" after calibration, if not please calibrate again.
+
 </details>
 
 **Note**: 
