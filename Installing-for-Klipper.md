@@ -202,7 +202,7 @@ Recv: x:open y:open z:open
 
  * move the z axis down with hand until the nozzle close the bed or put a metal close enough to the sensor.
 
- * send `M102 S-2`, the return value should be 0.00mm and then send M119 again, you can see the z endstop is triggered now.
+ * send `M102 S-2`, the return value should be smaller than the `position_endstop : 0.8 ` and then send M119 again, you can see the z endstop is triggered now.
  
 ```
 Send: M119
