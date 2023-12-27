@@ -87,7 +87,7 @@ info_tags:
 
 *  Slow down the speed of homing Z in  `[stepper_z]`, for example:  `homing_speed: 5 `, `second_homing_speed: 0.8`
 
-* Make sure there is `[safe_z_home]` in your printer.cfg and `enable_force_move: true` in the section `[force_move]`
+* Make sure there are `[safe_z_home]`,`[bed_mesh]`, `[force_move]` in your printer.cfg and `enable_force_move: true` in `[force_move]` 
 
 *  Modify the `horizontal_move_z` to 1(0.7~1.0mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range, but no need to modify `horizontal_move_z` in the `[z_tilt]`.
 
