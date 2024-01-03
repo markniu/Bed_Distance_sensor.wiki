@@ -190,7 +190,7 @@ Recv: V1.0 pandapi3d.com
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor. 
 
 
-<details ><summary >$\color[RGB]{55,27,200} Check .with. M119$</summary>
+<details ><summary >$\color[RGB]{55,27,200}6. Check .with. M119$</summary>
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
 
 This is the return message after sending M119 command(Reporting endstop status).
@@ -213,6 +213,17 @@ Recv: x:open y:open z:TRIGGERED
  * Check if the zero position is as expected by` G28 `and then `G1 Z0` after calibration, if not please calibrate again.
 
 </details>
+
+  **7. Check Accuracy:**
+
+ * Check the accuracy of the BDsensor and your printer.move the z axis to 1mm and then read the distance value from BDsensor by M102 S-2, the returned value should be about 1mm too, e.g. 0.98~1.02mm.
+```
+G28
+G1 Z1
+M102 S-2
+```
+
+ * Check if the zero position is as expected by `G1 Z0` after ` G28 `, if not please calibrate again.
 
 **Note**: 
 
