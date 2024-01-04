@@ -198,7 +198,7 @@ Send: M119
 Recv: x:open y:open z:open
 ```
 
-  Put a metal piece close enough to the sensor.
+  Put a metal piece close enough to the sensor, send M119 again.
  
 ```
 Send: M119
