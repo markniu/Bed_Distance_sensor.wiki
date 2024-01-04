@@ -179,12 +179,12 @@ Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 M102   S-1     # Read sensor information
 M102   S-2     # Read one distance value
 ```
-*  ###  Check the connection 
-Check the connection by `M102 S-1`. Here is an example of the return message, please check the connection and wire order if it return blank or other string.
+Check the connection by `M102 S-1`. Here is an example of the return message
 ```
 Send: M102 S-1
 Recv: V1.0 pandapi3d.com
 ```
+please check the connection and wire order if it return blank and check again if the pins can be used as GPIO that there is no signal filter capacitor or diode.
 
 **5. Calibration:**
 
@@ -195,7 +195,8 @@ Recv: V1.0 pandapi3d.com
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor. 
 
 
-<details ><summary >$\color[RGB]{55,27,200}6. Check .with. M119$</summary>
+**6. Checkwith M119**
+
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
 
 This is the return message after sending M119 command(Reporting endstop status).
@@ -217,7 +218,6 @@ Recv: x:open y:open z:TRIGGERED
 
  * Check if the zero position is as expected by` G28 `and then `G1 Z0` after calibration, if not please calibrate again.
 
-</details>
 
   **7. Check Accuracy:**
 
