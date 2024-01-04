@@ -198,13 +198,13 @@ Send: M119
 Recv: x:open y:open z:open
 ```
 
- * Put a metal piece close enough to the sensor.
+  Put a metal piece close enough to the sensor.
  
 ```
 Send: M119
 Recv: x:open y:open z:TRIGGERED
 ```
- * If all above steps are right, then you can homing z axis now.
+  If all above steps are right, then you can homing z axis now.
 
   **7. Check Accuracy:**
 
