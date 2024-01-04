@@ -75,24 +75,9 @@ info_tags:
 </p>
 </details>
 
-**3. Edit printer.cfg** 
+**3. Configuration** 
  
 *  Copy the section `[BDsensor]` into the printer.cfg and edit the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB,MKS THR,FLY SHT
-
-*  Modify the `speed` to 0.8 in section `[BDsensor] `. this only works for the z tilt and PROBE_ACCURACY command.the smaller the value, the higher accuracy while probing, Because the MCU read the BDsensor in main loop while homing is not in the real time like normal endstop.
-
-*  Let the BDsensor works as an endstop while homing Z axis. replace the `endstop_pin` number to `probe:z_virtual_endstop` in `[stepper_z]`, and disable the `position_endstop` in `[stepper_z]` too.
-
-*  Slow down the speed of homing Z in  `[stepper_z]`, for example:  `homing_speed: 5 `, `second_homing_speed: 0.8`
-
-* Make sure there are `[safe_z_home]`,`[bed_mesh]`, `[force_move]` in your printer.cfg and `enable_force_move:` is `true` 
-
-*  Modify the `horizontal_move_z` to 1(0.7~1.0mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`,the default value of `horizontal_move_z` in klipper is 5mm that is out of sensor range, but no need to modify `horizontal_move_z` in the `[z_tilt]`.
-
-Here is an example of configuration.
-
-<details ><summary >$\color[RGB]{55,27,200}Printer.cfg$</summary>
-
 ```
 [BDsensor] 
 #sda_pin: PB1 # Don't use aliases for the board pins 
@@ -107,14 +92,22 @@ y_offset: 0
 #no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
 position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing z, recommend value is 0.4~1.0
 #speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
+```
 
+* Update the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`. Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 0.8`
+
+```
 [stepper_z]
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 homing_speed: 5
 second_homing_speed: 0.8
 ...
+```
 
+* Make sure there are `[safe_z_home]`,`[bed_mesh]`, `[force_move]` in your printer.cfg . Modify the `horizontal_move_z` to 1(0.7~1.0mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`.
+
+```
 [safe_z_home]
 ...
 
@@ -132,7 +125,7 @@ enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in th
 
 ```
 
-</details>
+
 
 <details ><summary >$\color[RGB]{55,27,200}For Delta Printer$</summary>
 
@@ -167,7 +160,7 @@ horizontal_move_z: 20
 speed:5
 
 [force_move] 
-enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in the calibration step below.
+enable_force_move: true   # must true, required in the calibration step below.
 ```
 Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 
