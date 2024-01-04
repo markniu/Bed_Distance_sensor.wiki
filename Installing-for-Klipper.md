@@ -105,7 +105,9 @@ second_homing_speed: 0.8
 ...
 ```
 
-* Make sure there are `[safe_z_home]`,`[bed_mesh]`, `[force_move]` in your printer.cfg . Modify the `horizontal_move_z` to 1(0.7~1.0mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`.
+* Make sure there are `[safe_z_home]`,`[bed_mesh]`, `[force_move]` in your printer.cfg . 
+
+Modify the `horizontal_move_z` to 1(0.7~1.0mm is recommended) in section `[bed_mesh]` and `[quad_gantry_level]`.
 
 ```
 [safe_z_home]
