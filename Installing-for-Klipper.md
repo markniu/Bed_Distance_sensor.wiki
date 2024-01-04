@@ -99,7 +99,7 @@ Here is an example of configuration.
 #scl_pin: PB0 # example of connecting to main board Creality V4.2.7
 scl_pin:MKS_THR:gpio20 # example of connecting to CAN module like MKS THR42 
 sda_pin:MKS_THR:gpio11 # example of connecting to CAN module like MKS THR42 
-delay: 20 # 20us per pulse, this value should be >=20 but must be below 50
+delay: 20 # 20us per pulse, this value should be >=18 but must be below 30
 z_offset:0 # this `z_offset` must be set to 0. 
 z_adjust:0.0 # z axis adjustment, replace the z_offset function. within -0.3 to 0.3mm
 x_offset: -34
