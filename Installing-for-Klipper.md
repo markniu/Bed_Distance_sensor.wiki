@@ -20,8 +20,6 @@ Please feel free to send me or share your connection picture if you are not sure
 
 2) Mount the BDsensor near to the hotend, as shown in the figure below. [STL of mount](https://www.thingiverse.com/thing:6098131), [STL_mount_VzBot_Goliath short](https://discord.com/channels/829828765512106054/1163237892957671424)
 
-<img src="https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg" width="1024" /> 
-
 https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg
 
 **2. Install patch into klipper firmware.** 
@@ -93,6 +91,8 @@ info_tags:
 
 Here is an example of configuration.
 
+<details ><summary >$\color[RGB]{55,27,200}Printer.cfg$</summary>
+
 ```
 [BDsensor] 
 #sda_pin: PB1 # Don't use aliases for the board pins 
@@ -132,6 +132,8 @@ enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in th
 
 ```
 
+</details>
+
 <details ><summary >$\color[RGB]{55,27,200} Delta Printer Example$</summary>
 
 ```
@@ -163,6 +165,9 @@ round_probe_count: 5
 radius:100
 horizontal_move_z: 20
 speed:5
+
+[force_move] 
+enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in the calibration step below.
 ```
 Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 
