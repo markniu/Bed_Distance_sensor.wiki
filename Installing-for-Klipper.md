@@ -134,7 +134,7 @@ enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in th
 
 </details>
 
-<details ><summary >$\color[RGB]{55,27,200} Delta Printer Example$</summary>
+<details ><summary >$\color[RGB]{55,27,200}Printer.cfg for Delta printer$</summary>
 
 ```
 [printer]
