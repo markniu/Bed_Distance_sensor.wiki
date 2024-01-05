@@ -181,7 +181,7 @@ Check the connection by `M102 S-1`. Here is an example of the return message
 Send: M102 S-1
 Recv: V1.0 pandapi3d.com
 ```
-please check the connection and wire order if it return blank and check again if the pins can be used as GPIO that there is no signal filter capacitor or diode.
+please check the connection and wire order if it return blank and check again if the pins can be used as GPIO that there must have no signal filter capacitor or diode.
 
 **5. Calibration:**
 
