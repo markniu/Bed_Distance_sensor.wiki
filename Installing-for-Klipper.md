@@ -42,6 +42,7 @@ git clone https://github.com/markniu/Bed_Distance_sensor.git
 cd  ~/Bed_Distance_sensor/klipper/
 ./install_BDsensor.sh
 ```
+BTW,if you want to uninstall, just run ./uninstall.sh
 
 * Compile the firmware.
 
