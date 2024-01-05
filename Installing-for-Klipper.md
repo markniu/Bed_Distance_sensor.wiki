@@ -24,6 +24,7 @@ https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Con
 
 **2. Install patch into klipper firmware.** 
 
+ssh into your Klipper device and execute the following commands:
 * Clone the latest klipper code.
 ```
 cd ~
@@ -42,7 +43,7 @@ git clone https://github.com/markniu/Bed_Distance_sensor.git
 cd  ~/Bed_Distance_sensor/klipper/
 ./install_BDsensor.sh
 ```
-BTW,if you want to uninstall, just run ./uninstall.sh
+btw,if you want to uninstall, just run ./uninstall.sh
 
 * Compile the firmware.
 
@@ -78,7 +79,7 @@ info_tags:
 
 **3. Configuration** 
  
-*  Copy the section `[BDsensor]` into the printer.cfg and edit the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. you can connect the BDsensor on the mainboard or toolhead CAN module like BQ EBB,MKS THR,FLY SHT
+*  Copy the section `[BDsensor]` into your printer.cfg and modify the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. 
 ```
 [BDsensor] 
 #sda_pin: PB1 # Don't use aliases for the board pins 
@@ -95,7 +96,7 @@ position_endstop: 0.8 # the Z axis will stop at this position (mm) while homing 
 #speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
 ```
 
-* Update the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`. Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 0.8`
+* Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 0.8`
 
 ```
 [stepper_z]
