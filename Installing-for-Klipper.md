@@ -216,6 +216,9 @@ Recv: x:open y:open z:TRIGGERED
 ```
 G28
 G1 Z1
+```
+waiting the toolhead stops then 
+```
 M102 S-2
 ```
 
