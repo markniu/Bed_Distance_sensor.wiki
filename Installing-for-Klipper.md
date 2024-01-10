@@ -6,8 +6,8 @@
 the wires CKL and SDA of BDsensor can be connected to any GPIO pins of your board. You can also connect the BDsensor cable into the Bltouch port directly (except all the boards from MKS), for example:
 ```
 BLtouch    |    BDsensor
- 5V       -->     5V
  GND      -->     GND
+ 5V       -->     5V
  S        -->     CLK/SCL    (Input)
  GND      -->     GND
  Zmin     -->     SDA    (Input/Output) 
