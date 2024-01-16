@@ -224,6 +224,15 @@ M102 S-2
 
  * Check if the zero position is as expected by `G1 Z0` after ` G28 `, if not please calibrate again.
 
+**Gcode Command for BDsensor:**
+```
+BDSENSOR_VERSION                   # equals M102 S-1 , read the version of BDsensor
+BDSENSOR_CALIBRATE                 # equals M102 S-6 , calibrate the BDsensor
+BDSENSOR_READ_CALIBRATION          # equals M102 S-5 , read the raw calibrate data
+BDSENSOR_DISTANCE                  # equals M102 S-2 , read the distance value measured by BDsensor
+BDSENSOR_SET                       # set value, now only for setting z_adjust, for example BDSENSOR_SET z_adjust=0.1
+```
+
 **Note**: 
 
 * If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed, the recommend value of first data is 100. also make sure that the value of second data is greater than the first data by more than 10
