@@ -3,8 +3,8 @@
 
 ## Timing Diagrams:
 
-![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/0220517153950.png) 
-
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/0220517153950.png) 
+doc/images/0220517153950.png
 This is not a standard I2C, the protocol of standard I2C has address transfer in the timing diagram but this sensor has not. the reason for that is we need to get quick response from the sensor when homing z axis in 3D printer. Here is a [SoftwareI2C](https://registry.platformio.org/libraries/markyue/Panda_SoftMasterI2C/installation) library for this sensor, with this library we can connect this sensor to any 2 gpio pins on any MCU.
 
 **DATA DO**: data output from sensor,10bit,range: 0 to 1023,1 represent 0.01mm(e.g. 46 means the measure distance is 0.46mm).
