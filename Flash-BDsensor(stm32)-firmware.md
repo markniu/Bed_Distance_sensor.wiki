@@ -1,5 +1,5 @@
 
-this is for the hardware version >= V1.3 
+this is for the hardware version >= V1.2 
 
 **1.Connect the STlinkV2 to BDsensor, that may require you to solder the wires.**
 
@@ -10,4 +10,6 @@ this is for the hardware version >= V1.3
 * Run `STM32CubeProgrammer `
 * Connect STlink--> Read out Protection-->RDP value(AA)-->Apply-->Full chip erase-->Browse firmware `BDsensor_stm32_20240128.hex`--> start Programming
 
-th firmware `BDsensor_stm32_20240128.hex` is in https://github.com/markniu/Bed_Distance_sensor/blob/new/hex/
+the firmware `BDsensor_stm32_20240128.hex` is in https://github.com/markniu/Bed_Distance_sensor/blob/new/hex/
+
+[Youtube Video](https://youtu.be/DtVXzSnVNEo?si=U8pbccL_JBU0Y_ew)
