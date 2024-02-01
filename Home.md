@@ -5,4 +5,7 @@
 
 * #### [Flash BDsensor V1.3](https://github.com/markniu/Bed_Distance_sensor/wiki/Flash-BDsensor(stm32)-firmware)
 
+* #### [Flash BDsensor V1.1](https://github.com/markniu/Bed_Distance_sensor/wiki/Flash-BDsensor(V1.1)-firmware)
+
+
 * #### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
