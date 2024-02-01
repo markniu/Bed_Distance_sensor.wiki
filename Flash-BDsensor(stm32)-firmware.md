@@ -7,3 +7,7 @@ this is for the hardware version >= V1.3
 
 **2, Flash the firmware into BDsensor with [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html#overview)**
 
+* Run `STM32CubeProgrammer `
+* Connect STlink--> Read out Protection-->RDP value(AA)-->Apply-->Full chip erase-->Browse firmware `BDsensor_stm32_20240128.hex`--> start Programming
+
+th firmware `BDsensor_stm32_20240128.hex` is in https://github.com/markniu/Bed_Distance_sensor/blob/new/hex/
