@@ -1,7 +1,7 @@
 
  This feature require the firmware version of BDsensor are `v1.1b` or `v1.2b `and later, else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
 
-### How it work in homing
+### How does it work
 It can be triggered after the nozzle touch the bed while homing, then move slowly up until the nozzle just leave the bed, then set this position as the 0 position.
 
 It can do G28 homing even without calibrate the BDsensor.
