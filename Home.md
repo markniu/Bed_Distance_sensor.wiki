@@ -7,5 +7,6 @@
 
 * #### [Flash BDsensor V1.1](https://github.com/markniu/Bed_Distance_sensor/wiki/Flash-BDsensor(V1.1)-firmware)
 
+* #### [Collision sensing](https://github.com/markniu/Bed_Distance_sensor/wiki/Collision-sensing)
 
 * #### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
