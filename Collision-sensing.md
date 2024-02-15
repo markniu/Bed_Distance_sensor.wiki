@@ -18,7 +18,7 @@ let it 1 to enable collision sensing while homing or z_tilt probe; 0 or comment 
 collision_homing:1 
 ...
 ```
-2. The sensitivity depends on the speed, the slower speed the higher sensitivity,so you need to adjust the speed of z axis, here is just a example.
+2. The sensitivity depends on the speed, the slower speed the higher sensitivity,so you need to adjust the speed of z axis, for example.
 ```
 [stepper_z]
 ...
