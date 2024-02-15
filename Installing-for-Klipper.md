@@ -83,28 +83,31 @@ info_tags:
 *  Copy the section `[BDsensor]` into your printer.cfg and modify the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. 
 ```
 [BDsensor] 
-#sda_pin: PB1 # Don't use aliases for the board pins 
-#scl_pin: PB0 # example of connecting to main board Creality V4.2.7
-scl_pin:MKS_THR:gpio20 # example of connecting to CAN module like MKS THR42 
-sda_pin:MKS_THR:gpio11 # example of connecting to CAN module like MKS THR42 
+# Don't use aliases for the board pins
+sda_pin: PB1 # example of connecting to main board Creality V4.2.7
+scl_pin: PB0
+#scl_pin:MKS_THR:gpio20 # example of connecting to CAN module like MKS THR42 
+#sda_pin:MKS_THR:gpio11 
+#scl_pin = host:gpio17 # example of connecting to GPIO on RaspberryPi
+#sda_pin = host:gpio27
 delay: 20 # 20us per pulse, this value should be >=18 but must be below 30
 z_offset:0 # this `z_offset` must be set to 0. 
 z_adjust:0.0 # z axis adjustment, replace the z_offset function. within -0.3 to 0.3mm
 x_offset: -34
 y_offset: 0
-#no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
-position_endstop: 0.8 # this value must >0.5, the Z axis will be triggered after it measured the distance is below this value(mm) while homing z, recommend value is 0.5~1.0
+no_stop_probe: # fast probe that the toolhead will not stop at the probe point,disable it by commenting out.
+position_endstop: 0.8 #the Z axis will be triggered after it measured the distance is below this value(mm) while homing z, recommend value is 0.5~1.0
 #speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
 ```
 
-* Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 0.8`
+* Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 1`
 
 ```
 [stepper_z]
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 homing_speed: 5
-second_homing_speed: 0.8
+second_homing_speed: 1
 ...
 ```
 
