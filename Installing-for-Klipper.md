@@ -1,5 +1,5 @@
 
-**1. Mount BDsensor** 
+**1. Connecting BDsensor** 
 
 1) Attach the sensor cable to the mainboard or the CAN bus toolhead board.
 
@@ -15,8 +15,6 @@ BLtouch    |    BDsensor
 Since some of the pins in the connectors on the mainboard maybe not connected to the gpios of MCU directly (e.g. there maybe a filter capacitor on them or isolated by mosfet, diode or optocoupler, but it's OK if they are isolated by resistors or pullup/pulldown by resistors), they cannot work with BDsensor. and the firmware will report connection error. For example 
 * The connectors for FANs and Heaters are isolated by mosfet,  
 * The connectors for temperature thermistors and Endstops/Probe in some boards like MKS are normally connected to GND by filtered capacitors, 
-
-Please feel free to send me or share your connection picture if you are not sure.
 
 2) Mount the BDsensor near to the hotend, as shown in the figure below. [STL of mount](https://www.thingiverse.com/thing:6098131), [STL_mount_VzBot_Goliath short](https://discord.com/channels/829828765512106054/1163237892957671424)
 
