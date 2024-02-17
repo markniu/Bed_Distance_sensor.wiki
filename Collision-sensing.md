@@ -22,7 +22,7 @@ collision_homing:1
 ```
 [stepper_z]
 ...
-homing_speed: 10
-second_homing_speed:2
+homing_speed: 6
+second_homing_speed:3
 ...
 ```
