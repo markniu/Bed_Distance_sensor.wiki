@@ -55,6 +55,13 @@ make
 
 * Flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
+* BDsensor update
+
+you can update the code of BDsensor later when needed with command 
+
+`git fetch --all &&  git reset --hard origin/new && git pull` 
+
+or from Moonraker Update Manager
 <details><summary>$\color[RGB]{55,27,200} Configure Update Manager (optional)$</summary>
 <p>
  Add the following section to moonraker.conf if your printer is running Moonraker.and then you can update the BDsensor with 1 click via the web page or klipperscreen.
