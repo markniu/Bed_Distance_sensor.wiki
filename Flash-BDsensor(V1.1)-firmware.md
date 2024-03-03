@@ -11,3 +11,5 @@ This is for the hardware version V1.1
 * plug` usb to uart module` into PC -- > Choose COM port-->Choose MCU type:STC15W408AS --> Open code File (choose the firmware file for the V1.1) --> Choose frequency 30.000 MHz-->Download/Program-->Power on the BDsensor-->waiting program-->finished.
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/stcisp.jpg) 
 
+[Can't flash new firmware](https://github.com/markniu/Bed_Distance_sensor/issues/96)
+
