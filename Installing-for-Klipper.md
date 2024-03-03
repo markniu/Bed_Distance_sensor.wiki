@@ -103,6 +103,8 @@ y_offset: 0
 no_stop_probe: # fast probe that the toolhead will not stop at the probe point,disable it by commenting out.
 position_endstop: 0.8 #the Z axis will be triggered after it measured the distance is below this value(mm) while homing z, recommend value is 0.5~1.0
 #speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
+collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing.
+collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
 ```
 
 * Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 1`
