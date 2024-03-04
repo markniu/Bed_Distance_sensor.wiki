@@ -9,4 +9,6 @@
 
 * #### [Collision sensing](https://github.com/markniu/Bed_Distance_sensor/wiki/Collision-sensing)
 
+* #### [Marco for display distance on Screen](https://github.com/markniu/Bed_Distance_sensor/wiki/Marco-for-display-distance-on-Screen)
+
 * #### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
