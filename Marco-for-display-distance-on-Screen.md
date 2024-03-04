@@ -1,5 +1,6 @@
 
-Here is marco example for klipper that can display distance on LCD12864, for example `M155 S1`, then it will quote the distance every 1 second.
+Here is marco example for klipper that can display distance on LCD12864 and on the console, for example `M155 S1`, then it will quote the distance every 1 second. also make sure to update the BDsensor code to the latest (2021.3.3)
+
 `M155 S0` to disabled it
 
 ```
