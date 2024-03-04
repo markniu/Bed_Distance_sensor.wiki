@@ -15,8 +15,11 @@ let it 1 to enable collision sensing while homing; 0 or comment out will disable
 ```
 [BDsensor] 
 ...
-collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing.
-collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
+collision_homing:0 
+#  set it 1 to enable homing with nozzle collision sensing.
+collision_calibrate:0 
+# set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
+# that means we do not need to manual move the nozzle on the bed and do paper test before sending calibrate command M102 S-6.
 ...
 ```
 2. The sensitivity depends on the speed, the slower speed the higher sensitivity,so you need to adjust the speed of z axis, for example.
