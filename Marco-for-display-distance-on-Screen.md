@@ -5,7 +5,7 @@ Here is a marco for klipper that can display distance on the screen LCD12864 and
 
  `M155 S1`, then it will quote the distance every 1 second. `M155 S0` will disable it.
 
-also make sure to update the BDsensor code to the latest (2021.3.3)
+also make sure to update the BDsensor code to the latest (2024.3.3)
 
 
 ```
