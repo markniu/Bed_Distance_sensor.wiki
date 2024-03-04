@@ -10,12 +10,13 @@
 ### How to enable
 1. Adding `collision_homing:1` into section `[BDsensor]`. 
 
-let it 1 to enable collision sensing while homing or z_tilt probe; 0 or comment out `collision_homing` will disable this feature.
+let it 1 to enable collision sensing while homing; 0 or comment out will disable this feature.
 
 ```
 [BDsensor] 
 ...
-collision_homing:1 
+collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing.
+collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
 ...
 ```
 2. The sensitivity depends on the speed, the slower speed the higher sensitivity,so you need to adjust the speed of z axis, for example.
