@@ -10,7 +10,7 @@ also make sure to update the BDsensor code to the latest (2024.3.3)
 
 ```
 [gcode_macro M155]
-description: Mimics Marlin code to output temp's on a 'S'chedule.
+description: read and display distance on the screen on a 'S'chedule.
 variable_repeat_timer: 0
 gcode:
   {% if 'S' in params %}
