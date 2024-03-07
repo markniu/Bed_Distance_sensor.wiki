@@ -1,5 +1,5 @@
 
- This feature require the firmware version of BDsensor are `v1.1b` or `v1.2b `and later, else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
+ This feature require the firmware version(returned from the M102 S-1,not the hardware version on the sensor) of BDsensor are `v1.1b` or `v1.2b `and later, else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
 
 ### How does it work
 * Homing: It can be triggered after the nozzle touch the bed while homing--->it will move slowly up until the nozzle just leave the bed--->then it will set this position as the 0 position of z axis. No need to calibrate the BDsensor before homing.
