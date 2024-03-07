@@ -7,18 +7,16 @@
 * Auto calibrate: It can find the 0 position itself while homing, so no need to calibrate the z_offset with paper, it can calibrate the BDsensor automatically after sending `M102 S-6` or `BDSENSOR_CALIBRATE`.
 
 
-### How to enable
-1. Adding `collision_homing:1` into section `[BDsensor]`. 
-
-let it 1 to enable collision sensing while homing; 0 or comment out will disable this feature.
-
+### How to activate 
+1. Add `collision_homing` and `collision_calibrate` into section `[BDsensor]`. 
+   
 ```
 [BDsensor] 
 ...
 collision_homing:0 
-#  set it 1 to enable homing with nozzle collision sensing.
+#  set it 1 to enable homing with nozzle collision sensing. disable it by setting 0.
 collision_calibrate:0 
-# set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
+# set it 1 to enable auto calibrate BDsensor with nozzle collision sensing. disable it by setting 0.
 # that means we do not need to manual move the nozzle on the bed and do paper test before sending calibrate command M102 S-6.
 ...
 ```
