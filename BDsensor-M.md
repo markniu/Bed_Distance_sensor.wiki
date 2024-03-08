@@ -1,0 +1,14 @@
+
+There are two ways to connect the BDsensorM to your mainboard:
+
+1. With EXP1 connector.
+E.g.
+
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/exp1_connect.jpg) 
+
+2. With white connector like BDsensorV1.3
+E.g.
+
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/connect_white.jpg) 
+
+note: you can only use the exp1 or white connector, please don't connect both the exp1 and white connector to the mainboard.
