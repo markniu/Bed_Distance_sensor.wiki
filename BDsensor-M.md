@@ -1,7 +1,7 @@
 
 There are two ways to connect the BDsensorM to your mainboard:
 
-1. With EXP1 connector.
+1. With EXP1 connector. make sure the 5V and GND pin is in the right order. 
 e.g.
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/exp1_connect.jpg) 
