@@ -6,7 +6,7 @@ e.g.
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/exp1_connect.jpg) 
 
-2. With white connector like BDsensorV1.3
+2. With the white connector like the normal BDsensorV1.3
 e.g.
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/connect_white.jpg) 
