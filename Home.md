@@ -1,4 +1,6 @@
 
+* ### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
+
 * ### [Installation Marlin](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor)
 
 * #### [Data Protocol](https://github.com/markniu/Bed_Distance_sensor/wiki/Data-Protocol)
@@ -11,4 +13,5 @@
 
 * #### [Marco for display distance on Screen](https://github.com/markniu/Bed_Distance_sensor/wiki/Marco-for-display-distance-on-Screen)
 
-* #### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
+
+* #### [BDsensor-M](https://github.com/markniu/Bed_Distance_sensor/wiki/BDsensor-M)
