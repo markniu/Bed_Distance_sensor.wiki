@@ -1,7 +1,20 @@
 
+## Benefits:
+
+1. it should be the lightest probe sensor for 3d printer, 
+
+only a small coil is installed on the hotend with a very small cable into the mainboard.
+
+2. work with higher temper chamber, 
+
+because all of the electronics for the sensor is far from the hotend and chamber.
+
+
+## Hot to install:
+
 There are two ways to connect the BDsensorM to your mainboard:
 
-1. With EXP1 connector. make sure the 5V and GND pin are in the right order. 
+1. With EXP1 connector(recommend). make sure the 5V and GND pin are in the right order. 
 e.g.
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/exp1_connect.jpg) 
