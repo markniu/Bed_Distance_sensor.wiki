@@ -26,4 +26,4 @@ e.g.
 
 ### Note:
  1. We can only use the exp1 or white connector, please don't connect both the exp1 and white connector to the mainboard.
- 2. The black cable is the IPEX wireless antenna, it is a little stiff, please don't bend it too much.
+ 2. The black cable is original designed for the IPEX wireless antenna, it is a little stiff, please don't bend it too much.
