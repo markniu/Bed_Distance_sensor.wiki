@@ -11,7 +11,7 @@
 
 * #### [Collision sensing](https://github.com/markniu/Bed_Distance_sensor/wiki/Collision-sensing)
 
-* #### [Marco for display distance on Screen](https://github.com/markniu/Bed_Distance_sensor/wiki/Marco-for-display-distance-on-Screen)
+* #### [Macro for display distance on Screen](https://github.com/markniu/Bed_Distance_sensor/wiki/Macro-for-display-distance-on-Screen)
 
 
 * #### [BDsensor-M](https://github.com/markniu/Bed_Distance_sensor/wiki/BDsensor-M)
