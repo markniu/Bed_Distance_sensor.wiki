@@ -10,6 +10,6 @@ this is for the hardware version >= V1.2
 * Run `STM32CubeProgrammer `
 * Connect STlink--> Read out Protection-->RDP -->set value(AA)-->Apply-->Full chip erase-->Browse firmware `V1.2stm32_20240211.hex`--> start Programming
 
-the firmware `V1.2stm32_20240211.hex` is in https://github.com/markniu/Bed_Distance_sensor/blob/new/hex/
+the firmware `V1.2stm32_20240211.hex` is in https://github.com/markniu/Bed_Distance_sensor/tree/new/hex/V1.3_STM32
 
 [Youtube Video](https://youtu.be/DtVXzSnVNEo?si=U8pbccL_JBU0Y_ew)
