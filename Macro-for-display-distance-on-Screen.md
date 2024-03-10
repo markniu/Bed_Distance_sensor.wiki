@@ -1,5 +1,5 @@
 
-Here is a marco for klipper that can display distance on the screen LCD12864 and on the console.
+Here is a macro for klipper that can display distance on the screen LCD12864 and on the console.
 
  for example:
 
