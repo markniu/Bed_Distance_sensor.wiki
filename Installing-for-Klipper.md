@@ -96,8 +96,7 @@ scl_pin: PB0
 #scl_pin = host:gpio17 # example of connecting to GPIO on RaspberryPi
 #sda_pin = host:gpio27
 delay: 20 # 20us per pulse, this value should be >=18 but must be below 30
-z_offset:0 # this `z_offset` must be set to 0. 
-z_adjust:0.0 # z axis adjustment, replace the z_offset function. within -0.3 to 0.3mm
+z_offset:0 #  within -0.6 to 0.6mm
 x_offset: -34
 y_offset: 0
 no_stop_probe: # fast probe that the toolhead will not stop at the probe point,disable it by commenting out.
@@ -198,7 +197,7 @@ please check the connection and wire order if it return blank and check again if
 
  * Clean the nozzle
 
- * Send command `SET_KINEMATIC_POSITION Z=50 ` then move the Z axis down in the menu until the nozzle just touches the bed plate (The BDsensor will use this position as the zero position, so the `z_offset` is no needed that's the reason the value is 0 in the section [BDsensor]).
+ * Send command `SET_KINEMATIC_POSITION Z=50 ` then move the Z axis down in the menu until the nozzle just touches the bed plate, the BDsensor will use this position as the zero position.
 
  * Sending gcode command `M102 S-6`. 
 
