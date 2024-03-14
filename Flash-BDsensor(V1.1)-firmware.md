@@ -15,3 +15,4 @@ This is for the hardware version V1.1
 
 [Can't flash new firmware](https://github.com/markniu/Bed_Distance_sensor/issues/96)
 
+[file issue](https://github.com/markniu/Bed_Distance_sensor/issues/74#issuecomment-1931326433)
