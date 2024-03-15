@@ -1,7 +1,7 @@
 
 **1. Connecting BDsensor** 
 
-1) Attach the sensor cable to the mainboard or the CAN bus toolhead board.
+1) Attach the sensor cable to the mainboard or the CAN bus toolhead board or the GPIOs on the RaspberryPi.
 
 the wires CKL and SDA of BDsensor can be connected to any GPIO pins of your board. You can also connect the BDsensor cable into the Bltouch port directly (except all the boards from MKS), for example:
 ```
