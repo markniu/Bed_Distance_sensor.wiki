@@ -10,7 +10,7 @@ only the small coil is installed on the hotend with a very small cable (diameter
 because all of the electronics for the sensor is far from the hotend and chamber.
 
 
-## Hot to install:
+## How to install:
 
 There are two ways to connect the BDsensorM to your mainboard:
 
