@@ -21,10 +21,11 @@ collision_calibrate:0
 ...
 ```
 2. The sensitivity depends on the speed, the slower speed the higher sensitivity,so you need to adjust the speed of z axis, for example.
+note please increase the value of second_homing_speed if you want higher accuracy of homing probe.
 ```
 [stepper_z]
 ...
-homing_speed: 6
-second_homing_speed:3
+homing_speed: 10
+second_homing_speed:10
 ...
 ```
