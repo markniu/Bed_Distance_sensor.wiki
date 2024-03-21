@@ -30,10 +30,6 @@ homing_speed: 10
 second_homing_speed:10
 ...
 ```
-3. `z_hop `should be >=4
-```
-[safe_z_home]
-z_hop: 4.0  
-```
+
 
 
