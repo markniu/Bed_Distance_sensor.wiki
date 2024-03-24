@@ -30,7 +30,7 @@ homing_speed: 10
 second_homing_speed:10
 ...
 ```
-3.z_hop and should be homing_retract_dist>=7
+3.`z_hop` and should be `homing_retract_dist`>=7
 ```
 [safe_z_home]
 z_hop: 7.0 
