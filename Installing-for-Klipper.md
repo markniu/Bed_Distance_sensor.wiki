@@ -253,7 +253,6 @@ BDSENSOR_SET                       # set value, now only for setting z_adjust, f
 
 * Please don't forget to run G28 after `Z_tilt` or `quad_gantry_level` for those commands will adjust the Z axis height.
 
-* Gotta capitalized and lowercase the section name `[BDsensor]` correctly else the klipper will report `Unknown pin chip name 'probe'`
 
 <details ><summary >$\color[RGB]{55,27,200} FAQ$</summary>
 
@@ -264,6 +263,9 @@ BDSENSOR_SET                       # set value, now only for setting z_adjust, f
 * One common reason is the updating of Fluidd or Mainsail that will remove the BDsensor.py file in Klipper, so need to run `./install_BDsensor.sh` again.
 
 * Check the section name `[BDsensor]` is correct, note the capitalized and lowercase.
+
+* Make sure the username you login while running `./install_BDsensor.sh` is the same as the installed klipper 
+
  
 2. Report: ` Bed Distance Sensor, out of range.:3.90` while doing `quad_gantry_level` after `Z_tilt`
 
