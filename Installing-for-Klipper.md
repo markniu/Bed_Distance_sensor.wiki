@@ -285,7 +285,7 @@ BDSENSOR_SET                       # set value, now only for setting z_adjust, f
 
 * Don't use aliases for the board pins [#57](https://github.com/markniu/Bed_Distance_sensor/issues/57)
 
-6. Ramdon data error, for example:"V . anda i  " after `M102 S-1` or some error data like 1024.
+6. Random data error, for example:"V . anda i  " after `M102 S-1` or some error data like 1024.
 
 * make sure all the 2 GND wires are connected to the mainboard at the same time.
 
