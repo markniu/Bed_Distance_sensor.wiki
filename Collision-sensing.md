@@ -24,9 +24,7 @@ collision_calibrate:0
 
 * Note
 
-if the speed is too high, it will damage your hotend or bed.
-
-if the speed is too slow, it will be triggered in the air where the nozzle actually isn't touched the bed.
+Please don't set the speed too high or too slow. if the speed is too high that maybe damage your hotend or bed, or too slow that will be triggered in the air where the nozzle actually doesn't touch the bed.
 
 for example.
 ```
