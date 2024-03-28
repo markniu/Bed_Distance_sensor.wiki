@@ -6,7 +6,7 @@
 
 ### Benefit:
 * Auto calibration z offset without paper, just sending calibration gcode(`M102 S-6`) to do auto calibration. meanwhile you still can manually adjust the z_offset in the printer.cfg or while printing.
-* We can let the printer to do auto calibration for different bed temperature to avoid temperature drift. 
+* Overcome the temperature drift on the z_offset. 
 
 ### How to activate 
 1. Add `collision_homing` and `collision_calibrate` into section `[BDsensor]`. 
