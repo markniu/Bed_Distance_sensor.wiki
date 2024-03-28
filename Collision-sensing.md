@@ -5,7 +5,7 @@
 * Find the 0 position itself: It can be triggered after the nozzle touch the bed while homing--->then move slowly up until the nozzle just leave the bed--->setting this position as the 0 position of z axis. it can also do homing even without calibrate the BDsensor before.
 
 ### Benefit:
-* Auto calibration z offset without paper, just sending calibration gcode(`M102 S-6`) to do auto calibration.
+* Auto calibration z offset without paper, just sending calibration gcode(`M102 S-6`) to do auto calibration. meanwhile you still can manually adjust the z_offset in the printer.cfg or while printing.
 * We can let the printer to do auto calibration for different bed temperature to avoid temperature drift. 
 
 ### How to activate 
