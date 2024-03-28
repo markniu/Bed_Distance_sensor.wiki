@@ -20,9 +20,11 @@ collision_calibrate:0
 # that means we do not need to manual move the nozzle on the bed and do paper test before sending calibrate command M102 S-6.
 ...
 ```
-2. The sensitivity depends on the speed, the slower speed the higher sensitivity,so you need to adjust the speed of z axis, for example.
+2. The sensitivity depends on the speed, the slower speed the higher sensitivity, so you need to adjust the speed of Z axis, the `homing_speed` and `second_homing_speed` should be in the range of 5 ~ 20 .
 
 note, please increase the value of second_homing_speed if you want higher accuracy of homing probe.
+
+for example.
 ```
 [stepper_z]
 ...
