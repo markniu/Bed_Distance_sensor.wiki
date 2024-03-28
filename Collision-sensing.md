@@ -24,6 +24,10 @@ collision_calibrate:0
 
 note, please increase the value of second_homing_speed if you want higher accuracy of homing probe.
 
+if the speed is too high, it will damage your hotend or bed.
+
+if the speed is too slow, it will be triggered in the air where the nozzle isn't touched the bed.
+
 for example.
 ```
 [stepper_z]
