@@ -22,11 +22,11 @@ collision_calibrate:0
 ```
 2. The sensitivity depends on the speed, the slower speed the higher sensitivity, so you need to adjust the speed of Z axis, the `homing_speed` and `second_homing_speed` should be in the range of 5 ~ 20 .
 
-note, please increase the value of second_homing_speed if you want higher accuracy of homing probe.
+* Note
 
 if the speed is too high, it will damage your hotend or bed.
 
-if the speed is too slow, it will be triggered in the air where the nozzle isn't touched the bed.
+if the speed is too slow, it will be triggered in the air where the nozzle actually isn't touched the bed.
 
 for example.
 ```
