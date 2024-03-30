@@ -31,8 +31,8 @@ for example.
 ```
 [stepper_z]
 ...
-homing_speed: 10
-second_homing_speed:10
+homing_speed: 5
+second_homing_speed:5
 ...
 ```
 3. The `z_hop` and `homing_retract_dist` should be >=8
