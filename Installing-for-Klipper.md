@@ -83,6 +83,10 @@ info_tags:
 </p>
 </details>
 
+* Revert to the previous version
+
+`git reset --hard HEAD~1` that can revert it to the previous version. `HEAD~1` is the last commit. If you want to rollback 3 commits you could use `HEAD~3`. If you want to rollback to a specific revision number, you could also do that using its SHA hash.
+
 **3. Configuration** 
  
 *  Copy the section `[BDsensor]` into your printer.cfg and modify the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. 
