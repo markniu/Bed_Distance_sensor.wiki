@@ -32,16 +32,16 @@ for example.
 [stepper_z]
 ...
 homing_speed: 5
-second_homing_speed:5
+second_homing_speed:4
 ...
 ```
-3. The `z_hop` and `homing_retract_dist` should be >=8
+3. The `z_hop` and `homing_retract_dist` should be >=5
 ```
 [safe_z_home]
-z_hop: 8 
+z_hop: 5 
 
 [stepper_z]
-homing_retract_dist:8
+homing_retract_dist:5
 ```
 
 
