@@ -58,9 +58,10 @@ make
 * BDsensor update
 
 you can update the code of BDsensor later when needed with command 
-
-`git fetch --all &&  git reset --hard origin/new && git pull` 
-
+```
+cd  ~/Bed_Distance_sensor/
+git fetch --all &&  git reset --hard origin/new && git pull
+```
 or from Moonraker Update Manager
 <details><summary>$\color[RGB]{55,27,200} Configure Update Manager (optional)$</summary>
 <p>
