@@ -16,7 +16,7 @@ for non windows as Wood Stock suggested: [https://github.com/grigorig/stcgal.git
 [Flash video](https://www.youtube.com/watch?v=B4kDgkx9y_M)
 
 [Can't flash new firmware](https://www.stcisp.com/q_and_a_stcisp_english.html)
-* Try to download the STC-ISP lower baud rate and the minimum and maximum baud rate adjusted to the same (for example, were elected 4800BPS).
+* Try to download the STC-ISP lower baud rate and the minimum and maximum baud rate adjusted to the same (for example, 4800BPS).
 * Some USB to serial cable through RxD / TxD pin on the microcontroller power supply, led to download can not be completely powered down. Try the serial RxD, TxD pin 1K resistor in series with a switch or another installed to ensure that SCM can be completely powered down cold start. (Note: If the USB to serial chip of plate, not the chip is powered down, or USB to serial port will disappear)
 
 [file issue](https://github.com/markniu/Bed_Distance_sensor/issues/74#issuecomment-1931326433)
