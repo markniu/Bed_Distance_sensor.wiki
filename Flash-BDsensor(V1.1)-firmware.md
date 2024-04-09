@@ -13,7 +13,7 @@ This is for the hardware version V1.1
 
 for non windows as Wood Stock suggested: [https://github.com/grigorig/stcgal.git](https://github.com/grigorig/stcgal.git?fbclid=IwAR3oP8rvh_GC3ggeFsaS43GrOEwQCL6hlub_csnPtsEZnqWveDHpXiiTrzo_aem_AcwiMGzgpGnvyx6xZryXzd3A9fltHHEsBv0vU463RrZ7KBaHLw1ab4q6A9w8JOUqDiSElA7H2ItLU9TJhazzD-SF)  then run  `stcgal -P stc15 -p /dev/tty.wchusbserial210 ./V1_1BDsensor20240213.hex` 
 
-[Flash video](https://www.youtube.com/watch?v=B4kDgkx9y_M)
+[Flash video_0](https://www.youtube.com/watch?v=aoUF8Qr1ARE) , [Flash video_1](https://www.youtube.com/watch?v=B4kDgkx9y_M)
 
 [Can't flash new firmware](https://www.stcisp.com/q_and_a_stcisp_english.html)
 * Try to download the STC-ISP lower baud rate and the minimum and maximum baud rate adjusted to the same (for example, 4800BPS).
