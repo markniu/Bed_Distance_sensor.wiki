@@ -1,13 +1,15 @@
 
-## Benefits of BDsensorM compared to BDsensor:
+## Benefits:
 
-### 1. it should be the lightest probe sensor for 3d printer
+### 1. High temperature
+
+Because only the Coil is installed on the hotend, and all of other electronics are in the mainboard box.
+
+### 2. lightest/smallest probe sensor for 3d printer
 
 only the small coil is installed on the hotend with a very small cable (diameter:1.8mm, length:1.5meter) into the mainboard.
 
-### 2. work with higher temper chamber
 
-because all of the electronics for the sensor is far from the hotend and chamber.
 
 
 ## How to install:
