@@ -98,8 +98,8 @@ sda_pin: PB1 # example of connecting to main board Creality V4.2.7
 scl_pin: PB0
 #scl_pin:MKS_THR:gpio20 # example of connecting to CAN module like MKS THR42 
 #sda_pin:MKS_THR:gpio11 
-#scl_pin = host:gpio17 # example of connecting to GPIO on RaspberryPi
-#sda_pin = host:gpio27
+#scl_pin:host:gpio17 # example of connecting to GPIO on RaspberryPi
+#sda_pin:host:gpio27
 delay: 20 # 20us per pulse, this value should be >=18 but must be below 30
 z_offset:0 #  within -0.6 to 0.6mm
 x_offset: -34
