@@ -5,7 +5,7 @@
 
 Because only the Coil is installed on the hotend, and all of other electronics are in the mainboard box.
 
-### 2. lightest/smallest probe sensor for 3d printer
+### 2. lightest/smallest probe sensor for 3d printer,2.5g
 
 only the small coil is installed on the hotend with a very small cable (diameter:1.8mm, length:1.5meter) into the mainboard.
 
