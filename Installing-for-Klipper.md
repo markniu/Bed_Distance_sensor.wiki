@@ -57,7 +57,7 @@ make
 
 * BDsensor update
 
-you can update the code of BDsensor later when needed with command 
+you can update the code of BDsensor later
 ```
 cd  ~/Bed_Distance_sensor/
 git fetch --all &&  git reset --hard origin/new && git pull
