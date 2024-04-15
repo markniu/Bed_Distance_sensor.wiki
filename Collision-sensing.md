@@ -31,6 +31,8 @@ collision_calibrate:0
 
 Please don't set the speed too high or too slow. if the speed is too high that maybe damage your hotend or bed, or too slow that will be triggered in the air where the nozzle actually doesn't touch the bed.
 
+the nozzle should be cleared or heated up to soft the filament residues.
+
 for example.
 ```
 [stepper_z]
