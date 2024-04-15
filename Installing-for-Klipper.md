@@ -20,6 +20,8 @@ Since some of the pins in the connectors on the mainboard maybe not connected to
 
 https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg
 
+**Note**: The black cable is original designed for the IPEX wireless antenna, it is a little stiff, please don't bend it too much.
+
 **2. Install patch into klipper firmware.** 
 
 ssh into your Klipper device and execute the following commands:
