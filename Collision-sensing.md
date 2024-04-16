@@ -10,7 +10,7 @@
   meanwhile you still can manually adjust the z_offset for different fialment.
 * Overcome the temperature drift. 
 
-  Because the temperature drift only change the z offset, but does not change the bed mesh heightmap with BDsensor.that means the heightmap is the same even with different z_offset.
+  Because the temperature drift will change the z_offset, rise or low the bed mesh, but does not change the bed mesh with BDsensor. that means the bed mesh is the same even with different temperature.
 
 ### How to activate 
 1. Add `collision_homing` and `collision_calibrate` into section `[BDsensor]`. 
