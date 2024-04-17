@@ -7,9 +7,9 @@ Because only the Coil is installed on the hotend, and all of other electronics a
 
 there is no substantial difference between V1.3 and bdsensorM. they share the same electronic schematic and firmware, except the connector and length of wire to the coil.
 
-### 2. lightest/smallest probe sensor for 3d printer,1.5g
+### 2. 1.5g
 
-only the small coil is installed on the hotend with a very small cable (diameter:1.8mm, length:1.5meter) into the mainboard.
+It is the lightest probe for only the small coil is installed on the hotend with a very small cable (diameter:1.8mm, length:1.5meter) into the mainboard.
 
 
 
