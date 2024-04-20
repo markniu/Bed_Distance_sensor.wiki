@@ -1,7 +1,6 @@
 
 ```
 [width_bdsensor] 
-# Don't use aliases for the board pins
 sda_pin: PE15
 scl_pin: PE7
 delay: 20
