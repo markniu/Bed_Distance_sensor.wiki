@@ -55,6 +55,13 @@ homing_retract_dist:5
 speed:3 # this speed only works for the z tilt and PROBE_ACCURACY command.
 ...
 ```
+4.  Use [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position) to avoid temperature drift of the mesh bed.
 
+```
+[bed_mesh]
+horizontal_move_z:1 # 0.7~1.0mm is recommended
+zero_reference_position: 150, 160 # set this value to the same as home_xy_position that is in the section safe_z_home
+....
+```
 
 
