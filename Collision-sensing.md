@@ -60,7 +60,7 @@ speed:3 # this speed only works for the z tilt and PROBE_ACCURACY command.
 ```
 [bed_mesh]
 horizontal_move_z:1 # 0.7~1.0mm is recommended
-zero_reference_position: 150, 160 # set this value to the same as home_xy_position that is in the section safe_z_home
+zero_reference_position: 150, 160 # Set this value to be the same as home_xy_position that is in the section safe_z_home
 ....
 ```
 
