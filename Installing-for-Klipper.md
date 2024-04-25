@@ -145,7 +145,7 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in the calibration step below.
 
 ```
-*  Use [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position) to avoid temperature drift of the mesh bed.
+*  Recommend to enable [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position) to avoid temperature drift of the mesh bed especially in collision sensing homing.
 
 ```
 [bed_mesh]
