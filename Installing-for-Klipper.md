@@ -145,7 +145,14 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in the calibration step below.
 
 ```
+*  Use [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position) to avoid temperature drift of the mesh bed.
 
+```
+[bed_mesh]
+horizontal_move_z:1 # 0.7~1.0mm is recommended
+zero_reference_position: 150, 160 # Set this value to be the same as home_xy_position that is in the section safe_z_home
+....
+```
 
 
 <details ><summary >$\color[RGB]{55,27,200}For Delta Printer$</summary>
