@@ -1,7 +1,7 @@
 
 this is for the hardware version >= V1.2 
 
-**1.Connect the STlinkV2 to BDsensor, that may require you to solder the wires or a burning fixture(1.27MM spacing,5Pin).**
+**1.Connect the STlinkV2 to BDsensor, that may require you to solder the wires or a burning fixture(1.25MM spacing,5Pin).**
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/stm32flash.jpg) 
 
