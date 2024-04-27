@@ -2,7 +2,7 @@
 This is for the hardware version V1.1 
 
 **1.Connect the `USB to UART module `to BDsensor, that may require you to solder the wires.**
-
+the solder spot spacing on the BDsensor is 2.0mm
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/flashC51.jpg) 
 
 **2, Flash the firmware into BDsensor with [stc-isp-15xx](https://www.stcmicro.com/rjxz.html)**
