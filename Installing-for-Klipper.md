@@ -113,7 +113,7 @@ collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing.
 collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
 ```
 
-* Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 1`
+* Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 1` `homing_retract_speed: 2`
 
 ```
 [stepper_z]
@@ -121,6 +121,7 @@ endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 homing_speed: 5
 second_homing_speed: 1
+homing_retract_speed: 2
 ...
 ```
 
