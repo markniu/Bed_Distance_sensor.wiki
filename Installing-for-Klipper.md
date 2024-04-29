@@ -207,7 +207,7 @@ please check the connection and wire order if it return blank and check again if
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor. If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed, the recommend value of first data is around 100. also make sure that the value of second data is greater than the first data by more than 10, else adjust the height of z and do calibarte again.
 
 
-6. Check with Endstop
+### 6. Check Endstop
 
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
 
