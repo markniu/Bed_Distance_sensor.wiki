@@ -41,8 +41,9 @@ btw,if you want to uninstall, just run ./Bed_Distance_sensor/klipper/uninstall.s
 cd ~/klipper/
 make menuconfig
 make
+make flash
 ```
-  Different board has different configuration in the step `make menuconfig` and flash firmware, just the same as the stock document of your board, we didn't change any of that.
+  Different board has different configuration in the step `make menuconfig` and the setp of flash firmware `make flash`, please read the document of the board from the factory, we didn't change any of that.
 
 
 * BDsensor update
