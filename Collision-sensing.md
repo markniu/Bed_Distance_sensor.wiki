@@ -65,4 +65,5 @@ zero_reference_position: 150, 160 # Set this value to be the same as home_xy_pos
 ....
 ```
 
+Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc) 
 
