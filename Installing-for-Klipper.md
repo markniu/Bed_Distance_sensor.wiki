@@ -1,5 +1,5 @@
 
-### 1. Connecting BDsensor
+### 1. Hardware install
 
 1) Attach the sensor cable to the mainboard or the CAN bus toolhead board or the GPIOs on the RaspberryPi.
 
@@ -48,6 +48,8 @@ make flash
 
 * BDsensor update (optional)
 
+Please ignore this if you are installing for the first time.
+
 you can update the code of BDsensor later
 ```
 cd  ~/Bed_Distance_sensor/
@@ -76,6 +78,8 @@ info_tags:
 </details>
 
 * Revert to the previous version(optional)
+
+ Please ignore this if you are installing for the first time.
 
 `git reset --hard HEAD~1` that can revert it to the previous version. `HEAD~1` is the last commit. If you want to rollback 3 commits you could use `HEAD~3`. If you want to rollback to a specific revision number, you could also do that using its SHA hash.
 
