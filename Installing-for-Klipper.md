@@ -48,14 +48,14 @@ make flash
 
 * BDsensor update (optional)
 
-Please ignore this if you are installing for the first time.
+ If you are update the klipper later and don't forget to update BDsensor again.
 
-you can update the code of BDsensor later
+you can update the code of BDsensor by command:
 ```
 cd  ~/Bed_Distance_sensor/
 git fetch --all &&  git reset --hard origin/new && git pull
 ```
-or from Moonraker Update Manager
+or from Moonraker Update Manager:
 <details><summary>$\color[RGB]{55,27,200} Configure Update Manager (optional)$</summary>
 <p>
  Add the following section to moonraker.conf if your printer is running Moonraker.and then you can update the BDsensor with 1 click via the web page or klipperscreen.
