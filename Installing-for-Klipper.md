@@ -1,5 +1,5 @@
 
-**1. Connecting BDsensor** 
+### 1. Connecting BDsensor
 
 1) Attach the sensor cable to the mainboard or the CAN bus toolhead board or the GPIOs on the RaspberryPi.
 
@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Con
 
 **Note**: The black cable is original designed for the IPEX wireless antenna, it is a little stiff, please don't bend it too much.
 
-**2. Install patch into klipper firmware.** 
+### 2. Install software
 
 ssh into your Klipper device and execute the following commands:
 
@@ -78,7 +78,7 @@ info_tags:
 
 `git reset --hard HEAD~1` that can revert it to the previous version. `HEAD~1` is the last commit. If you want to rollback 3 commits you could use `HEAD~3`. If you want to rollback to a specific revision number, you could also do that using its SHA hash.
 
-**3. Configuration** 
+### 3. Configuration
  
 *  Copy the section `[BDsensor]` into your printer.cfg and modify the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. 
 ```
@@ -184,7 +184,7 @@ Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 </details>
 
 
-**4. After installing, please check it by sending the following gcode command**
+### 4. Check connection
 ```
 M102   S-1     # Read sensor information
 M102   S-2     # Read one distance value
@@ -196,7 +196,7 @@ Recv: V1.0 pandapi3d.com
 ```
 please check the connection and wire order if it return blank and check again if the pins can be used as GPIO that there must have no signal filter capacitor or diode.
 
-**5. Calibration:**
+### 5. Calibration
 
  * Clean the nozzle
 
@@ -207,7 +207,7 @@ please check the connection and wire order if it return blank and check again if
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor. If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed, the recommend value of first data is around 100. also make sure that the value of second data is greater than the first data by more than 10, else adjust the height of z and do calibarte again.
 
 
-**6. Check with Endstop**
+6. Check with Endstop
 
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
 
@@ -225,7 +225,7 @@ Recv: x:open y:open z:TRIGGERED
 ```
   If all above steps are right, then you can homing z axis now.
 
-  **7. Check Accuracy:**
+###  7. Check Accuracy
 
   * Move the z axis to 1mm after homing then read the distance value from BDsensor by M102 S-2, the returned value should be about 1mm too, e.g. 0.98~1.02mm.
 ```
