@@ -46,7 +46,7 @@ make flash
   Different board has different configuration in the step `make menuconfig` and the setp of flash firmware `make flash`, please read the document of the board from the factory, we didn't change any of that.
 
 
-* BDsensor update
+* BDsensor update (optional)
 
 you can update the code of BDsensor later
 ```
