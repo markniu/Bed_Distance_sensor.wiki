@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Con
 
 ssh into your Klipper device and execute the following commands:
 
-* Clone and install the code for BDsensor
+* Clone and install the software
 
 ```
 cd  ~
