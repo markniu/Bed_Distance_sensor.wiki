@@ -48,7 +48,7 @@ make flash
 
 * BDsensor update (optional)
 
- If you update the klipper later and don't forget to update BDsensor again.
+ If you update the klipper later and don't forget to update BDsensor too.
 
 you can update the code of BDsensor by command:
 ```
