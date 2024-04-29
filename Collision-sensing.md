@@ -1,6 +1,8 @@
 
  This feature requires the BDsensor firmware version(returned from the M102 S-1,not the hardware version on the sensor) is `V1.1b` or `V1.2b `and later, else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
 
+Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc) 
+
 ### How does it work
 * Auto z_offset calibration when do G28: It can be triggered after the nozzle touch the bed while homing--->then move slowly up until the nozzle just leave the bed--->setting this position as the 0 position of z axis.
 * When you do a M102 s-6 command it will home and start the calibration automatically
@@ -64,6 +66,4 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 zero_reference_position: 150, 160 # Set this value to be the same as home_xy_position that is in the section safe_z_home
 ....
 ```
-
-Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc) 
 
