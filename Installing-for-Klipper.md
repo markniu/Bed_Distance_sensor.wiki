@@ -75,7 +75,7 @@ info_tags:
 </p>
 </details>
 
-* Revert to the previous version
+* Revert to the previous version(optional)
 
 `git reset --hard HEAD~1` that can revert it to the previous version. `HEAD~1` is the last commit. If you want to rollback 3 commits you could use `HEAD~3`. If you want to rollback to a specific revision number, you could also do that using its SHA hash.
 
