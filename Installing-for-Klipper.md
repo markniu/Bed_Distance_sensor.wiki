@@ -25,37 +25,25 @@ https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Con
 **2. Install patch into klipper firmware.** 
 
 ssh into your Klipper device and execute the following commands:
-* Clone the latest klipper code (optional).
-```
-cd ~
-mv klipper klipper_bak
-git clone https://github.com/Klipper3d/klipper
-```
-* Clone the latest code of BDsensor
+
+* Clone and install the code for BDsensor
 
 ```
+cd  ~
 git clone https://github.com/markniu/Bed_Distance_sensor.git
-
-```
-
-* Install
-```
-cd  ~/Bed_Distance_sensor/klipper/
-chmod 777 *
-./install_BDsensor.sh
+./Bed_Distance_sensor/klipper/install_BDsensor.sh
 ```
 btw,if you want to uninstall, just run ./uninstall.sh
 
-* Compile the firmware.
+* Compile and flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
 ```
 cd ~/klipper/
 make menuconfig
-make clean
 make
 ```
+  Different board has different configuration in the step `make menuconfig` and flash firmware, just the same as the stock document of your board, we didn't change any of that.
 
-* Flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
 * BDsensor update
 
