@@ -1,0 +1,14 @@
+Edit the start gcode in your slicer:
+
+Replace the `BED_MESH_CALIBRATE` with `BDSENSOR_SET REAL_TIME_HEIGHT=`xx under the G28
+
+xx is the max z axis height that will do real time leveling automatically, here we just let this value the same as the first layer height in slicer setting.for example 0.3mm
+```
+G28
+BDSENSOR_SET REAL_TIME_HEIGHT=0.3
+```
+
+Note: this real time leveling works only with the BDsensor and Z motors are connected in the same MCU. 
+
+And install the sensor coil as close to the nozzle as possible.
+
