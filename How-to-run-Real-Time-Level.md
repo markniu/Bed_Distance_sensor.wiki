@@ -1,3 +1,12 @@
+## Funny Test:
+```
+G28
+BDSENSOR_SET REAL_TIME_HEIGHT=0.3
+G1 Z0.2
+
+```
+press the bed plate or the hotend with different pressure, you can see the z axis will move up and down automatically.
+
 ## For Klipper:
 Edit the start gcode in your slicer:
 
