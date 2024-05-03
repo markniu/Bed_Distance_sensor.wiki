@@ -1,3 +1,4 @@
+## For Klipper:
 Edit the start gcode in your slicer:
 
 Replace the `BED_MESH_CALIBRATE` with `BDSENSOR_SET REAL_TIME_HEIGHT=`xx under the G28
@@ -12,3 +13,5 @@ Note: this real time leveling works only with the BDsensor and Z motors are conn
 
 And install the sensor coil as close to the nozzle as possible.
 
+## For Marlin:
+https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor#there-are-2-ways-to-do-auto-bed-leveling
