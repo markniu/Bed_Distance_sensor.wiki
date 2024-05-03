@@ -1,4 +1,4 @@
-## Funny Test First:
+Funny Test First:
 ```
 G28
 BDSENSOR_SET REAL_TIME_HEIGHT=0.3
