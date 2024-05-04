@@ -205,7 +205,7 @@ please check the connection and wire order if it return blank and check again if
 
  * Clean the nozzle
 
- * Send command `SET_KINEMATIC_POSITION Z=50 ` then move the Z axis down in the menu until the nozzle just touches the bed plate, the BDsensor will use this position as the zero position.
+ * Send command `SET_KINEMATIC_POSITION Z=200 ` then move the Z axis down in the menu until the nozzle just touches the bed plate, the BDsensor will use this position as the zero position.
 
  * Sending gcode command `M102 S-6`. 
 
