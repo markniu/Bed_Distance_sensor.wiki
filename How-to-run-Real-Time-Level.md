@@ -20,9 +20,13 @@ G28
 BDSENSOR_SET REAL_TIME_HEIGHT=0.3
 ```
 
-Note: this real time leveling works only with the BDsensor and Z motors are connected in the same MCU. 
-
-And install the sensor coil as close to the nozzle as possible.
 
 ## For Marlin:
 https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor#there-are-2-ways-to-do-auto-bed-leveling
+
+
+## Note: 
+
+ this real time leveling works only with the BDsensor and Z motors are connected in the same MCU. 
+
+**And install the sensor coil as close to the nozzle as possible.**
