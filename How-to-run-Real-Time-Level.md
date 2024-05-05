@@ -29,4 +29,4 @@ https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sens
 
  this real time leveling works only with the BDsensor and Z motors are connected in the same MCU. 
 
-**And install the sensor coil as close to the nozzle as possible.**
+**And install the sensor coil as close as possible to the nozzle.**
