@@ -36,7 +36,7 @@ Following is the reading version process
 ## Calibration steps:
 Send gcode command `M102   S-6 ` to read sensor version.
 
-Following is the reading version process
+Following is the Calibration steps process
 1. Send command CMD_START_CALIBRATE `BD_i2c_write(CMD_START_CALIBRATE);`
 2. Move the bed distance sensor to the 0 mm postion(e.g. send gcode G1 Z0 to 3D printer and wait it reach the position),then send data 0 to sensor `BD_i2c_write(0);` the sensor will remember this position as the 0 position.
 3. Move the bed distance sensor to the 0.1 mm postion,then send data 1 to sensor `BD_i2c_write(1);` 
@@ -55,7 +55,7 @@ https://github.com/MarlinFirmware/Marlin/blob/bugfix-2.1.x/Marlin/src/feature/be
 ## Read Calibration raw data:
 Send gcode command `M102   S-5 ` to read sensor version.
 
-Following is the reading version steps
+Following is the reading Calibration raw data steps
 1. Send command CMD_START_READ_CALIBRATE_DATA `BD_i2c_write(CMD_START_READ_CALIBRATE_DATA);`
 2. Read first calibration raw data `BD_i2c_read()&0x3ff;` 
 3. Read second calibration raw data `BD_i2c_read()&0x3ff;`  
