@@ -1,4 +1,11 @@
-Funny Test First:
+## Note: 
+
+### 1. This feature only works with single Z motor printer , the BDsensor and z motor must be connected in the same MCU until now.
+
+### 2. Install the sensor coil as close as possible to the nozzle in the X/Y axis.
+
+
+## Funny Test First:
 ```
 G28
 BDSENSOR_SET REAL_TIME_HEIGHT=0.3
@@ -25,8 +32,3 @@ BDSENSOR_SET REAL_TIME_HEIGHT=0.3
 https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor#there-are-2-ways-to-do-auto-bed-leveling
 
 
-## Note: 
-
- this real time leveling works only with the BDsensor and Z motors are connected in the same MCU. 
-
-### And install the sensor coil as close as possible to the nozzle in the X/Y axis.
