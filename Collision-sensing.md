@@ -39,10 +39,14 @@ the nozzle should be cleared or heated up to soft the filament residues.
 for example.
 ```
 [stepper_z]
-...
+....
+endstop_pin: probe:z_virtual_endstop
+#position_endstop: 0.0
+position_max: 250
 homing_speed: 5
 second_homing_speed:3
-...
+homing_retract_dist:5
+homing_retract_speed:2
 ```
 3. The `z_hop` and `homing_retract_dist` should be >=5
 ```
