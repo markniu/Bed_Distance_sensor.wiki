@@ -114,8 +114,9 @@ collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle c
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 homing_speed: 5
-second_homing_speed: 1
+second_homing_speed: 1  #set this to 3 if homing with collision
 homing_retract_speed: 2
+homing_retract_dist:5
 ...
 ```
 
