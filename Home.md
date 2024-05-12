@@ -13,6 +13,7 @@
 
 * #### [Macro for display distance on Screen](https://github.com/markniu/Bed_Distance_sensor/wiki/Macro-for-display-distance-on-Screen)
 
+* #### [Z move or not automatically_Z_Tilt/QGL](https://github.com/markniu/Bed_Distance_sensor/wiki/Z-move-or-not-automatically_Z_Tilt_QGL)
 
 * #### [BDsensor-M](https://github.com/markniu/Bed_Distance_sensor/wiki/BDsensor-M)
 
