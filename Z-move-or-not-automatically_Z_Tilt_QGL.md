@@ -1,7 +1,7 @@
 
 ### This klipper Macro is for the Z_tilt and QGL.
 
-* It will do z tilt or QGL with the z axis up/down first like normal probe sensor,because the bed may be uneven at first.
+* It will do z tilt or QGL with the z axis up/down first like normal probe sensor,because the bed may be much uneven at first.
 
 * then run z tilt or QGL with no z move up/down that can do fast probe.
 
