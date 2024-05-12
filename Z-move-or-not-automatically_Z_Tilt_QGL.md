@@ -16,7 +16,7 @@ gcode:
     _Z_TILT_ADJUST horizontal_move_z=5 retry_tolerance=1
     G28 Z0
     #run z tilt with no z move up and down
-    BDSENSOR_SET QGL_TILT_PROBE=0 #set this 0 disable z axis up and down
+    BDSENSOR_SET QGL_TILT_PROBE=0 #set this 0 to disable z axis up and down while probe
     _Z_TILT_ADJUST horizontal_move_z=1 retry_tolerance=0.03
     G28 Z0
 ```
