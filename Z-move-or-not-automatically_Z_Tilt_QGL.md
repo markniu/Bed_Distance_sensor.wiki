@@ -1,12 +1,12 @@
 
-### This Macro is for the Z_tilt and QGL.
+### This klipper Macro is for the Z_tilt and QGL.
 
 It will do z tilt or QGL with the z axis up/down first like normal probe sensor. 
 becasue many bed may be much warp at first.
 
 then run z tilt or QGL with no z move up/down that can do fast probe and save your time.
 
-Here is a macro example for Z Tilt
+Here is a macro example for Z Tilt, need to update the python code of BDsensor
 ```
 [gcode_macro Z_TILT_ADJUST]
 rename_existing: _Z_TILT_ADJUST
