@@ -5,7 +5,9 @@
 ### 2. Install the sensor coil as close as possible to the nozzle in the X/Y axis.
 
 
-## Funny Test First:
+## For Klipper:
+
+1. Test First:
 ```
 G28
 BDSENSOR_SET REAL_TIME_HEIGHT=0.3
@@ -14,10 +16,7 @@ G1 Z0.2
 ```
 Then Press the bed plate or the hotend with different pressure, you can see the z axis will move up and down automatically.
 
-For marlin please use M102 S3 instead of BDSENSOR_SET REAL_TIME_HEIGHT=0.3
-
-## For Klipper:
-Edit the start gcode in your slicer:
+2. Edit the start gcode in your slicer:
 
 Replace the `BED_MESH_CALIBRATE` with `BDSENSOR_SET REAL_TIME_HEIGHT=`xx under the G28
 
