@@ -15,7 +15,7 @@ data input >=1016 will be recognized as command, for example:
 ```
 #define CMD_READ_VERSION  1016               // read sensor version
 #define CMD_START_READ_CALIBRATE_DATA   1017 // start reading raw calibration data
-#define CMD_END_READ_CALIBRATE_DATA   1018   // finish reading raw calibration data     
+#define CMD_DISTANCE_MODE             1018   // finish reading raw calibration data     
 #define CMD_START_CALIBRATE 1019             // start calibration
 #define CMD_DISTANCD_RAWDATA_TYPE 1020       // switch output distance data type to raw data, default is mm (1 represent 0.01mm)
 #define CMD_END_CALIBRATE 1021               // finish calibration
