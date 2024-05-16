@@ -4,6 +4,9 @@ Check if there is a file `BDsensor.py` in the `~/klipper/klippy/extras/` and `BD
 ### Error:Probe triggered prior to movement
 Increase the sample_retract_dist to 5mm
 
+homing_retract_dist:5 in section[stepper_z]
+
+
 ### mcu 'mcu': Unknown command: I2C_BD_send or mcu 'mcu': Unknown command: Z_Move_Live
 This error is from the firmware of mcu, need to compile and flash the new firmware into the mcu
 ```
