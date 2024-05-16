@@ -10,6 +10,7 @@ This error is from the firmware of mcu, need to compile and flash the new firmwa
 cd ~/klipper/
 make menuconfig
 ~/Bed_Distance_sensor/klipper/install_BDsensor.sh
+make
 make flash
 ```
 Make sure there is `BD_sensor.o` on there while `make `, else run again `~/Bed_Distance_sensor/klipper/install_BDsensor.sh`
