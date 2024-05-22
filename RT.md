@@ -26,6 +26,9 @@ G28
 BDSENSOR_SET REAL_TIME_HEIGHT=0.3
 ```
 
+Disable it after 1st layer by adding the following line in the orca slicer which is in the `Printer settings-->Machine G-code-->Before layer change G-code:`
+
+`{if layer_num == 1}BDSENSOR_SET REAL_TIME_HEIGHT=0 {endif}`
 
 ## For Marlin:
 https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor#there-are-2-ways-to-do-auto-bed-leveling
