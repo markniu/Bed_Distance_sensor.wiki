@@ -37,7 +37,7 @@ please decrease the print speed of first layer. if this error still happed then 
 ....
 rt_sample_time:16 # ms
 ```
-The value of the rt_sample_time depends on the MCU speed, it should be higher if the MCU speed is lower.
+The value of rt_sample_time depends on the MCU speed, it should be higher if the MCU speed is lower.
 
 ## For Marlin:
 https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor#there-are-2-ways-to-do-auto-bed-leveling
