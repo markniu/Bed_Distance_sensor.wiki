@@ -43,6 +43,8 @@ make menuconfig
 ./make_with_bdsensor.sh
 make flash
 ```
+  make sure there is `Compiling out/src/BD_sensor.o` on the SSH while run `make_with_bdsensor.sh`
+
   Different board has different configuration in the step `make menuconfig` and the step of flash firmware `make flash`, please read the document of the board from the factory, we didn't change any of that.
 
 
