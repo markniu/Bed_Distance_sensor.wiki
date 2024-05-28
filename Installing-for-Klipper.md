@@ -31,13 +31,13 @@ ssh into your Klipper device and execute the following commands:
 ```
 cd  ~
 git clone https://github.com/markniu/Bed_Distance_sensor.git
-./Bed_Distance_sensor/klipper/install_BDsensor.sh
+
 ```
-btw,if you want to uninstall, just run ./Bed_Distance_sensor/klipper/uninstall.sh
 
 * Compile and flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
 ```
+~/Bed_Distance_sensor/klipper/install_BDsensor.sh
 cd ~/klipper/
 make menuconfig
 ./make_with_bdsensor.sh
