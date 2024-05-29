@@ -174,7 +174,7 @@ x_offset: 0
 y_offset: 0
 samples:1
 no_stop_probe: # enable this for fast probe, the toolhead will not stop at the probe point.
-position_endstop: 0.0 # the Z axis will stop at this position (mm) while homing z, recommend value is 0.4~1.0
+position_endstop: 0.5 # the Z axis will stop at this position (mm) while homing z, recommend value is 0.4~1.0
 
 [bed_mesh]
 speed: 200
