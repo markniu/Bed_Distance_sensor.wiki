@@ -8,7 +8,7 @@ homing_retract_dist:5 in section[stepper_z]
 
 
 ### mcu 'mcu': Unknown command: I2CBD or mcu 'mcu': Unknown command: I2CBDr
-This error is from the firmware of mcu, need to compile and flash the new firmware into the mcu
+That means the code of BD_sensor.c does not build into the firmware,or does not flash succees.
 ```
 ~/Bed_Distance_sensor/klipper/install_BDsensor.sh
 cd ~/klipper/
