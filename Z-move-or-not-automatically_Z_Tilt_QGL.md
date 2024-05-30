@@ -13,7 +13,7 @@ description:
 gcode:
     #run z tilt with z move up and down at first
     BDSENSOR_SET QGL_TILT_PROBE=1 #set this 1 to enable z axis up and down
-    #BDSENSOR_SET COLLISION_HOMING=0 #optional
+    BDSENSOR_SET COLLISION_HOMING=0
     _Z_TILT_ADJUST horizontal_move_z=6 retry_tolerance=1
     G28 Z0
     #run z tilt with no z move up and down
@@ -31,7 +31,7 @@ description:
 gcode:
     #run z tilt with z move up and down at first
     BDSENSOR_SET QGL_TILT_PROBE=1 #set this 1 to enable z axis up and down
-    #BDSENSOR_SET COLLISION_HOMING=0 #optional
+    BDSENSOR_SET COLLISION_HOMING=0
     _QUAD_GANTRY_LEVEL  horizontal_move_z=6 retry_tolerance=1
     G28 Z0
     #run z tilt with no z move up and down
