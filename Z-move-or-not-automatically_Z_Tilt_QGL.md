@@ -40,3 +40,5 @@ gcode:
     #BDSENSOR_SET COLLISION_HOMING=1 #optional
     G28 Z0
 ```
+
+Test video: https://www.youtube.com/watch?v=IZf-PunQ6v8
