@@ -18,3 +18,6 @@ make flash
 ```
 Make sure there is Compiling out/src/BD_sensor.o on the SSH while run make_with_bdsensor.sh
 and note `make flash` is the command to flash the firmware into the mcu, this command is different for different board. 
+
+### Error:'Endstop z still triggered after retract' or the distance value always 0.
+Please calibrate BDsensor when using it for the first time
