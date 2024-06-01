@@ -18,7 +18,7 @@ gcode:
     G28 Z0
     #run z tilt with no z move up and down
     BDSENSOR_SET QGL_TILT_PROBE=0 #set this 0 to disable z axis up and down while probe
-    _Z_TILT_ADJUST horizontal_move_z=1 retry_tolerance=0.03
+    _Z_TILT_ADJUST horizontal_move_z=1 retry_tolerance=0.04
     #BDSENSOR_SET COLLISION_HOMING=1 #optional
     G28 Z0
 ```
@@ -36,7 +36,7 @@ gcode:
     G28 Z0
     #run z tilt with no z move up and down
     BDSENSOR_SET QGL_TILT_PROBE=0 #set this 0 to disable z axis up and down while probe
-    _QUAD_GANTRY_LEVEL horizontal_move_z=1 retry_tolerance=0.03
+    _QUAD_GANTRY_LEVEL horizontal_move_z=1 retry_tolerance=0.04
     #BDSENSOR_SET COLLISION_HOMING=1 #optional
     G28 Z0
 ```
