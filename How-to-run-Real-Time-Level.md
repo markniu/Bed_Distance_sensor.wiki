@@ -1,9 +1,10 @@
 ## Note: 
 
-### 1. This feature only works with single Z motor printer , the BDsensor and z motor must be connected in the same MCU until now.
+### 1. This feature only works with the BDsensor and z motors are connected in the same MCU.
 
 ### 2. Install the sensor coil as close as possible to the nozzle in the X/Y axis.
 
+### 3. Be careful,if you first use this feature, the wrong z_offset or others may cause the PEI plate damage.
 
 ## For Klipper:
 
