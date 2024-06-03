@@ -5,7 +5,7 @@
 
 * then run z tilt or QGL with no z move up/down that can do fast probe.
 
-Here is a macro example for Z Tilt,just copy and paste them into your printer.cfg, also need to update the python code of BDsensor
+Here is a macro example for Z Tilt,just copy and paste them into your printer.cfg
 ```
 [gcode_macro Z_TILT_ADJUST]
 rename_existing: _Z_TILT_ADJUST
