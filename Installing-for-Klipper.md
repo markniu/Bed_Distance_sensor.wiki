@@ -106,7 +106,7 @@ position_endstop: 0.5 #the Z axis will be triggered after it measured the distan
 #speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
 collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing.
 collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
-#quad_gantry_level_probe:0 #set 1 to enable probe up and down when do quad_gantry_level
+#QGL_Tilt_Probe:0 #set 1 to enable probe up and down when do quad_gantry_level
 ```
 
 * Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 1` `homing_retract_speed: 2`
