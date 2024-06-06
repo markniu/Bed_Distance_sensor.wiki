@@ -102,7 +102,7 @@ z_offset:0 #  within -0.6 to 0.6mm
 x_offset: -34
 y_offset: 0
 no_stop_probe: # fast probe that the toolhead will not stop at the probe point,disable it by commenting out.
-position_endstop: 1 #the triggered position, recommend value is 1~2.8
+position_endstop: 1.2 #the triggered position, recommend value is 1~2.8
 #speed:0.8 # this speed only works for the z tilt and PROBE_ACCURACY command.
 collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing.
 collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
