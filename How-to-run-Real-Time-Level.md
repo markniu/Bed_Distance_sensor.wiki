@@ -4,7 +4,7 @@
 
 #### 2. Install the sensor coil as close as possible to the nozzle in the X/Y axis.
 
-#### 3. Be careful,if you first use this feature, the wrong z_offset or others may cause the PEI plate damage. and make sure you have calibrated the BDsensor with the plate.
+#### 3. Be careful,if you first use this feature, and make sure you have calibrated the BDsensor with the plate, the wrong z_offset or others may cause the PEI plate damage. 
 
 ## For Klipper:
 
