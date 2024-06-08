@@ -19,7 +19,7 @@ Then Press the bed plate or the hotend with different pressure, you can see the 
 
 2. Edit the gcode in your slicer:
 
-* Disable the auto leveling by removing the BED_MESH_CALIBRATE in the start gcode.
+* Disable the auto leveling by removing the BED_MESH_CALIBRATE and adding BED_MESH_CLEAR in the start gcode.
 * Enable the Real Time Level at the start of first layer `BDSENSOR_SET REAL_TIME_HEIGHT=0.3` and disable it after first layer `BDSENSOR_SET REAL_TIME_HEIGHT=0` 
 For example, adding the following line in the orca slicer which is in the `Printer settings-->Machine G-code-->Before layer change G-code:`
 ```
