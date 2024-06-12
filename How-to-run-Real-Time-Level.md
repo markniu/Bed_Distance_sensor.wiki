@@ -1,10 +1,8 @@
-## Note: 
 
-#### 1. This feature only works with the BDsensor and Z motors are connected in the same MCU.
-
-#### 2. Install the sensor coil as close as possible to the nozzle in the X/Y axis.
-
-#### 3. Be careful,if you first use this feature, and make sure the BDsensor has been calibrated with the plate, the wrong z_offset or others may cause the PEI plate damage. 
+> [!NOTE]  
+> #### 1. This feature only works with the BDsensor and Z motors are connected in the same MCU.
+> #### 2. Install the sensor coil as close as possible to the nozzle in the X/Y axis.
+> #### 3. Be careful,if you first use this feature, and make sure the BDsensor has been calibrated with the plate, the wrong z_offset or others may cause the PEI plate damage. 
 
 ## For Klipper:
 
