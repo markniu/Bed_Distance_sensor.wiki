@@ -306,4 +306,3 @@ BDSENSOR_SET                       # set value, now only for setting z_adjust, f
 </details>
 
 
-**Tutorial video:** thanks Chris for making this [ video](https://youtu.be/VDOYYskbxV8?si=XT4T69sj-Bc7wI6o)
