@@ -143,8 +143,8 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in the calibration step below.
 
 ```
-
-if you printer has z_tilt or qual_gantry_level, recommend to add this macro [Z move or not automatically_Z_Tilt_QGL](https://github.com/markniu/Bed_Distance_sensor/wiki/Z-move-or-not-automatically_Z_Tilt_QGL)
+> [!TIP]
+> if you printer has z_tilt or qual_gantry_level, recommend to add this macro [Z move or not automatically_Z_Tilt_QGL](https://github.com/markniu/Bed_Distance_sensor/wiki/Z-move-or-not-automatically_Z_Tilt_QGL)
 
 > [!TIP]
 > *  Enable [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position)
@@ -261,13 +261,11 @@ BDSENSOR_DISTANCE                  # equals M102 S-2 , read the distance value m
 BDSENSOR_SET                       # set value, now only for setting z_adjust, for example BDSENSOR_SET z_adjust=0.1
 ```
 
-**Note**: 
+> [!NOTE]
+> * If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted > > closer to the bed, the recommend value of first data is 100. also make sure that the value of second data is greater than the first data by more than 10
+>     + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
+>     - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibrate again let the first resolution 0-0.1mm > bigger than 10`
 
-* If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed, the recommend value of first data is 100. also make sure that the value of second data is greater than the first data by more than 10
-    + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
-    - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibrate again let the first resolution 0-0.1mm bigger than 10`
-
-* Please don't forget to run G28 after `Z_tilt` or `quad_gantry_level` for those commands will adjust the Z axis height.
 
 
 <details ><summary >$\color[RGB]{55,27,200} FAQ$</summary>
