@@ -97,7 +97,7 @@ scl_pin: PB0
 #sda_pin:MKS_THR:gpio11 
 #scl_pin:host:gpio17 # example of connecting to GPIO on RaspberryPi
 #sda_pin:host:gpio27
-delay: 20
+delay: 20 # you can set it 10 if the BDsensor version is >=1.2
 z_offset:0 #  within -0.6 to 0.6mm
 x_offset: -34
 y_offset: 0
@@ -146,7 +146,8 @@ enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in th
 
 if you printer has z_tilt or qual_gantry_level, recommend to add this macro [Z move or not automatically_Z_Tilt_QGL](https://github.com/markniu/Bed_Distance_sensor/wiki/Z-move-or-not-automatically_Z_Tilt_QGL)
 
-*  Enable [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position)
+> [!TIP]
+> *  Enable [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position)
 
 ```
 [bed_mesh]
