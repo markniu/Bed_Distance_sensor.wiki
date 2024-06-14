@@ -61,7 +61,7 @@ speed:3 # this speed only works for the z tilt and PROBE_ACCURACY command.
 ...
 ```
 > [!IMPORTANT]
-> Use zero_reference_position 
+> Use `zero_reference_position` 
 
 ```
 [bed_mesh]
