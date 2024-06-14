@@ -30,11 +30,11 @@ collision_calibrate:0
 ```
 2. The sensitivity depends on the speed, the slower speed the higher sensitivity, so you need to adjust the speed of Z axis, the `homing_speed` and `second_homing_speed`   should be in the range of 2 ~ 5.
 
-* Note
+> [!NOTE] 
+> the nozzle should be cleared or heated up to soft the filament residues.
+> 
+> Please don't set the speed too high or too slow. if the speed is too high that maybe damage your hotend or bed, or too slow that will be triggered in the air where the nozzle actually doesn't touch the bed.
 
-Please don't set the speed too high or too slow. if the speed is too high that maybe damage your hotend or bed, or too slow that will be triggered in the air where the nozzle actually doesn't touch the bed.
-
-the nozzle should be cleared or heated up to soft the filament residues.
 
 for example.
 ```
