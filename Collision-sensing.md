@@ -21,13 +21,12 @@ Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc)
 ```
 [BDsensor] 
 ...
-collision_homing:0 
-#  set it 1 to enable homing with nozzle collision sensing. disable it by setting 0.
-collision_calibrate:0 
-# set it 1 to enable auto calibrate BDsensor with nozzle collision sensing. disable it by setting 0.
+collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing. disable it by setting 0.
+collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing. disable it by setting 0.
 # that means we do not need to manual move the nozzle on the bed and do paper test before sending calibrate command M102 S-6.
 ...
 ```
+
 2. The sensitivity depends on the speed, the slower speed the higher sensitivity, so you need to adjust the speed of Z axis, the `homing_speed` and `second_homing_speed`   should be in the range of 2 ~ 5.
 
 > [!NOTE] 
