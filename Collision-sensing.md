@@ -1,7 +1,6 @@
 > [!NOTE] 
 > This feature requires the BDsensor firmware version(you can sending M102 S-1 to get that version,not the hardware version on the sensor) is `V1.1b` or `V1.2b `and later or purchased after March 2024 , else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
 
-Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc) 
 
 ### How does it work
 * Auto z_offset calibration when do G28: It can be triggered after the nozzle touch the bed while homing--->then move slowly up until the nozzle just leave the bed--->setting this position as the 0 position of z axis.
@@ -62,7 +61,7 @@ speed:3 # this speed only works for the z tilt and PROBE_ACCURACY command.
 ...
 ```
 > [!IMPORTANT]
-> Use [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position)
+> Use zero_reference_position 
 
 ```
 [bed_mesh]
@@ -71,3 +70,4 @@ zero_reference_position: 150, 160 # Set this value to be the same as home_xy_pos
 ....
 ```
 
+Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc) 
