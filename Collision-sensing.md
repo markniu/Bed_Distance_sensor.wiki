@@ -1,11 +1,11 @@
-
- This feature requires the BDsensor firmware version(returned from the M102 S-1,not the hardware version on the sensor) is `V1.1b` or `V1.2b `and later, else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
+> [!NOTE] 
+> This feature requires the BDsensor firmware version(you can sending M102 S-1 to get that version,not the hardware version on the sensor) is `V1.1b` or `V1.2b `and later or purchased after March 2024 , else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
 
 Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc) 
 
 ### How does it work
 * Auto z_offset calibration when do G28: It can be triggered after the nozzle touch the bed while homing--->then move slowly up until the nozzle just leave the bed--->setting this position as the 0 position of z axis.
-* When you do a M102 s-6 command it will home and start the calibration automatically
+
 
 ### Benefit:
 * Auto z_offset calibration. 
@@ -13,7 +13,7 @@ Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc)
   meanwhile you still can manually adjust the z_offset for different fialment.
 * Overcome the temperature drift. 
 
-  Because the temperature drift will change the z_offset, rise or low the bed mesh, but does not change the bed mesh with BDsensor. that means the bed mesh is the same even with different temperature.
+  The temperature drift will change the z_offset, but it does not change the range of bed_mesh heightmap with BDsensor. that means the bed mesh is the same even with different temperature.
 
 ### How to activate 
 1. Add `collision_homing` and `collision_calibrate` into section `[BDsensor]`. 
