@@ -46,7 +46,8 @@ second_homing_speed:3
 homing_retract_dist:5
 homing_retract_speed:2
 ```
-3. The `z_hop` and `homing_retract_dist` should be >=5
+> [!TIP]
+> 3. The `z_hop` and `homing_retract_dist` should be >=5
 ```
 [safe_z_home]
 z_hop: 5 
