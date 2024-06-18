@@ -143,7 +143,7 @@ enable_force_move: true   # required by the command SET_KINEMATIC_POSITION in th
 
 ```
 > [!TIP]
-> if you printer has z_tilt or qual_gantry_level, recommend to add this macro [Z move or not automatically_Z_Tilt_QGL](https://github.com/markniu/Bed_Distance_sensor/wiki/Z-move-or-not-automatically_Z_Tilt_QGL)
+> if you printer has z_tilt or qual_gantry_level, please add this macro [Z move or not automatically_Z_Tilt_QGL](https://github.com/markniu/Bed_Distance_sensor/wiki/Z-move-or-not-automatically_Z_Tilt_QGL)
 
 > [!TIP]
 > *  Enable [zero_reference_position](https://www.klipper3d.org/Bed_Mesh.html#configuring-the-zero-reference-position)
