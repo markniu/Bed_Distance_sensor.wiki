@@ -26,9 +26,11 @@ For example, adding the following line in the orca slicer which is in the `Print
 ```
 `BDSENSOR_SET REAL_TIME_HEIGHT=xx ` xx is the max z axis height that will do real time leveling automatically, here we just let this value the same as the first layer height in slicer setting.for example 0.2 or 0.3mm
 
+* Recommend to setting the first layer speed <= 50mm/s. 
+
 > [!TIP]
 > #### Error:Timer too close
-> please decrease the print speed of first layer. if this error still happed then you can add and increase the value of rt_sample_time(this is the sample time of the Real_time_level while printing),for example:
+> increase the value of rt_sample_time(this is the sample time of the Real_time_level while printing),for example:
 ```
 [BDsensor]
 ....
