@@ -30,7 +30,7 @@ For example, adding the following line in the orca slicer which is in the `Print
 
 > [!TIP]
 > #### Error:Timer too close
-> increase the value of rt_sample_time(this is the sample time of the Real_time_level while printing),for example:
+> You can fix this problem by increasing the value of `rt_sample_time`(this is the sample time of the Real_time_level while printing),for example:
 ```
 [BDsensor]
 ....
