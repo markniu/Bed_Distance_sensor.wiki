@@ -46,7 +46,7 @@ The value of rt_sample_time depends on the MCU speed, please increase this value
 > [!TIP]
 > Please set the z_offset to 0 after calibrating the bdsensor.
 > 
-> if you want to modify the z_offset, please modify it in the printer.cfg and don't adjust the z_offset while printing.
+> if you want to modify the z_offset, please modify it in the printer.cfg and not recommend to adjust the z_offset while printing.
 
 ## For Marlin:
 https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor#there-are-2-ways-to-do-auto-bed-leveling
