@@ -1,3 +1,5 @@
+# Collision sensing for klipper
+
 > [!NOTE] 
 > This feature requires the BDsensor firmware version(you can sending M102 S-1 to get that version,not the hardware version on the sensor) is `V1.1b` or `V1.2b `and later or purchased after March 2024 , else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
 
@@ -70,5 +72,8 @@ horizontal_move_z:1 # 0.7~1.0mm is recommended
 zero_reference_position: 150, 160 # Set this value to be the same as home_xy_position that is in the section safe_z_home
 ....
 ```
+
+### Test homing 
+Please send `G28 Z` about 10 times, and then see if the output data on the console are stable after each `G28 Z` .
 
 Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc) 
