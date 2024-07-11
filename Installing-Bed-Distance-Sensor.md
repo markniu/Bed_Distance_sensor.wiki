@@ -33,17 +33,16 @@ you can download the release version. but now recommend downloading the latest b
 **1.  Enable BD_SENSOR**
 
 Uncomment
+```
+#define BD_SENSOR
+#if ENABLED(BD_SENSOR)
+  #define BD_SENSOR_PROBE_NO_STOP // Probe bed without stopping at each probe point
+  #define BD_SENSOR_CONTACT_PROBE // it uses nozzle collision sensing to probe while homing，this is a new feature.
+#endif
+```
+Latest marlin:https://github.com/MarlinFirmware/Marlin 
 
- ```#define BD_SENSOR```    
- ```#define Z_SAFE_HOMING``` 
-
- ```#define BD_SENSOR_PROBE_NO_STOP //adding this new line for fast bed leveling without nozzle stop, ```
-
-the `BD_SENSOR_PROBE_NO_STOP` is a new feature only in the 
-
-latest marlin bugfix:https://github.com/MarlinFirmware/Marlin 
-
-Description: https://github.com/MarlinFirmware/Marlin/pull/25847
+Marlin with Nozzle collision sensing: https://github.com/MarlinFirmware/Marlin/pull/27243)
 
 **2.  Homing with probe**
 
@@ -58,13 +57,11 @@ make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN is disabled and `USE_PROBE_FOR_
 
 `#define Z_PROBE_FEEDRATE_SLOW (Z_PROBE_FEEDRATE_FAST / 16)`
 
-Here we have to slow down bump homing speed and Z homing speed, because the endstop read from BDsensor process is not in the real time like normal endstop. 
+If you work with the new contact feature: nozzle collision sensing, please refer to this https://github.com/MarlinFirmware/Marlin/pull/27243
+
 ### Edit Configuration_adv.h
 
 `#define BABYSTEPPING`    // enable this for the feature of real time leveling
-
-`#define HOMING_BUMP_DIVISOR { 2, 2, 8 }       // Re-Bump Speed Divisor (Divides the Homing Feedrate)`
-
 
 ### Edit pins_boardname.h
 Configure the pins for the SDA and SCL of the BDsensor in your pins file pins_boardname.h (E.g. `pins_PANDA_PI_V29.h`) by adding the following 3 lines:
