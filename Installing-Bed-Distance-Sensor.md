@@ -83,38 +83,17 @@ and edit the value like the following
 ``` 
 in the Configuration.h
 
-## Step4. Display BD sensor value on LCD
+## Step4. Compile and Flash
+Compile the new marlin firmware and flash the mainboard.
 
-For the printer has status display(support gcode M117) like LCD12864 or some uart screen like ender3V2 ...
-
-## Step5. Calibration 
-1)Clean the nozzle, then manually move the Z axis until the nozzle just touches the bed plate(The BDsensor will use this position as the 0 point,so the z_offset is no needed and we set the value as 0).
-
-2)Reboot the printer, Send gcode M102 S-6,then it will move the z axis slowly up 0.1mm everytime until it reach to 3.9mm.done
-Don't run M102 S-6 before you install the sensor and don't power off the printer while calibration, or else the old calibrate data will be erased. if in that case just do calibration again.
-
-3)You can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor.
-
-There is also a Calibrate Tools to do that: https://github.com/markniu/Bed_Distance_sensor/raw/new/marlin/BD_Config_Tool_Marlin.zip
-![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Read.jpg) 
-
-
-> [!NOTE]
-> If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted close to the bed. 
-> If the first raw <100, that means the sensor is mounted too close to the bed. 
-> 
-> Make sure that the second data is greater than the first data value by more than 10
-
-## Step6. Check 
-
-###  Check the connection  by `M102 S-1`
+### 1. Then check the connection  by `M102 S-1`
 please check the connection and wire order if it return blank or other string.
 ```
 Send: M102 S-1
 Recv: V1.0 pandapi3d.com
 ```
 
-###  Check the Z endstop by `M119`
+### 2. Check the Z endstop by `M119`
 
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
 ```
@@ -134,6 +113,28 @@ Recv: x:open y:open z:TRIGGERED
 
  * If all above steps are right, then you can homing z axis now.
 
+## Step5. Calibration 
+
+1) Clean the nozzle, 
+
+2) If the `BD_SENSOR_CONTACT_PROBE` is enabled please send `G28` then `G1 Z0` else you need to manually move the Z axis until the nozzle just touches the bed plate,(The BDsensor will use this position as the 0 point,so the z_offset is no needed and we set the value as 0). 
+
+
+3) Send gcode M102 S-6,then it will move the z axis slowly up 0.1mm everytime until it reach to 3.9mm.done
+
+
+Check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor.
+
+There is also a Calibrate Tools to do that: https://github.com/markniu/Bed_Distance_sensor/raw/new/marlin/BD_Config_Tool_Marlin.zip
+![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Read.jpg) 
+
+
+> [!NOTE]
+> If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted close to the bed. 
+> If the first raw <100, that means the sensor is mounted too close to the bed. 
+> 
+> Make sure that the second data is greater than the first data value by more than 10
+
 ### Check Accuracy
 
   * Move the z axis to 1mm after homing then read the distance value from BDsensor by M102 S-2, the returned value should be about 1mm too, e.g. 0.98~1.02mm.
@@ -148,7 +149,7 @@ M102 S-2
 
  * Check if the zero position is as expected by `G1 Z0` after ` G28 `, if not please calibrate again.
 
-## Step7. Test and printing
+## Step6. Printing
 
 #### There are 2 ways to do auto bed leveling:
 **1.Real time leveling at first few layers with M102**
