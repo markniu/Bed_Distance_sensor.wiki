@@ -108,7 +108,7 @@ There is also a Calibrate Tools to do that: https://github.com/markniu/Bed_Dista
 ## Step6. Test and printing
 
 
-## There are 2 ways to do auto bed leveling:
+#### There are 2 ways to do auto bed leveling:
 **1.Real time leveling at first few layers with M102**
 
 we can easily enable or disable this auto level by sending gcode command or and adding gcode in the gcode file.
@@ -165,6 +165,21 @@ Recv: V1.0 pandapi3d.com
 ```
 
  * If all above steps are right, then you can homing z axis now.
+
+
+### Check Accuracy
+
+  * Move the z axis to 1mm after homing then read the distance value from BDsensor by M102 S-2, the returned value should be about 1mm too, e.g. 0.98~1.02mm.
+```
+G28
+G1 Z1
+```
+waiting the toolhead stops then 
+```
+M102 S-2
+```
+
+ * Check if the zero position is as expected by `G1 Z0` after ` G28 `, if not please calibrate again.
 
 ###  Marlin Example Project:
   https://drive.google.com/drive/folders/13poitJhHradERgTLGtSDJb0zpuyNYHZY?usp=sharing
