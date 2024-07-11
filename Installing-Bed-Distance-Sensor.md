@@ -57,7 +57,7 @@ make sure the Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN is disabled and `USE_PROBE_FOR_
 
 `#define Z_PROBE_FEEDRATE_SLOW (Z_PROBE_FEEDRATE_FAST / 16)`
 
-If you work with the new contact feature: nozzle collision sensing, please refer to this https://github.com/MarlinFirmware/Marlin/pull/27243
+If you work with the new contact feature: nozzle collision sensing, this value is different and please refer to this https://github.com/MarlinFirmware/Marlin/pull/27243
 
 ### Edit Configuration_adv.h
 
@@ -99,16 +99,14 @@ There is also a Calibrate Tools to do that: https://github.com/markniu/Bed_Dista
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/main/doc/images/Read.jpg) 
 
 
-Note: data value 1015 or > 1010 that means out of sensor range. if the value of the first 5 points(0~0.5mm) or more are in the range 0 to 1000, and the increased value delta is >=10 that means calibrate successful. like the graph shown above.
-
-If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
+> [!NOTE]
+> If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted close to the bed. 
+> If the first raw <100, that means the sensor is mounted too close to the bed. 
+> 
+> Make sure that the second data is greater than the first data value by more than 10
 
 ## Step6. Test and printing
 
-Menu bed level
-
-
-Auto bed level
 
 ## There are 2 ways to do auto bed leveling:
 **1.Real time leveling at first few layers with M102**
@@ -171,8 +169,7 @@ Recv: V1.0 pandapi3d.com
 ###  Marlin Example Project:
   https://drive.google.com/drive/folders/13poitJhHradERgTLGtSDJb0zpuyNYHZY?usp=sharing
 
-**Note:**
-
-* If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed. also make sure that the second data is greater than the first data value by more than 10
-    + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
-    - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibate again let the first resolution 0-0.1mm bigger than 10`
+> [!NOTE]
+> * If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted > > closer to the bed, the recommend value of first data is 100. also make sure that the value of second data is greater than the first data by more than 10
+>     + `FAQ: if calibration data begins with 1 and second value is 9 and third 24 what that means?`
+>     - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibrate again let the first resolution 0-0.1mm > bigger than 10`
