@@ -22,3 +22,9 @@ and note `make flash` is the command to flash the firmware into the mcu, this co
 ### Error:'Endstop z still triggered after retract' or the distance value always 0.
 * Please calibrate BDsensor when using it for the first time
 * Try to decrease the value `position_endstop` in section BDsensor, E.g. 0.6
+
+### Error:No data or corrupt data from BDsensor, and the data is 1024
+one possible reason is the cable that we can't measure the problem by the normal multimeter, but it can work well with the GPIO on the RaspberryPi.
+https://github.com/markniu/Bed_Distance_sensor/issues/111#issuecomment-2046685001
+
+
