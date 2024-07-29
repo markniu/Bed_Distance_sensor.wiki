@@ -11,7 +11,9 @@
 
 * #### [Flash BDsensor V1.1](https://github.com/markniu/Bed_Distance_sensor/wiki/Flash-BDsensor(V1.1)-firmware)
 
-* #### [Collision sensing](https://github.com/markniu/Bed_Distance_sensor/wiki/Collision-sensing)
+* #### [Collision sensing for klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Collision-sensing)
+
+* #### [Collision sensing for marlin](https://github.com/markniu/Bed_Distance_sensor/wiki/Collision-sensing-for-Marlin)
 
 * #### [Macro for display distance on Screen](https://github.com/markniu/Bed_Distance_sensor/wiki/Macro-for-display-distance-on-Screen)
 
