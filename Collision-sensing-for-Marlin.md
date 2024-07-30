@@ -15,13 +15,16 @@
 
   The temperature drift will change the z_offset, but it does not change the range of bed_mesh heightmap with BDsensor. that means the bed mesh is the same even with different temperature.
 
+
+> [!NOTE] 
+> The code for this feature is on the pull list of official marlin github: https://github.com/MarlinFirmware/Marlin/pull/27243
+> 
+> so please use this marlin code: https://github.com/markniu/MarlinPULL/tree/bugfix-2.1.x
+
 ### How to activate 
-  The code for this feature is on the pull list of official marlin github: https://github.com/MarlinFirmware/Marlin/pull/27243
+Enable `BD_SENSOR`, and add `#define BD_SENSOR_CONTACT_PROBE` in the configuration.h
 
-so please use this marlin code: https://github.com/markniu/MarlinPULL/tree/bugfix-2.1.x
-
-enable BD_SENSOR, and add #define BD_SENSOR_CONTACT_PROBE in the configuration.h
-should like this:
+and it should like this:
 ```
 #define BD_SENSOR
 #if ENABLED(BD_SENSOR)
@@ -30,6 +33,7 @@ should like this:
 #endif
 ```
 Increase the speed of probe in the configuration.h,
+
 The sensitivity depends on the speed, so you need to adjust the speed of Z axis, the homing_speed and second_homing_speed should be in the range of 3 ~ 10, here is the z probe feedrate speed.
 for example:
 ```
