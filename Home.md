@@ -21,4 +21,4 @@
 
 * #### [BDsensor-M](https://github.com/markniu/Bed_Distance_sensor/wiki/BDsensor-M)
 
-
+* #### [Homing with contactless and contact probing together](https://github.com/markniu/Bed_Distance_sensor/wiki/Homing-with-contactless-and-contact-probing-together)
