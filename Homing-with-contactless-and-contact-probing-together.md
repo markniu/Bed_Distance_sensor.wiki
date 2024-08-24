@@ -47,3 +47,5 @@ gcode:
       {% endif %}
 ```
 3. Make sure the BDsensor.py is updated at least 2024.8.24
+
+Test video:https://youtu.be/90N1mQVQ4Oc
