@@ -18,7 +18,7 @@ It is the lightest probe for only the small coil is installed on the hotend with
 
 There are two ways to connect the BDsensorM to your mainboard:
 
-1. With EXP1 connector(recommend). make sure the 5V and GND pin are in the right order. 
+1. With EXP1 connector(recommend). make sure the 5V,GND,SCK,SDA pin are in the right order. 
 e.g.
 
 ![](https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/exp1_connect.jpg) 
