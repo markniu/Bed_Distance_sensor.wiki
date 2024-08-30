@@ -3,7 +3,9 @@ Here is a macro for klipper that can display distance on the screen LCD12864 and
 
  for example:
 
- `M155 S1`, then it will read and display the distance every 1 second. `M155 S0` will disable it.
+ `M155 S1`, then it will read and display the distance every 1 second. 
+
+ Disable it by `M155 S0`.
 
 
 
