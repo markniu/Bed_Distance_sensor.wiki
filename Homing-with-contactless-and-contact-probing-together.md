@@ -46,6 +46,6 @@ gcode:
             {% endif %}
       {% endif %}
 ```
-3. Make sure the BDsensor.py is updated at least 2024.8.24
+3. Make sure the BDsensor.py is updated after 2024.8.23
 
 Test video:https://youtu.be/90N1mQVQ4Oc
