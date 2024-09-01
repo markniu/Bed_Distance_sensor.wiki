@@ -1,5 +1,5 @@
 We can use the contactless probing at first with higher speed 
-then use the contact probing at second homing with lower speed, as someone [suggest](https://github.com/markniu/Bed_Distance_sensor/issues/175)
+then use the contact probing at second homing with lower speed,
 that can reduce the time of the whole homing process.
 
 1. Set the `homing_retract_dist` to 0
