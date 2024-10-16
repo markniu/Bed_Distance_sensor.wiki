@@ -8,7 +8,7 @@
 
 ### How does it work
 
-* If the nozzle or bed is stopped the distance will also be stop changing, then the bd sensor will output a stop signal.
+* If the nozzle or bed is stopped, the distance data measured by bd sensor will also be stop changing, then the bd sensor will output a stop signal.
 
 * the process of auto z_offset calibration when do G28: 
 It can be triggered after the nozzle touch the bed while homing--->then move slowly up until the nozzle just leave the bed--->setting this position as the 0 position of z axis.
