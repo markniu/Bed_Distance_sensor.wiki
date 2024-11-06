@@ -1,7 +1,7 @@
 
 this is for the hardware version >= V1.2 
 
-**1.Connect the STlinkV2 to BDsensor, that may require you to solder the wires or a burning fixture(1.25MM spacing,5Pin)**
+**1.Connect the STlinkV2 to BDsensor, that may require you to solder the wires or a burning fixture(1.25MM or 1.27MM spacing,5Pin)**
 > [!NOTE]  
 > the SDA and CLK on the BDsensor are not for STlink, so don't connect SDA/CLK to the SWDIO/SWCLK on the STlink.
 
