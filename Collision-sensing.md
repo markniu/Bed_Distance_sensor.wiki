@@ -3,7 +3,7 @@
 > [!NOTE] 
 > This feature requires the BDsensor firmware version(you can sending M102 S-1 to get that version,not the hardware version on the sensor) is `V1.1b` , > `V1.2b ` or purchased after March 2024 , else you need to [flash the firmware](https://github.com/markniu/Bed_Distance_sensor/wiki) into BDsensor with external hardware tool like STlink.
 > 
-> Please use the textured pei bed, and don't use the soft PEI like Whambam PEX sheet,because the PEI is too soft and the collision sensing maybe not work.
+> Don't heat up the nozzle too high while homing with soft PEI like Whambam that maybe leave a hole on that PEI with high temperature.
 
 
 ### How does it work
