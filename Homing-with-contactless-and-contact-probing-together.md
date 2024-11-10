@@ -46,6 +46,7 @@ gcode:
             {% endif %}
       {% endif %}
 ```
-
+> [!TIP]
+>  Here the speed of collision homing use the `second_homing_speed`,so please increase the the `second_homing_speed` if there is `warning: triggered in air`
 
 Test video:https://youtu.be/90N1mQVQ4Oc
