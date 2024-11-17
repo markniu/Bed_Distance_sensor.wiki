@@ -4,7 +4,7 @@
 > #### 2. Install the sensor coil as close as possible to the nozzle in the X/Y axis.
 > #### 3. the Real Time Level and the mesh bed level are different and they cannot work together.
 > #### 4. Be careful,if you first use this feature, and make sure the BDsensor has been calibrated with the plate, the wrong z_offset or others may cause the PEI plate damage. 
-> #### 5. Please use the textured pei bed, and don't use the soft PEI like Whambam PEX sheet,because the PEI is too soft and the collision sensing maybe not work.
+
 
 ## For Klipper:
 
