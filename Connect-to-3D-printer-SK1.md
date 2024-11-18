@@ -14,3 +14,5 @@
   Actually you can do this as this instruction link :  https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper
 
 and also don't forget to recalibrate the BDsenor after switch to different printer.
+
+3, Test video:
