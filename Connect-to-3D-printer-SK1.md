@@ -15,4 +15,4 @@
 
 and also don't forget to recalibrate the BDsenor after switch to different printer.
 
-3, Test video:
+3, Test video: https://youtu.be/cOoGJNGE2v0
