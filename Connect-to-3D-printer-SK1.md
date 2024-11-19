@@ -11,8 +11,16 @@
 *    Flash the firmware
 *    Configure the printer.cfg
 
-  Actually you can do this as this instruction link :  https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper
 
+
+  Reference link : 
+
+  https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper
+ 
+  https://github.com/tomsbasement/twotrees-sk1
+
+  https://wiki.twotrees3d.com/en/3DPrinterSeries/SK1/Firmwarerefreshtutorial
+  
 and also don't forget to recalibrate the BDsenor after switch to different printer.
 
 3, Test video: https://youtu.be/cOoGJNGE2v0
