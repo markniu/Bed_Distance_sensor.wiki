@@ -97,7 +97,7 @@ scl_pin: PB0
 #sda_pin:MKS_THR:gpio11 
 #scl_pin:host:gpio17 # example of connecting to GPIO on RaspberryPi
 #sda_pin:host:gpio27
-delay: 20 # you can set it 10 if the BDsensor version is >=1.2
+delay: 10 # you can set it 10 if the BDsensor version is >=1.2
 z_offset:0 #  within -0.6 to 0.6mm
 x_offset: -34
 y_offset: 0
