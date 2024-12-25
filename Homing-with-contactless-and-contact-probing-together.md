@@ -2,7 +2,8 @@ We can use the contactless probing at first with higher speed
 then use the contact probing at second homing with lower speed,
 that can reduce the time of the whole homing process.
 
-1. Set the `homing_retract_dist` to 0
+> [!NOTE]
+> 1. Set the `homing_retract_dist` to 0, else the nozzle will crash into bed
 
 ```
 [stepper_z]
@@ -14,6 +15,7 @@ homing_retract_dist:0
 ```
 2. Add the following macro G28
 ```
+## the homing_retract_dist in the [stepper_z] must be 0
 [gcode_macro G28]
 rename_existing: G990028
 gcode:
