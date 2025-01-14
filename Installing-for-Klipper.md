@@ -48,7 +48,7 @@ make
 ```
 make sure there is `Compiling out/src/BD_sensor.o` on the SSH while run `make`,
 
-if you don't want to see "dirty" on the mainsail, you can run `make_with_bdsensor.sh` instead of `make`
+if you don't want to see "dirty" on the mainsail, you can run `./make_with_bdsensor.sh` instead of `make`
 
 * Flash the firmware into the MCU or the CANbus toolhead board which the BDsensor connected.
 
