@@ -48,6 +48,8 @@ gcode:
             {% endif %}
       {% endif %}
 ```
+
+3. Add `homing_cmd:G990028` into the section `[BDsensor]`
 > [!TIP]
 >  Here the speed of collision homing use the `second_homing_speed`,so please increase the the `second_homing_speed` if there is `warning: triggered in air`
 
