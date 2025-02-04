@@ -281,7 +281,7 @@ BDSENSOR_SET                       # set value, now only for setting z_adjust, f
 >     - `that means the resolution between 0-0.1mm is only 9,and the 0.1-0.2mm is 15.so recommend to calibrate again let the first resolution 0-0.1mm > bigger than 10`
 
 
-
+### FAQ
 <details ><summary >$\color[RGB]{55,27,200} FAQ$</summary>
 
 1. `Unknown pin chip name 'probe'`
