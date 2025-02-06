@@ -213,9 +213,9 @@ Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 ### 4. Check connection
   
 ```
-M102 S-1     # gcode command for reading sensor information
-M102 S-2     # gcode command for getting one distance value in millimeter
-M102 S-7     # gcode command for getting one distance value in raw (0~1015)
+M102 S-1     # gcode command to read sensor information
+M102 S-2     # gcode command to get one distance value in millimeter
+M102 S-7     # gcode command to get one distance value in raw (0~1015)
 ```
 Please check the connection by `M102 S-1`. Here is an example of the return message
 ```
