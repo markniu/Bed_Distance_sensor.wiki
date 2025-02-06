@@ -228,8 +228,10 @@ please check the connection and wire order if it return blank and check again if
 ### 5. Calibration
 There are two ways:
 <details><summary >$\color[RGB]{55,27,200} ManualCalibrate$</summary>
-* Make sure the `collision_homing:0` and `collision_calibrate:0` in the section [BDsensor].
-* Clean the nozzle
+
+ * Make sure the `collision_homing:0` and `collision_calibrate:0` in the section [BDsensor]
+
+ * Clean the nozzle
 
  * Send command `SET_KINEMATIC_POSITION Z=200 ` then move the Z axis down in the menu until the nozzle just touches the bed plate or with paper, the BDsensor will use this position as the zero position.
 
@@ -240,12 +242,14 @@ There are two ways:
 </details>
  
 <details><summary >$\color[RGB]{55,27,200}AutoCalibrate $</summary>
-* Make sure the `collision_homing:1` and `collision_calibrate:1` in the section [BDsensor].
+
+* Make sure the `collision_homing:1` and `collision_calibrate:1` in the section [BDsensor]
 
 * Clean the nozzle
 
 * Check the mount distance
-  manual move the z axis down to the bed until the nozzle just touches the bed plate, then send command 'M102 S-7', make sure the raw data returned is in the range(50~350),or else please adjust the distance by mount the sensor again.
+
+  manual move the z axis down to the bed until the nozzle just touches the bed plate, then send command 'M102 S-7', make sure the raw data returned is in the range(50~350),otherwise please adjust the distance by mounting the sensor again.
   
  * Sending gcode command `M102 S-6`. 
 
