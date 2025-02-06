@@ -81,5 +81,5 @@ zero_reference_position: 150, 160 # Set this value to be the same as home_xy_pos
 
 ### Test homing 
 Please send `G28 Z` about 10 times, and then see if the output data on the console are stable after each `G28 Z` .
-
+[https://www.pandapi3d.com/post/nozzle-collision-sensing-with-bdsensor](https://www.pandapi3d.com/post/nozzle-collision-sensing-with-bdsensor)
 Video: [How to start contact probe](https://youtu.be/RuPoXbrSPDc) 
