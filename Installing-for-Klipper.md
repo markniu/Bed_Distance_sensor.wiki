@@ -101,7 +101,7 @@ info_tags:
 
 ### 3. Configuration
  
-*  Copy the section `[BDsensor]` into your printer.cfg and modify the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like BLtouch. 
+*  Copy the section `[BDsensor]` into your printer.cfg and modify the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like `[bltouch]` or `[probe]`. 
 ```
 [BDsensor] 
 # Don't use aliases for the board pins
