@@ -1,6 +1,6 @@
 
 ### 1. Hardware install
-
+<details ><summary >$\color[RGB]{55,27,200} Hardware Install $</summary>
 1) Attach the sensor cable to the mainboard or the CAN bus toolhead board or the GPIOs on the RaspberryPi.
 
 the wires CKL and SDA of BDsensor can be connected to any GPIO pins of your board. You can also connect the BDsensor cable into the Bltouch port directly (except all the boards from MKS), for example:
@@ -21,6 +21,8 @@ Since some of the pins in the connectors on the mainboard maybe not connected to
 https://raw.githubusercontent.com/markniu/Bed_Distance_sensor/new/doc/images/Connection1.jpg
 
 **Note**: The black cable is original designed for the IPEX wireless antenna, it is a little stiff, please don't bend it too much.
+
+</details >
 
 ### 2. Install software
 
@@ -209,26 +211,47 @@ Don't forget to run DELTA_CALIBRATE before running BED_MESH_CALIBRATE
 
 
 ### 4. Check connection
+  
 ```
-M102   S-1     # Read sensor information
-M102   S-2     # Read one distance value
+M102 S-1     # gcode command for reading sensor information
+M102 S-2     # gcode command for getting one distance value in millimeter
+M102 S-7     # gcode command for getting one distance value in raw (0~1015)
 ```
-Check the connection by `M102 S-1`. Here is an example of the return message
+Please check the connection by `M102 S-1`. Here is an example of the return message
 ```
 Send: M102 S-1
 Recv: V1.0 pandapi3d.com
 ```
+
 please check the connection and wire order if it return blank and check again if the pins can be used as GPIO that there must have no signal filter capacitor or diode.
 
 ### 5. Calibration
+There are two ways:
+<details><summary >$\color[RGB]{55,27,200} ManualCalibrate$</summary>
+* Make sure the `collision_homing:0` and `collision_calibrate:0` in the section [BDsensor].
+* Clean the nozzle
 
- * Clean the nozzle
-
- * Send command `SET_KINEMATIC_POSITION Z=200 ` then move the Z axis down in the menu until the nozzle just touches the bed plate, the BDsensor will use this position as the zero position.
+ * Send command `SET_KINEMATIC_POSITION Z=200 ` then move the Z axis down in the menu until the nozzle just touches the bed plate or with paper, the BDsensor will use this position as the zero position.
 
  * Sending gcode command `M102 S-6`. 
 
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor. If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed, the recommend value of first data is around 100. also make sure that the value of second data is greater than the first data by more than 10, else adjust the height of z and do calibarte again.
+
+</details>
+ 
+<details><summary >$\color[RGB]{55,27,200}AutoCalibrate $</summary>
+* Make sure the `collision_homing:1` and `collision_calibrate:1` in the section [BDsensor].
+
+* Clean the nozzle
+
+* Check the mount distance
+  manual move the z axis down to the bed until the nozzle just touches the bed plate, then send command 'M102 S-7', make sure the raw data returned is in the range(50~350),or else please adjust the distance by mount the sensor again.
+  
+ * Sending gcode command `M102 S-6`. 
+
+</details>  
+
+ 
 
 > [!TIP]
 > Make sure the line of the sensor and the nozzle is parallel with the bed, and recommend to calibrated it again after doing z tilt or QGL if your printer has multi z motors.
