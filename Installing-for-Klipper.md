@@ -235,7 +235,7 @@ There are two ways:
 
  * Send command `SET_KINEMATIC_POSITION Z=200 ` then move the Z axis down in the menu until the nozzle just touches the bed plate or with paper, the BDsensor will use this position as the zero position.
 
- * Sending gcode command `M102 S-6`. 
+ * Send gcode command `M102 S-6`. 
 
  * After that you can check whether the BDsensor has been calibrated successful by `M102 S-5` that will return the raw calibration data which stored in the BDsensor. If the first raw calibration data returned by the M102 S-5 is greater than 400, that means the sensor is mounted too high and needs to be remounted closer to the bed, the recommend value of first data is around 100. also make sure that the value of second data is greater than the first data by more than 10, else adjust the height of z and do calibarte again.
 
@@ -251,7 +251,7 @@ There are two ways:
 
   Send command `SET_KINEMATIC_POSITION Z=200 `. Manual move the z axis down to the bed until the nozzle just touches the bed plate. Send command 'M102 S-7', make sure the data returned is in the range(50~350), otherwise please adjust the distance by mounting the sensor again.
   
- * Sending gcode command `M102 S-6`. 
+ * Send gcode command `M102 S-6`. 
 
 </details>  
 
