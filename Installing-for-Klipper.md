@@ -299,7 +299,8 @@ BDSENSOR_VERSION                   # equals M102 S-1 , read the version of BDsen
 BDSENSOR_CALIBRATE                 # equals M102 S-6 , calibrate the BDsensor
 BDSENSOR_READ_CALIBRATION          # equals M102 S-5 , read the raw calibrate data
 BDSENSOR_DISTANCE                  # equals M102 S-2 , read the distance value measured by BDsensor
-BDSENSOR_SET                       # set value, now only for setting z_adjust, for example BDSENSOR_SET z_adjust=0.1
+M102 S-7     # get one distance value in raw (0~1015)
+
 ```
 
 > [!NOTE]
