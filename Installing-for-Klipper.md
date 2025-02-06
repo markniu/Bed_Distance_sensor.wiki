@@ -225,7 +225,14 @@ Recv: V1.0 pandapi3d.com
 
 please check the connection and wire order if it return blank and check again if the pins can be used as GPIO that there must have no signal filter capacitor or diode.
 
-### 5. Calibration
+### 5. Check the mount distance(important)
+  Check the distance of bdsensor to the nozzle
+
+  * Send command `SET_KINEMATIC_POSITION Z=200 `
+  * Manual move the z axis down to the bed until the nozzle just touches the bed plate.
+  * Send command 'M102 S-7', make sure the data returned is in the range(50~350), otherwise please adjust the distance by mounting the sensor again.
+
+### 6. Calibration
 There are two ways:
 <details><summary >$\color[RGB]{55,27,200} ManualCalibrate$</summary>
 
@@ -243,14 +250,10 @@ There are two ways:
  
 <details><summary >$\color[RGB]{55,27,200}AutoCalibrate $</summary>
 
-* Make sure the `collision_homing:1` and `collision_calibrate:1` in the section [BDsensor]
+ * Make sure the `collision_homing:1` and `collision_calibrate:1` in the section [BDsensor]
 
-* Clean the nozzle
+ * Clean the nozzle
 
-* Check the mount distance(important)
-
-  Send command `SET_KINEMATIC_POSITION Z=200 `. Manual move the z axis down to the bed until the nozzle just touches the bed plate. Send command 'M102 S-7', make sure the data returned is in the range(50~350), otherwise please adjust the distance by mounting the sensor again.
-  
  * Send gcode command `M102 S-6`. it will auto home the printer and calibrate the sensor.
 
 
@@ -262,7 +265,7 @@ There are two ways:
 > Make sure the line of the sensor and the nozzle is parallel with the bed, and recommend to calibrated it again after doing z tilt or QGL if your printer has multi z motors.
 
 
-### 6. Check Endstop
+### 7. Check Endstop
 
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
 
@@ -280,7 +283,7 @@ Recv: x:open y:open z:TRIGGERED
 ```
   If all above steps are right, then you can homing z axis now.
 
-###  7. Check Accuracy
+###  8. Check Accuracy
 
   * Move the z axis to 1mm after homing then read the distance value from BDsensor by M102 S-2, the returned value should be about 1mm too, e.g. 0.98~1.02mm.
 ```
