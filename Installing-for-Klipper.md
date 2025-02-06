@@ -311,7 +311,6 @@ M102 S-7     # get one distance value in raw (0~1015)
 
 
 ### FAQ
-<details ><summary >$\color[RGB]{55,27,200} FAQ$</summary>
 
 1. `Unknown pin chip name 'probe'`
 
@@ -346,6 +345,6 @@ M102 S-7     # get one distance value in raw (0~1015)
 
 * make sure all the 2 GND wires are connected to the mainboard at the same time.
 
-</details>
+you can find more troubleshooting here https://github.com/markniu/Bed_Distance_sensor/issues
 
-
+#### Happy printing
