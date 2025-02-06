@@ -247,9 +247,9 @@ There are two ways:
 
 * Clean the nozzle
 
-* Check the mount distance
+* Check the mount distance(important)
 
-  manual move the z axis down to the bed until the nozzle just touches the bed plate, then send command 'M102 S-7', make sure the raw data returned is in the range(50~350),otherwise please adjust the distance by mounting the sensor again.
+  Send command `SET_KINEMATIC_POSITION Z=200 `. Manual move the z axis down to the bed until the nozzle just touches the bed plate. Send command 'M102 S-7', make sure the data returned is in the range(50~350), otherwise please adjust the distance by mounting the sensor again.
   
  * Sending gcode command `M102 S-6`. 
 
