@@ -254,7 +254,7 @@ There are two ways:
 
  * Clean the nozzle
 
- * Send calibration command `M102 S-6`. it will auto home the printer and calibrate the sensor.
+ * Send calibration command `M102 S-6`. it will auto home the printer and then calibrate the sensor.
 
 
 </details>  
