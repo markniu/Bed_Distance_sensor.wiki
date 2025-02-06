@@ -251,7 +251,8 @@ There are two ways:
 
   Send command `SET_KINEMATIC_POSITION Z=200 `. Manual move the z axis down to the bed until the nozzle just touches the bed plate. Send command 'M102 S-7', make sure the data returned is in the range(50~350), otherwise please adjust the distance by mounting the sensor again.
   
- * Send gcode command `M102 S-6`. 
+ * Send gcode command `M102 S-6`. it will auto home the printer and calibrate the sensor.
+
 
 </details>  
 
