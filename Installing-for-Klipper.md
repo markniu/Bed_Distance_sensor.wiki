@@ -120,16 +120,17 @@ position_endstop: 1.2 #the triggered position, recommend value is 1~2.8
 collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing.
 collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
 #QGL_Tilt_Probe:0 #set 1 to enable probe up and down when do quad_gantry_level
+speed:3 # this speed only works for the z tilt and PROBE_ACCURACY command.
 ```
 
-* Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 1` `homing_retract_speed: 2`
+* Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 3` `homing_retract_speed: 2`
 
 ```
 [stepper_z]
 endstop_pin: probe:z_virtual_endstop
 #position_endstop: 0.5
 homing_speed: 5
-second_homing_speed: 1  #set this to 3 if homing with collision
+second_homing_speed: 3  #set this to 3 if homing with collision
 homing_retract_speed: 2
 homing_retract_dist:5
 ...
@@ -141,6 +142,7 @@ Modify the `horizontal_move_z` to 1(0.7~1.0mm is recommended) in section `[bed_m
 
 ```
 [safe_z_home]
+z_hop: 5 
 ...
 
 [bed_mesh]
