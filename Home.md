@@ -1,9 +1,10 @@
 
-* ### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
+* #### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
 
-* ### [Installation Marlin](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor)
+* ### [Run Real Time Level](https://github.com/markniu/Bed_Distance_sensor/wiki/How-to-run-Real-Time-Level)
 
-* #### [Run Real Time Level](https://github.com/markniu/Bed_Distance_sensor/wiki/How-to-run-Real-Time-Level)
+* #### [Installation Marlin](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor)
+
 
 * #### [Data Protocol](https://github.com/markniu/Bed_Distance_sensor/wiki/Data-Protocol)
 
