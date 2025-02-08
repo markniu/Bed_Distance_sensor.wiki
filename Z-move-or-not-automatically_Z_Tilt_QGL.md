@@ -1,9 +1,9 @@
 
 ### This klipper Macro is for the Z_tilt and QGL.
 
-* It will do z tilt or QGL with the z axis up/down first like normal probe sensor,because the bed may be much uneven at first.
+1, It will do tilt/QGL with z axis moving like normal probe sensor,because the bed may be much uneven at first.
 
-* then run z tilt or QGL with no z move up/down that can do fast probe.
+2, then continue z tilt/QGL without z moving.
 
 Here is a macro example for Z Tilt,just copy and paste them into your printer.cfg
 ```
