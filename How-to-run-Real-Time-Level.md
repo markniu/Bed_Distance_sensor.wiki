@@ -23,7 +23,10 @@ For changing the distance between nozzle and bed you can press the bed plate or 
 * Enable the Real Time Level at the start of first layer `BDSENSOR_SET REAL_TIME_HEIGHT=0.3` and disable it after first layer `BDSENSOR_SET REAL_TIME_HEIGHT=0` 
 For example, adding the following line in the orca slicer which is in the `Printer settings-->Machine G-code-->Before layer change G-code:`
 ```
-{if layer_num == 0}BDSENSOR_SET REAL_TIME_HEIGHT=0.3 {endif}
+{if layer_num == 0}
+G1 Z[first_layer_height] 
+BDSENSOR_SET REAL_TIME_HEIGHT=0.3 
+{endif}
 {if layer_num == 1}BDSENSOR_SET REAL_TIME_HEIGHT=0 {endif}
 ```
 `BDSENSOR_SET REAL_TIME_HEIGHT=xx ` xx is the max z axis height that will do real time leveling automatically, here we just let this value the same as the first layer height in slicer setting.for example 0.2 or 0.3mm
