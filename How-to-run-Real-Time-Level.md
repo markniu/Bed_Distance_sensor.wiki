@@ -25,7 +25,8 @@ For example, adding the following line in the orca slicer which is in the `Print
 ```
 {if layer_num == 0}
 G1 Z[first_layer_height] 
-BDSENSOR_SET REAL_TIME_HEIGHT=0.3 
+BDSENSOR_SET REAL_TIME_HEIGHT=0.3
+G4 P1000
 {endif}
 {if layer_num == 1}BDSENSOR_SET REAL_TIME_HEIGHT=0 {endif}
 ```
