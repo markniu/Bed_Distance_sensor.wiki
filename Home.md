@@ -1,5 +1,5 @@
 
-* #### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
+* ### [Installing Klipper](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper)
 * #### [Collision sensing for klipper(Contact Probe)](https://github.com/markniu/Bed_Distance_sensor/wiki/Collision-sensing)
 * ### [Run Real Time Level](https://github.com/markniu/Bed_Distance_sensor/wiki/How-to-run-Real-Time-Level)
 * #### [Homing with contactless and contact probing together](https://github.com/markniu/Bed_Distance_sensor/wiki/Homing-with-contactless-and-contact-probing-together)
