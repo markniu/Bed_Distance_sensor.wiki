@@ -26,6 +26,8 @@ The BDsensor have been integrated to Marlin2.1.x(Since 2022.8.27),
 
 you can download the release version. but now recommend downloading the latest bugfix version: https://github.com/MarlinFirmware/Marlin
 
+or the latest bugfix version with the latest features https://github.com/markniu/MarlinPULL/tree/bugfix-2.1.x
+
  What do you need is change the configure file and pins file.  
 
 ### Edit Configuration.h
