@@ -27,6 +27,8 @@ and note `make flash` is the command to flash the firmware into the mcu, this co
 one possible reason is the cable that we can't measure the cable by the normal multimeter, but it can work well with the GPIO on the RaspberryPi.
 https://github.com/markniu/Bed_Distance_sensor/issues/111#issuecomment-2046685001
 
+### The sensor needs to recalibrate after each homing sequence ?
+There is a new update(2025.2) of the BDsensor.py that can detect the z_offset changed(temperature changed or others) >=0.05mm, then it will auto calibrate the sensor again after each G28, else it will not recalibrate. 
 
-
+See this blog: https://www.pandapi3d.com/post/new-feature-for-bdsensor
 
