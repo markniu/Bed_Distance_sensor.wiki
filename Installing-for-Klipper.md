@@ -316,41 +316,9 @@ M102 S-7     # get one distance value in raw (0~1015)
 
 
 ### FAQ
+[FAQ wiki](https://github.com/markniu/Bed_Distance_sensor/wiki/FAQ)
 
-1. `Unknown pin chip name 'probe'`
-
-* Check if there is a file `BDsensor.py` in the `~/klipper/klippy/extras/`, if not please install again by running `cd  ~/Bed_Distance_sensor/klipper/` and `./install_BDsensor.sh` 
-
-* One common reason is the updating of Fluidd or Mainsail that will remove the BDsensor.py file in Klipper, so need to run `./install_BDsensor.sh` again.
-
-* Check the section name `[BDsensor]` is correct, note the capitalized and lowercase.
-
-* Make sure the username you login while running `./install_BDsensor.sh` is the same as the installed klipper 
-
- 
-2. Report: ` Bed Distance Sensor, out of range.:3.90` while doing `quad_gantry_level` after `Z_tilt`
-
-* Please home again the printer because the Z_tilt has adjusted the Z axis height.
- 
-3. Report : ` Probe triggered prior to movement ` while doing `Z_tilt`
-
-* Please increase the `horizontal_move_z` in the section `[z_tilt]`, that will move the z higher before probing.
-
-4. The nozzle cashes to the bed while homing
-
-* Make sure you have check the endstop by M119.
-* Make sure the BDsensor has been calibrated again after install.
-* The BDsensor is used as the default homing sensor, do not homing with other endstop.
-
-5. Report Error while G28: ` Unknown value 'probe' in enumeration 'pin'`
-
-* Don't use aliases for the board pins [#57](https://github.com/markniu/Bed_Distance_sensor/issues/57)
-
-6. Random data error, for example:"V . anda i  " after `M102 S-1` or some error data like 1024.
-
-* make sure all the 2 GND wires are connected to the mainboard at the same time.
-
-you can find more troubleshooting from other users here [https://github.com/markniu/Bed_Distance_sensor/issues](https://github.com/markniu/Bed_Distance_sensor/issues)
+you can find/search more troubleshooting from other users here [https://github.com/markniu/Bed_Distance_sensor/issues](https://github.com/markniu/Bed_Distance_sensor/issues)
 
 
- Happy printing! 
+### Happy printing! 
