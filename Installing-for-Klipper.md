@@ -229,9 +229,9 @@ please check the connection and wire order if it return blank and check again if
 
 ### LED status:
 * light off: **No connection** with 3D printer motherboard & **no metal** detected ; 
-* light on : **No connection** with 3D printer motherboard & metal detected;
-* fast blinking : The sensor is **connected **to the 3D printer motherboard & metal detected;
-* slow blinking : The sensor is **connected **to the 3D printer motherboard & **no metal** detected
+* light on : **No connection** with 3D printer motherboard & **metal** detected;
+* fast blinking : The sensor is **connected** to the 3D printer motherboard & **metal** detected;
+* slow blinking : The sensor is **connected** to the 3D printer motherboard & **no metal** detected
 
 
 ### 5. Check the mount distance(important)
