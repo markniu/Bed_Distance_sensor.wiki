@@ -95,6 +95,12 @@ Send: M102 S-1
 Recv: V1.0 pandapi3d.com
 ```
 
+### LED status:
+* light off: **No connection** with 3D printer motherboard & **no metal** detected ; 
+* light on : **No connection** with 3D printer motherboard & **metal** detected;
+* fast blinking : The sensor is **connected** to the 3D printer motherboard & **metal** detected;
+* slow blinking : The sensor is **connected** to the 3D printer motherboard & **no metal** detected
+
 ### 2. Check the Z endstop by `M119`
 
 Please do not Homing Z until you have checked this step or else the nozzle maybe cashes the printer bed.
