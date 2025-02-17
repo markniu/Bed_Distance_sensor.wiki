@@ -228,10 +228,10 @@ Recv: V1.0 pandapi3d.com
 please check the connection and wire order if it return blank and check again if the pins can be used as GPIO that there must have no signal filter capacitor or diode.
 
 ### LED status:
-* light off: No connection with 3D printer motherboard & no metal detected ; 
-* light on : No connection with 3D printer motherboard & metal detected;
-* fast blinking : The sensor is connected to the 3D printer motherboard & metal detected;
-* slow blinking : The sensor is connected to the 3D printer motherboard & no metal detected
+* light off: **No connection** with 3D printer motherboard & **no metal** detected ; 
+* light on : **No connection** with 3D printer motherboard & metal detected;
+* fast blinking : The sensor is **connected **to the 3D printer motherboard & metal detected;
+* slow blinking : The sensor is **connected **to the 3D printer motherboard & **no metal** detected
 
 
 ### 5. Check the mount distance(important)
