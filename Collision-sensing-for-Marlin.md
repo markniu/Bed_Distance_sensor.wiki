@@ -38,7 +38,7 @@ The sensitivity depends on the speed, so you need to adjust the speed of Z axis,
 for example:
 ```
  #define Z_PROBE_FEEDRATE_FAST  (5*60)
- #define Z_PROBE_FEEDRATE_SLOW  (5*60)
+ #define Z_PROBE_FEEDRATE_SLOW  (4*60)
 ```
 increase homing bump of z axis to > 4mm in the Configuration_adv.h
 ```
