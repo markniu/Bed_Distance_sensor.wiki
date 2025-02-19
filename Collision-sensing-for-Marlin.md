@@ -37,11 +37,11 @@ and it should like this:
 
 Adjust the speed of probe in the configuration.h
 
-The sensitivity depends on the speed, so you need to adjust the speed of Z axis, the homing_speed and second_homing_speed should be in the range of 3 ~ 5, here is the z probe feedrate speed.
+The sensitivity depends on the speed, so you need to adjust the speed of Z axis, the homing_speed and second_homing_speed should be in the range of 3 ~ 5mm/s, here is the z probe feedrate speed.
 for example:
 ```
- #define Z_PROBE_FEEDRATE_FAST  (5*60)
- #define Z_PROBE_FEEDRATE_SLOW  (4*60)
+ #define Z_PROBE_FEEDRATE_FAST  (5*60)   // 5mm/s
+ #define Z_PROBE_FEEDRATE_SLOW  (4*60)   // 4mm/s
 ```
 increase homing bump of z axis to > 4mm in the Configuration_adv.h
 ```
