@@ -32,7 +32,10 @@ and it should like this:
   #define BD_SENSOR_CONTACT_PROBE // it uses nozzle collision sensing to probe while homing`
 #endif
 ```
-Increase the speed of probe in the configuration.h,
+
+### Homing Speed
+
+Adjust the speed of probe in the configuration.h
 
 The sensitivity depends on the speed, so you need to adjust the speed of Z axis, the homing_speed and second_homing_speed should be in the range of 3 ~ 5, here is the z probe feedrate speed.
 for example:
