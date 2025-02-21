@@ -23,7 +23,7 @@ It can be triggered after the nozzle touch the bed while homing--->then move slo
   The temperature drift will change the z_offset, but it does not change the range of bed_mesh heightmap with BDsensor. that means the bed mesh is the same even with different temperature.
 
 ### How to activate 
-1. Add `collision_homing`, `collision_calibrate` into section `[BDsensor]` and set the `z_offset:0`
+1. Add `collision_homing`, `collision_calibrate` into section `[BDsensor]` and recommend to set the `z_offset:0` to 0.
    
 ```
 [BDsensor] 
