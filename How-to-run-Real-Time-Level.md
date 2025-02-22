@@ -15,7 +15,7 @@ BDSENSOR_SET REAL_TIME_HEIGHT=0.3
 G1 Z0.2
 
 ```
-For changing the distance between nozzle and bed you can press the bed plate or the x carriage with different pressure with hand, then you can see the z axis will move up and down automatically.
+You can see the z axis will move up and down automatically if you press the bed plate or the x carriage with hand.
 
 2. Edit the gcode in your slicer:
 
