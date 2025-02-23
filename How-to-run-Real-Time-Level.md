@@ -58,6 +58,9 @@ The value of rt_sample_time depends on the MCU speed, please increase this value
 > 
 > if you want to modify the z_offset, please modify it in the printer.cfg and not recommend to adjust the z_offset while printing.
 
+
+the Real time leveling consum some cpu time in the MCU that will cause some delay and make noise from XY motors especially in high speed of nozzle travel while printing in first layer.
+
 ## For Marlin Firmware:
 https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor
 
