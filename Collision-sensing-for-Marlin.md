@@ -4,7 +4,8 @@
 
 
 ### How does it work
-* Auto z_offset calibration when do G28: It can be triggered after the nozzle touch the bed while homing--->then move slowly up until the nozzle just leave the bed--->setting this position as the 0 position of z axis.
+* Stop z axis when the nozzle touch the bed after G28, like normal probe sensor.
+* Find the actual zero position after the nozzle touch the bed: move the nozzle down 0.1mm -> up 0.4 mm->up 0.1mm reading the raw data at the same time, after that determines where is the zero position.
 
 
 ### Benefit:
