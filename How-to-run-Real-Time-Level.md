@@ -40,11 +40,11 @@ G4 P1000
 
 ### FAQ:
  #### Error:Timer too close
- Reason: This Real time level feature will create a new software task in the firmware mcu to read sensor data and adjust the z height.That task will consume some MCU time, if the MCU can not run fast enough or the printing is too fast, then it may cause this `timer too close`. BTW,This task of real_time_level only runs in the first layer printing.
+ Reason: This Real time level feature will create a new software task in the MCU to read sensor data and adjust the z motors.That task will consume some MCU time, if the MCU can not run fast enough or the printing is too fast, then it may cause this `timer too close`. BTW, This task only runs in the first layer printing.
 
  Solution: increase the interval process time( modify the value rt_sample_time ) or slow down the first layer print speed.
 
-for example:
+For example:
 ```
 [BDsensor]
 ....
