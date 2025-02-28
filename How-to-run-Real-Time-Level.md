@@ -37,6 +37,8 @@ G4 P1000
 
 * Set the first layer speed < 50mm/s. 
 
+#### z_offset 
+   Please set the z_offset to 0. if you want to modify the z_offset, please modify it in the printer.cfg and not recommend to adjust the z_offset while printing.
 
 ### FAQ:
  #### Error:Timer too close
@@ -58,15 +60,11 @@ The value of rt_sample_time depends on the MCU speed, please increase this value
  <60MHz | 19ms
 
 
-* z_offset 
-
-   Please set the z_offset to 0. if you want to modify the z_offset, please modify it in the printer.cfg and not recommend to adjust the z_offset while printing.
-
-* shutdown: Invalid oid type
+#### Error: shutdown: Invalid oid type
 
    Make sure the sensor and the z motors are not connected in the same MCU. because it's not possible to do real time adjust from the high level python between different MCU during printing.
 
-* motor noise in first layer  
+#### Motor noise in first layer  
 
    The Real time leveling consume some cpu time in the MCU that will cause some delay and make noise from XY motors especially in high speed of nozzle travel while printing in first layer.
 
