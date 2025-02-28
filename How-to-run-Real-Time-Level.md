@@ -38,9 +38,13 @@ G4 P1000
 * Set the first layer speed < 50mm/s. 
 
 
-> [!TIP]
-> #### Error:Timer too close
-> You can fix this problem by increasing the value of `rt_sample_time`(this is the sample time of reading data from BDsensor while printing),for example:
+### FAQ:
+ #### Error:Timer too close
+ Reason: This Real time level feature will create a new software task in the firmware mcu to read sensor data and adjust the z height.That task will consume some MCU time, if the MCU can not run fast enough or the printing is too fast, then it may cause this `timer too close`. BTW,This task of real_time_level only runs in the first layer printing.
+
+ Solution: increase the interval process time( modify the value rt_sample_time ) or slow down the first layer print speed.
+
+for example:
 ```
 [BDsensor]
 ....
