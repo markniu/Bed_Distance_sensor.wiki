@@ -8,7 +8,7 @@
 
 ## For Klipper:
 
-### 1. Test First:
+### 1. Test the gcode first after [installing the BDsensor](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper):
 ```
 G28
 BDSENSOR_SET REAL_TIME_HEIGHT=0.3
@@ -68,7 +68,7 @@ The value of rt_sample_time depends on the MCU speed, please increase this value
 
    The Real time leveling consume some cpu time in the MCU that will cause some delay and make noise from XY motors especially in high speed of nozzle travel while printing in first layer.
 
-## For Marlin Firmware:
-https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor
+### For [Marlin Firmware](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-Bed-Distance-Sensor)
+ 
 
 
