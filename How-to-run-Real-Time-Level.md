@@ -38,7 +38,7 @@ G4 P1000
 * Set the first layer speed < 50mm/s. 
 
 #### z_offset 
-   Please set the z_offset to 0 at first, then you can adjust the z_offset later if you wanted but don't adjust too much.
+   Please set the z_offset to 0 at first, then you can adjust the z_offset later.
 
 ### FAQ:
  #### 1. Error:Timer too close
