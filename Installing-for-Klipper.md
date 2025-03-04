@@ -101,7 +101,8 @@ info_tags:
 
 ### 3. Configuration
  
-*  Copy the section `[BDsensor]` into your printer.cfg and modify the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like `[bltouch]` or `[probe]`. 
+*  Paste the section `[BDsensor]` into your printer.cfg and modify the `sda_pin` and `scl_pin` to yours, also do not forgot to disable other probe section like `[bltouch]` or `[probe]`. 
+
 ```
 [BDsensor] 
 # Don't use aliases for the board pins
@@ -121,7 +122,10 @@ collision_homing:0 #  set it 1 to enable homing with nozzle collision sensing.
 collision_calibrate:0 # set it 1 to enable auto calibrate BDsensor with nozzle collision sensing.
 #QGL_Tilt_Probe:0 #set 1 to enable probe up and down when do quad_gantry_level
 speed:3 # this speed only works for the z tilt and PROBE_ACCURACY command.
+homing_cmd: G28 # the default is G28, please set it G990028 if there has [gcode_macro G28]
 ```
+
+
 
 * Modify the endstop_pin in section `[stepper_z]`, and disable the `position_endstop`, Slow down the speed of z homing, e.g.  `homing_speed: 5 `, `second_homing_speed: 3` `homing_retract_speed: 2`
 
