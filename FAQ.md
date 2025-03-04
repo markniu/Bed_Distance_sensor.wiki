@@ -44,7 +44,7 @@ There is a new update(2025.2) of the BDsensor.py that can detect the z_offset ch
 See this blog: https://www.pandapi3d.com/post/new-feature-for-bdsensor
 
 ### Error: Macro G28 called recursively
-Need to add `homing_cmd:G990028` into the section [BDsensor] ,  [Macro G28](https://github.com/markniu/Bed_Distance_sensor/issues/211) 
+Need to add `homing_cmd:G990028` into the section [BDsensor] ,  [#211](https://github.com/markniu/Bed_Distance_sensor/issues/211)
 
 ### More Troubleshooting 
 you can find/search more troubleshooting from other users here https://github.com/markniu/Bed_Distance_sensor/issues
