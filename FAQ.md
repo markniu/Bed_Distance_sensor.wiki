@@ -48,4 +48,4 @@ Need to add `homing_cmd:G990028` into the section [BDsensor] ,  [Macro G28](http
 
 ### More Troubleshooting 
 you can find/search more troubleshooting from other users here https://github.com/markniu/Bed_Distance_sensor/issues
-
+ So the issues opened or closed there are not mean the real issues, instead I think it's a very helpful place for other users to find and fix their problems.
