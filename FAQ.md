@@ -24,7 +24,7 @@ and note `make flash` is the command to flash the firmware into the mcu, this co
 
 ### Report : ` Probe triggered prior to movement ` while doing `Z_tilt`,`No trigger on z after full movement`
  You can try to increase the `horizontal_move_z` in the section `[z_tilt]`, that will move the z higher before probing.
-[https://github.com/markniu/Bed_Distance_sensor/issues/213](https://github.com/markniu/Bed_Distance_sensor/issues/213)
+[#213](https://github.com/markniu/Bed_Distance_sensor/issues/213)
 
 ### Error:'Endstop z still triggered after retract' or the distance value always 0.
 * Please calibrate BDsensor when using it for the first time
@@ -36,12 +36,12 @@ and note `make flash` is the command to flash the firmware into the mcu, this co
 
 ### Error:No data or corrupt data from BDsensor
 one possible reason is the cable that we can't measure the cable by the normal multimeter, but it can work well with the GPIO on the RaspberryPi.
-https://github.com/markniu/Bed_Distance_sensor/issues/111#issuecomment-2046685001
+[#111](https://github.com/markniu/Bed_Distance_sensor/issues/111#issuecomment-2046685001)
 
 ### The sensor needs to recalibrate after each homing sequence ?
 There is a new update(2025.2) of the BDsensor.py that can detect the z_offset changed(temperature changed or others) >=0.05mm, then it will auto calibrate the sensor again after each G28, else it will not recalibrate. 
 
-See this blog: https://www.pandapi3d.com/post/new-feature-for-bdsensor
+See this [blog](https://www.pandapi3d.com/post/new-feature-for-bdsensor)
 
 ### Error: Macro G28 called recursively
 Need to add `homing_cmd:G990028` into the section [BDsensor] ,  [#211](https://github.com/markniu/Bed_Distance_sensor/issues/211)
