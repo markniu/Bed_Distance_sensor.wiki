@@ -8,7 +8,7 @@
 
 ## For Klipper:
 
-### 1. Test the gcode first after [installing the BDsensor](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper):
+### 1. [Installing the BDsensor](https://github.com/markniu/Bed_Distance_sensor/wiki/Installing-for-Klipper) and then test this gcode first:
 ```
 G28
 BDSENSOR_SET REAL_TIME_HEIGHT=0.3
