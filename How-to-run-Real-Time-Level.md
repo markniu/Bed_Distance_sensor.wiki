@@ -1,9 +1,9 @@
 
 > [!NOTE]  
 > #### 1. This feature only works with the BDsensor and Z motors are connected in the same MCU.
-> #### 2. Install the sensor coil as close as possible to the nozzle in the X/Y axis.
+> ### 2. Not recommend to run on the bed slinger printer like the old ender3, due to it is hard to leveled well and have not at least 3 corner z tilt/QGL
 > #### 3. the Real Time Level and the mesh bed level are different and they cannot work together.
-> ### 4. Be careful,if you first use this feature. When printing, make sure the sensor will not go too close to the bed edge (>5mm) or out of the bed where the measurements will be incorrect that would damage the plate.
+> ### 4. Be careful, if you first use this feature. When printing, make sure the sensor will not go too close to the bed edge (>5mm) or out of the bed where the measurements will be incorrect that would damage the plate.
 
 
 ## For Klipper:
