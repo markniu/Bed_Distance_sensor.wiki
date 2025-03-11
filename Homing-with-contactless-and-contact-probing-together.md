@@ -19,7 +19,7 @@ homing_retract_dist:0
 [gcode_macro G28]
 rename_existing: G990028
 gcode:
-      {% if rawparams|length == 0 %}
+      {% if params|length == 1 %}
            { action_respond_info("homing all") }
            G990028 X Y
            ## Homing with contactless probe with the homing_speed in [stepper_z]
@@ -29,15 +29,15 @@ gcode:
            BDSENSOR_SET COLLISION_HOMING=1
            G990028 Z
       {% else %}
-            {% if 'x' in rawparams or 'X' in rawparams  %}
+            {% if 'x' in params or 'X' in params %}
                  { action_respond_info("homing x") }
                  G990028 X
             {% endif %}
-            {% if 'y' in rawparams or 'Y' in rawparams  %}
+            {% if 'y' in params or 'Y' in params %}
                  { action_respond_info("homing y") }
                  G990028 Y
             {% endif %}
-            {% if 'z' in rawparams or 'Z' in rawparams  %}
+            {% if 'z' in params or 'Z' in params %}
                  { action_respond_info("homing z") }
                  ## Homing with contactless probe with the homing_speed in [stepper_z]
                  BDSENSOR_SET COLLISION_HOMING=0
